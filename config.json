@@ -32,22 +32,34 @@
         "Simple English Village"
       ],
       "include_japanese": true,
-      "japanese_rule": "3 個幼兒園～國小一年級程度、2–3 個平假名的超基本詞"
+      "japanese_rule": "3 個幼兒園～國小一年級程度、2–3 個平假名的超基本詞",
+      "update_days": [
+        "sun",
+        "wed",
+        "sat"
+      ]
     },
     {
       "id": "b1-next",
       "enabled": false,
-      "name": "第二程度教材（進階預留）",
-      "badge": "B1 進階",
-      "description": "想啟用第二個程度時，把 enabled 改成 true 即可自動每週更新 3 課！",
+      "name": "《Refugee》英文小說導讀",
+      "badge": "B1 進階・週日/三更新",
+      "description": "Alan Gratz 暢銷歷史小說《Refugee（逃難者）》三主角章節導讀（手動維護，不覆蓋）。",
       "cefr_target": "B1",
       "max_duration_min": 12,
       "student_profile": "台灣國中二年級以上、具備基礎聽力，適合生活對話與短篇故事",
       "max_sentence_words": 10,
       "tense_rule": "可使用現在式與過去式",
       "preferred_channels": [],
-      "include_japanese": true,
-      "japanese_rule": "3 個常見日常生活平假名詞彙"
+      "include_japanese": false,
+      "japanese_rule": "3 個常見日常生活平假名詞彙",
+      "update_days": [
+        "sun",
+        "wed"
+      ],
+      "vocab_count": 8,
+      "dialogue_lines": 6,
+      "listening_quiz_count": 4
     }
   ]
 }

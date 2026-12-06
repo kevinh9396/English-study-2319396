@@ -787,10 +787,632 @@
     },
     {
       "id": "b1-next",
-      "name": "第二程度教材（預留區）",
-      "badge": "規劃中",
-      "description": "之後可在 lessons.json 的這個區塊直接加入另一個程度的每週三主題課程。",
-      "lessons": []
+      "name": "《Refugee》英文小說導讀",
+      "badge": "B1 進階・週日/三更新",
+      "description": "每週日、週三更新（純英文進階、無日語），每單元含 8 個 B1 單字、6 句對話與 8 題測驗（含 4 題聽力）。",
+      "lessons": [
+        {
+          "id": "refugee-1",
+          "topicIndex": 1,
+          "dayLabel": "週日單元",
+          "topicName": "Josef｜1938 納粹德國逃亡",
+          "emoji": "🚢",
+          "accent": "indigo",
+          "video": {
+            "videoId": "89sO3y75hF8",
+            "url": "https://www.youtube.com/watch?v=89sO3y75hF8",
+            "title": "Refugee by Alan Gratz (Official Scholastic Book Trailer)",
+            "channel": "Scholastic"
+          },
+          "audit": {
+            "duration_mmss": "01:13",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "這是 Scholastic 出版社官方預告片，簡潔呈現《Refugee》三條跨越時代的逃難主線。第一條故事線聚焦 1938 年納粹德國的 12 歲猶太男孩 Josef，一家人為躲避集中營迫害，搭上聖路易斯號客輪（MS St. Louis）逃往古巴。影片能幫助學生快速進入小說緊張又充滿勇氣的歷史氛圍。",
+            "key_english_words_heard": [
+              "refugee",
+              "escape",
+              "danger",
+              "board",
+              "hope",
+              "harbor",
+              "persecution"
+            ],
+            "sample_lines_heard": [
+              "Josef is a Jewish boy living in 1930s Nazi Germany.",
+              "All three kids go on harrowing journeys in search of refuge.",
+              "There is always the hope of tomorrow."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：這支官方預告片介紹了哪三個不同年代與國家的孩子？他們共同尋找的是什麼？",
+            "funny_point_zh": "導讀看點：三位主角相隔將近一百年，但在小說結局竟然藏著令人震撼的命運交會！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjʊˈdʒi/",
+                "zh": "難民；逃難者",
+                "example": "A refugee leaves home to find safety.",
+                "example_zh": "難民離開家園以尋找安全之地。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskep/",
+                "zh": "逃離；逃脫",
+                "example": "Josef's family tries to escape from Germany.",
+                "example_zh": "Josef 一家人試著逃離德國。"
+              },
+              {
+                "word": "danger",
+                "kk": "/ˈdendʒɚ/",
+                "zh": "危險",
+                "example": "They face great danger during the trip.",
+                "example_zh": "他們在旅途中面臨極大的危險。"
+              },
+              {
+                "word": "board",
+                "kk": "/bord/",
+                "zh": "登上（船、飛機、火車）",
+                "example": "The family boards a big ship to Cuba.",
+                "example_zh": "這家人登上一艘開往古巴的大船。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hop/",
+                "zh": "希望",
+                "example": "They never lose hope for tomorrow.",
+                "example_zh": "他們從未失去對明天的希望。"
+              },
+              {
+                "word": "harbor",
+                "kk": "/ˈhɑrbɚ/",
+                "zh": "港口；海港",
+                "example": "The passenger ship arrives at Havana harbor.",
+                "example_zh": "這艘客輪抵達了哈瓦那港口。"
+              },
+              {
+                "word": "persecution",
+                "kk": "/ˌpɝsɪˈkjuʃən/",
+                "zh": "迫害",
+                "example": "Many families flee to escape religious persecution.",
+                "example_zh": "許多家庭為了躲避宗教迫害而逃離。"
+              },
+              {
+                "word": "protect",
+                "kk": "/prəˈtɛkt/",
+                "zh": "保護",
+                "example": "Josef wants to protect his mother and sister.",
+                "example_zh": "Josef 想要保護他的媽媽和妹妹。"
+              }
+            ],
+            "japanese": [],
+            "pattern": {
+              "en": "In order to ___, they have to ___.",
+              "zh": "為了 ___，他們必須 ___。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Josef",
+                "en": "We must board the ship today.",
+                "zh": "我們今天必須登上這艘船。"
+              },
+              {
+                "speaker": "Ruthie",
+                "en": "Why do we leave our home?",
+                "zh": "為什麼我們要離開家？"
+              },
+              {
+                "speaker": "Josef",
+                "en": "In order to escape great danger.",
+                "zh": "為了逃離極大的危險。"
+              },
+              {
+                "speaker": "Ruthie",
+                "en": "Will Cuba open its harbor to us?",
+                "zh": "古巴會為我們開放港口嗎？"
+              },
+              {
+                "speaker": "Josef",
+                "en": "I promise to protect you always.",
+                "zh": "我答應永遠保護你。"
+              },
+              {
+                "speaker": "Ruthie",
+                "en": "Then we will never lose hope.",
+                "zh": "那我們就永遠不會失去希望。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "They board a ship to Cuba.",
+                "question_zh": "【聽力 1】請聽音檔，請問這家人正在做什麼？",
+                "options": [
+                  "A. 他們登上一艘開往古巴的船。",
+                  "B. 他們在古巴買了一間新房子。",
+                  "C. 他們決定搭火車回柏林。"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"They board a ship to Cuba.\"，board a ship 是「登船」。",
+                "review_zh": "重點複習：board 當動詞是「登船／登機」，ship 是「大船」，escape 是「逃離」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Josef tries to protect his family.",
+                  "question_zh": "【類似題再測】請聽音檔，請問 Josef 想做什麼？",
+                  "options": [
+                    "A. Josef 想保護他的家人。",
+                    "B. Josef 想留在學校讀書。",
+                    "C. Josef 想當船上的船長。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"Josef tries to protect his family.\"，protect 是「保護」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Never lose hope for tomorrow.",
+                "question_zh": "【聽力 2】請聽音檔，請問這句話傳達什麼信念？",
+                "options": [
+                  "A. 永遠不要忘記帶護照。",
+                  "B. 永遠不要失去對明天的希望。",
+                  "C. 明天早上船就會靠岸。"
+                ],
+                "answer": "B",
+                "explain_zh": "音檔念的是 \"Never lose hope for tomorrow.\"，lose hope 是「失去希望」。",
+                "review_zh": "重點複習：hope 是「希望」，lose hope 是「失去希望」，danger 是「危險」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "They escape from great danger.",
+                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
+                  "options": [
+                    "A. 他們找到了一座安全島。",
+                    "B. 他們逃離了極大的危險。",
+                    "C. 他們在船上慶祝生日。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "音檔念的是 \"They escape from great danger.\"，escape from 是「逃離……」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "The ship arrives at the harbor.",
+                "question_zh": "【聽力 3】請聽音檔，請問這艘船目前到了哪裡？",
+                "options": [
+                  "A. 船抵達了港口。",
+                  "B. 船在海上遇到暴風雨。",
+                  "C. 船返回了德國。"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"The ship arrives at the harbor.\"，harbor 是「港口」。",
+                "review_zh": "重點複習：arrive at 是「抵達」，harbor 是「港口；海港」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "We wait outside Havana harbor.",
+                  "question_zh": "【類似題再測】請聽音檔，請問他們正在哪裡等待？",
+                  "options": [
+                    "A. 哈瓦那港口外面。",
+                    "B. 柏林火車站前面。",
+                    "C. 船長室裡面。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"We wait outside Havana harbor.\"，outside 是「在……外面」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "A refugee searches for safety.",
+                "question_zh": "【聽力 4】請聽音檔，請問難民正在尋找什麼？",
+                "options": [
+                  "A. 尋找安全之地。",
+                  "B. 尋找新的工作機會。",
+                  "C. 尋找遺失的行李。"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"A refugee searches for safety.\"，search for safety 是「尋找安全」。",
+                "review_zh": "重點複習：refugee（難民）、search for（尋找）、safety（安全）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "They flee from religious persecution.",
+                  "question_zh": "【類似題再測】請聽音檔，請問他們逃離的原因是什麼？",
+                  "options": [
+                    "A. 逃離宗教迫害。",
+                    "B. 逃離嚴寒的冬天。",
+                    "C. 逃離學校考試。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"They flee from religious persecution.\"，persecution 是「迫害」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "【閱讀理解】在《Refugee》開頭，1938 年住在德國的 Josef 一家為什麼被迫搭船逃往古巴？",
+                "options": [
+                  "A. 為了躲避納粹政權對猶太人的迫害與集中營威脅",
+                  "B. 為了去古巴度假與學習音樂",
+                  "C. 因為家鄉發生嚴重大地震"
+                ],
+                "answer": "A",
+                "explain_zh": "Josef 是納粹統治下德國的猶太男孩，父親曾被送往達豪集中營，一家人為求生搭船逃往古巴。",
+                "review_zh": "重點複習：Josef 的故事線背景是 1938–1939 年納粹德國（Nazi Germany），一家人搭上 MS St. Louis 客輪逃難。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】哪一個英文單字的意思是「港口；海港」？",
+                  "options": [
+                    "A. hope",
+                    "B. harbor",
+                    "C. danger"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "harbor 是「港口；海港」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出正確的句型來表達「為了逃離危險，他們必須離開家」。",
+                "options": [
+                  "A. In order to escape danger, they have to leave home.",
+                  "B. In order escape danger, they have leave home.",
+                  "C. In order to escaping danger, they have to leave home."
+                ],
+                "answer": "A",
+                "explain_zh": "In order to 後面必須接原形動詞（escape），have to 後面也接原形動詞（leave）。",
+                "review_zh": "重點複習：句型「In order to + 原形動詞, ...」表示「為了……」，to 後面不能加 -ing！",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】選出正確的句子來表達「為了保護家人，他必須保持冷靜」。",
+                  "options": [
+                    "A. In order to protecting his family, he has to stay calm.",
+                    "B. In order to protect his family, he has to stay calm.",
+                    "C. In order protect his family, he has to stay calm."
+                  ],
+                  "answer": "B",
+                  "explain_zh": "In order to 後接原形動詞 protect。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（只缺 1 個字）：這家人試著逃離德國。 → The family tries to ______ from Germany.",
+                "answer": "escape",
+                "explain_zh": "「逃離」的英文動詞是 escape。",
+                "review_zh": "重點複習：escape（逃離）、protect（保護）、hope（希望）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：Josef 想要保護他的妹妹。 → Josef wants to ______ his sister.",
+                  "answer": "protect",
+                  "explain_zh": "「保護」的英文動詞是 protect。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（只缺 1 個字）：他們從未失去希望。 → They never lose ______.",
+                "answer": "hope",
+                "explain_zh": "「希望」的英文是 hope。",
+                "review_zh": "重點複習：hope（希望）、board（登船）、harbor（港口）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：客輪抵達了哈瓦那港口。 → The ship arrives at Havana ______.",
+                  "answer": "harbor",
+                  "explain_zh": "「港口」的英文是 harbor。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "refugee-2",
+          "topicIndex": 2,
+          "dayLabel": "週三單元",
+          "topicName": "Isabel｜1994 古巴木筏橫渡",
+          "emoji": "🎺",
+          "accent": "amber",
+          "video": {
+            "videoId": "ibgXSb_fJHE",
+            "url": "https://www.youtube.com/watch?v=ibgXSb_fJHE",
+            "title": "Refugee Video Summary (GradeSaver)",
+            "channel": "GradeSaver"
+          },
+          "audit": {
+            "duration_mmss": "08:48",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "這支導讀動畫清楚整理了《Refugee》三大主角的背景與關鍵轉折。1994 年的古巴女孩 Isabel 原本深愛吹小號，但國家陷入嚴重貧困與街頭暴動，她忍痛賣掉最心愛的小號換取汽油，與家人及鄰居搭上自製簡陋船筏橫渡大海前往美國邁阿密。",
+            "key_english_words_heard": [
+              "freedom",
+              "raft",
+              "storm",
+              "trade",
+              "courage",
+              "riot",
+              "desperate",
+              "shore"
+            ],
+            "sample_lines_heard": [
+              "Isabel is an 11-year-old Cuban girl living in 1994.",
+              "She must leave her passion for playing the trumpet behind.",
+              "Desperate to become free, her family flees to Miami."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：1994 年古巴女孩 Isabel 原本最熱愛演奏什麼樂器？她為了幫助家人偷渡到美國做出了什麼犧牲？",
+            "funny_point_zh": "閱讀看點：在狂風暴雨的海上，Isabel 腦中一直聽見古巴音樂的節奏「clave」，這股節奏如何陪她撐過險境？",
+            "vocab": [
+              {
+                "word": "freedom",
+                "kk": "/ˈfridəm/",
+                "zh": "自由",
+                "example": "Isabel's family dreams of living in freedom.",
+                "example_zh": "Isabel 的家人夢想著生活在自由之中。"
+              },
+              {
+                "word": "raft",
+                "kk": "/ræft/",
+                "zh": "木筏；簡陋小船",
+                "example": "They cross the ocean on a small raft.",
+                "example_zh": "他們乘著一艘小木筏橫渡大海。"
+              },
+              {
+                "word": "storm",
+                "kk": "/stɔrm/",
+                "zh": "暴風雨",
+                "example": "A huge storm hits their boat at night.",
+                "example_zh": "一場巨大的暴風雨在夜晚襲擊了他們的船。"
+              },
+              {
+                "word": "trade",
+                "kk": "/tred/",
+                "zh": "交換；買賣",
+                "example": "Isabel trades her trumpet for boat fuel.",
+                "example_zh": "Isabel 用她的小號換取船用汽油。"
+              },
+              {
+                "word": "courage",
+                "kk": "/ˈkɝɪdʒ/",
+                "zh": "勇氣",
+                "example": "It takes great courage to leave home.",
+                "example_zh": "離開家鄉需要極大的勇氣。"
+              },
+              {
+                "word": "riot",
+                "kk": "/ˈraɪət/",
+                "zh": "暴動；動亂",
+                "example": "A sudden riot breaks out in Havana.",
+                "example_zh": "哈瓦那突然爆發了一場街頭暴動。"
+              },
+              {
+                "word": "desperate",
+                "kk": "/ˈdɛsprɪt/",
+                "zh": "絕望的；極度渴望的",
+                "example": "Hungry people are desperate for food and freedom.",
+                "example_zh": "飢餓的人們極度渴望食物與自由。"
+              },
+              {
+                "word": "shore",
+                "kk": "/ʃor/",
+                "zh": "海岸；岸邊",
+                "example": "They paddle hard toward the Florida shore.",
+                "example_zh": "他們拚命划水朝佛羅里達海岸前進。"
+              }
+            ],
+            "japanese": [],
+            "pattern": {
+              "en": "Even though ___, we will not give up.",
+              "zh": "即使 ___，我們也不會放棄。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Isabel",
+                "en": "A riot breaks out downtown today!",
+                "zh": "市中心今天爆發暴動了！"
+              },
+              {
+                "speaker": "Lito",
+                "en": "We are desperate to leave Cuba.",
+                "zh": "我們迫切需要離開古巴。"
+              },
+              {
+                "speaker": "Isabel",
+                "en": "I trade my trumpet for boat fuel.",
+                "zh": "我用我的小號換了船用汽油。"
+              },
+              {
+                "speaker": "Lito",
+                "en": "You show great courage today, Isabel.",
+                "zh": "你今天展現了極大的勇氣，Isabel。"
+              },
+              {
+                "speaker": "Isabel",
+                "en": "Even though a storm hits, keep rowing!",
+                "zh": "即使暴風雨來襲，也要繼續划！"
+              },
+              {
+                "speaker": "Lito",
+                "en": "Look ahead! The Florida shore is near!",
+                "zh": "看前面！佛羅里達海岸就在眼前了！"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Isabel trades her trumpet for gas.",
+                "question_zh": "【聽力 1】請聽音檔，請問 Isabel 做了什麼交換？",
+                "options": [
+                  "A. 她用小號換取汽油。",
+                  "B. 她用汽油換了一把新小號。",
+                  "C. 她把小號送給了海岸警衛隊。"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"Isabel trades her trumpet for gas.\"，trade A for B 是「用 A 換 B」。",
+                "review_zh": "重點複習：trade A for B = 用 A 換 B；trumpet 是「小號」，gas / fuel 是「汽油」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "They sail toward Miami for freedom.",
+                  "question_zh": "【類似題再測】請聽音檔，請問他們航向邁阿密的目的是什麼？",
+                  "options": [
+                    "A. 為了尋找自由。",
+                    "B. 為了參加音樂比賽。",
+                    "C. 為了捕魚維生。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"They sail toward Miami for freedom.\"，freedom 是「自由」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "A strong storm hits the raft.",
+                "question_zh": "【聽力 2】請聽音檔，請問海上發生了什麼突發狀況？",
+                "options": [
+                  "A. 一群海豚游到木筏旁邊。",
+                  "B. 一場猛烈的暴風雨襲擊了木筏。",
+                  "C. 木筏平安停靠在沙灘上。"
+                ],
+                "answer": "B",
+                "explain_zh": "音檔念的是 \"A strong storm hits the raft.\"，storm 是「暴風雨」，raft 是「木筏」。",
+                "review_zh": "重點複習：storm（暴風雨）、raft（木筏）、courage（勇氣）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Isabel has courage in the storm.",
+                  "question_zh": "【類似題再測】請聽音檔，請問這句話形容 Isabel 的什麼特質？",
+                  "options": [
+                    "A. 她在暴風雨中非常害怕。",
+                    "B. 她在暴風雨中擁有勇氣。",
+                    "C. 她在暴風雨中睡著了。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "音檔念的是 \"Isabel has courage in the storm.\"，courage 是「勇氣」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "A sudden riot starts in Havana.",
+                "question_zh": "【聽力 3】請聽音檔，請問哈瓦那市區發生了什麼事？",
+                "options": [
+                  "A. 舉辦了盛大的音樂節。",
+                  "B. 突然爆發了一場暴動。",
+                  "C. 下了一場大雪。"
+                ],
+                "answer": "B",
+                "explain_zh": "音檔念的是 \"A sudden riot starts in Havana.\"，riot 是「暴動；動亂」。",
+                "review_zh": "重點複習：riot（暴動）、desperate（絕望的；迫切的）、shore（海岸）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "People are desperate for food.",
+                  "question_zh": "【類似題再測】請聽音檔，請問人們現在處於什麼狀態？",
+                  "options": [
+                    "A. 極度渴望食物。",
+                    "B. 正在慶祝豐收。",
+                    "C. 準備開餐廳。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"People are desperate for food.\"，be desperate for 是「極度渴望……」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "They finally reach the Florida shore.",
+                "question_zh": "【聽力 4】請聽音檔，請問這家人最後抵達了哪裡？",
+                "options": [
+                  "A. 他們終於抵達了佛羅里達海岸。",
+                  "B. 他們回到了古巴港口。",
+                  "C. 他們抵達了歐洲邊境。"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"They finally reach the Florida shore.\"，shore 是「海岸；岸邊」。",
+                "review_zh": "重點複習：reach（抵達）、shore（海岸；岸邊）、freedom（自由）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Everyone rows hard toward the shore.",
+                  "question_zh": "【類似題再測】請聽音檔，請問大家正在做什麼？",
+                  "options": [
+                    "A. 每個人都拚命朝岸邊划船。",
+                    "B. 每個人都在船上唱歌。",
+                    "C. 每個人都跳下海游泳。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"Everyone rows hard toward the shore.\"，row 是「划船」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "【閱讀理解】1994 年 Isabel 一家為什麼決定搭乘簡陋船筏離開古巴？",
+                "options": [
+                  "A. 古巴爆發嚴重物資匱乏與街頭動亂，一家人渴望自由與安全",
+                  "B. 學校放暑假安排海外校外教學",
+                  "C. 父親被調派到歐洲工作"
+                ],
+                "answer": "A",
+                "explain_zh": "1994 年古巴陷入嚴重的經濟危機與抗議暴動，Isabel 一家決定偷渡到美國邁阿密尋找自由。",
+                "review_zh": "重點複習：Isabel 的故事線是 1994 年古巴（Cuba），為了逃離動盪與貧困，航向美國邁阿密（Miami）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】哪一個英文單字的意思是「海岸；岸邊」？",
+                  "options": [
+                    "A. raft",
+                    "B. riot",
+                    "C. shore"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "shore 是「海岸；岸邊」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出正確的句子來表達「即使大海很危險，我們也不會放棄」。",
+                "options": [
+                  "A. Even though the sea is dangerous, we will not give up.",
+                  "B. Even though the sea is dangerous, but we will not give up.",
+                  "C. Even the sea is dangerous, we will not give up."
+                ],
+                "answer": "A",
+                "explain_zh": "英文裡 Even though（即使）和 but（但是）不可以同時出現在同一個句子裡！",
+                "review_zh": "重點複習：使用「Even though + 子句, 主要子句」時，絕對不能再多加一個 but！",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】選出文法正確的句子：",
+                  "options": [
+                    "A. Even though it rains, but we keep going.",
+                    "B. Even though it rains, we keep going.",
+                    "C. Even though raining, we keep going."
+                  ],
+                  "answer": "B",
+                  "explain_zh": "Even though 後接完整子句 it rains，且後面不加 but。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（只缺 1 個字）：他們夢想著過自由的生活。 → They dream of living in ______.",
+                "answer": "freedom",
+                "explain_zh": "「自由」的名詞是 freedom。",
+                "review_zh": "重點複習：freedom（自由）、courage（勇氣）、storm（暴風雨）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：離開家需要極大的勇氣。 → Leaving home takes great ______.",
+                  "answer": "courage",
+                  "explain_zh": "「勇氣」的英文是 courage。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（只缺 1 個字）：他們朝佛羅里達海岸前進。 → They move toward the Florida ______.",
+                "answer": "shore",
+                "explain_zh": "「海岸；岸邊」的英文是 shore。",
+                "review_zh": "重點複習：shore（海岸）、raft（木筏）、storm（暴風雨）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：一場大暴風雨襲擊了小船。 → A huge ______ hits the boat.",
+                  "answer": "storm",
+                  "explain_zh": "「暴風雨」的英文是 storm。"
+                }
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

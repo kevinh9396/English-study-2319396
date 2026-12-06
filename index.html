@@ -146,9 +146,9 @@
           <span>🎬 1. 動畫與任務</span>
         </button>
         <button data-section="vocab" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
-          <span>📖 2. 核心單字 (5)</span>
+          <span id="nav-vocab-label">📖 2. 核心單字 (5)</span>
         </button>
-        <button data-section="japanese" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+        <button id="nav-japanese-btn" data-section="japanese" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
           <span>🇯🇵 3. 基礎日語 (3)</span>
         </button>
         <button data-section="dialogue" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
@@ -241,7 +241,7 @@
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
           <div>
             <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2">
-              <span>📖 核心單字 5 個</span>
+              <span id="vocab-section-title">📖 核心單字 5 個</span>
               <span id="vocab-mastered-pill" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">0 / 5 已學會</span>
             </h2>
             <p class="text-xs sm:text-sm text-slate-500 mt-0.5">取自本集動畫，例句皆為 3–6 字現在式。點擊喇叭即時朗讀，也可開啟 Google 原始發音連結。</p>
@@ -263,7 +263,7 @@
       <section id="sec-dialogue" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
-            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">💬 實用句型 & 4 句短對話</h2>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900"><span id="dialogue-section-title">💬 實用句型 & 4 句短對話</span></h2>
             <p class="text-xs sm:text-sm text-slate-500 mt-0.5">每句 3–6 字現在式，跟著角色慢速念一遍！</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
@@ -303,12 +303,12 @@
       <section id="sec-quiz" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-100 pb-4">
           <div>
-            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">✍️ 互動小測驗（共 6 題）</h2>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900"><span id="quiz-section-title">✍️ 互動小測驗（共 6 題）</span></h2>
             <p class="text-xs sm:text-sm text-slate-500 mt-0.5">第 1–2 題聽力、第 3–4 題單字句型、第 5 題中翻英填空、第 6 題日語詞意。有錯題會自動提供簡單複習與類似題再測 1 次！</p>
           </div>
           <div class="flex items-center gap-3">
             <div class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-sm font-extrabold">
-              目前得分：<span id="quiz-score-now" class="text-indigo-600">0</span> / 6
+              目前得分：<span id="quiz-score-now" class="text-indigo-600">0</span> / <span id="quiz-total-now">6</span>
             </div>
             <button id="btn-reset-quiz" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold text-slate-600 bg-white border border-slate-200 hover:bg-slate-50 transition">
               <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
@@ -783,34 +783,60 @@
       if (bar && barText && barExt && audioEl) {
         barText.textContent = `🔊 ${speedTag}：${cleanText}`;
         barExt.href = ttsUrl;
-        bar.classList.remove("hidden");
-
-        // Tier 1: Try real Google Translate TTS MP3 directly in <audio referrerpolicy="no-referrer">
         audioEl.pause();
         audioEl.setAttribute("referrerpolicy", "no-referrer");
         audioEl.src = ttsUrl;
-        audioEl.onended = () => clearSpeakingPulse();
+        bar.classList.remove("hidden");
+      }
 
-        let fallbackTriggered = false;
-        const triggerFallback = () => {
-          if (fallbackTriggered) return;
-          fallbackTriggered = true;
-          // Tier 2: Fallback to browser Web Speech API
-          speakWithWebSpeech(cleanText, lang, rate, btnEl, () => {
-            // Tier 3: Inform user they can tap the visible player or open in new tab
-            showToast("若瀏覽器限制自動播放，請點下方「新分頁播放 ↗」聽發音！");
-          });
-        };
+      // Mobile-safe Tier 1: MUST call speechSynthesis.speak() synchronously inside the tap gesture!
+      let spokeSynchronously = false;
+      try {
+        if ("speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined") {
+          if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+            window.speechSynthesis.cancel();
+          }
+          try { window.speechSynthesis.resume(); } catch (e) {}
 
-        audioEl.onerror = triggerFallback;
-        const playPromise = audioEl.play();
-        if (playPromise && typeof playPromise.catch === "function") {
-          playPromise.catch(triggerFallback);
+          const utter = new SpeechSynthesisUtterance(cleanText);
+          utter.lang = lang;
+          utter.rate = rate;
+
+          refreshVoices();
+          const prefix = lang.toLowerCase().slice(0, 2);
+          const matchVoice = cachedVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.toLowerCase()))
+            || cachedVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
+          if (matchVoice) utter.voice = matchVoice;
+
+          window.__currentUtterance = utter;
+          utter.onend = () => clearSpeakingPulse();
+          utter.onerror = () => {
+            clearSpeakingPulse();
+            if (audioEl) {
+              const p = audioEl.play();
+              if (p && typeof p.catch === "function") {
+                p.catch(() => showToast("請確認手機未開靜音，或點下方播放器／新分頁播放！"));
+              }
+            }
+          };
+
+          window.speechSynthesis.speak(utter);
+          spokeSynchronously = true;
         }
-      } else {
-        speakWithWebSpeech(cleanText, lang, rate, btnEl, () => {
-          showToast("語音無法自動播放，請點擊 Google 發音連結。");
-        });
+      } catch (e) {
+        spokeSynchronously = false;
+      }
+
+      // Fallback Tier 2: Direct <audio> play if speechSynthesis is unavailable
+      if (!spokeSynchronously && audioEl) {
+        audioEl.onended = () => clearSpeakingPulse();
+        const p = audioEl.play();
+        if (p && typeof p.catch === "function") {
+          p.catch(() => {
+            clearSpeakingPulse();
+            showToast("請點下方黑色播放器的 ▶ 按鈕或「新分頁播放 ↗」！");
+          });
+        }
       }
     }
 
@@ -819,6 +845,7 @@
     // =========================================================
     function renderTopSelector() {
       const grid = document.getElementById("topic-selector-grid");
+      grid.className = WEEKLY_LESSONS.length === 2 ? "grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-5" : "grid grid-cols-1 md:grid-cols-3 gap-3.5 pt-5";
       grid.innerHTML = "";
 
       let completedUnits = 0;
@@ -829,7 +856,7 @@
         const masteredCount = lesson.course.vocab.filter(v => state.masteredVocab[`${lesson.id}:${v.word}`]).length;
         totalMasteredVocab += masteredCount;
         const bestScore = state.bestScores[lesson.id] || 0;
-        const isDone = bestScore >= 4;
+        const isDone = bestScore >= Math.ceil(lesson.course.quiz.length * 0.65);
         if (isDone) completedUnits++;
 
         const card = document.createElement("button");
@@ -855,7 +882,7 @@
           </div>
           <div class="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100 w-full">
             <span>⏱ ${lesson.audit.duration_mmss}｜${lesson.video.channel}</span>
-            <span class="font-bold ${bestScore >= 5 ? "text-emerald-600" : "text-slate-600"}">測驗 ${bestScore}/6</span>
+            <span class="font-bold ${bestScore >= 5 ? "text-emerald-600" : "text-slate-600"}">測驗 ${bestScore}/${lesson.course.quiz.length}</span>
           </div>
         `;
 
@@ -972,10 +999,23 @@
         grid.appendChild(card);
       });
 
-      document.getElementById("vocab-mastered-pill").textContent = `${masteredCount} / 5 已學會`;
+      const vTotal = lesson.course.vocab.length;
+      document.getElementById("vocab-mastered-pill").textContent = `${masteredCount} / ${vTotal} 已學會`;
+      const vt = document.getElementById("vocab-section-title"); if (vt) vt.textContent = `📖 核心單字 ${vTotal} 個`;
+      const nvl = document.getElementById("nav-vocab-label"); if (nvl) nvl.textContent = `📖 2. 核心單字 (${vTotal})`;
     }
 
     function renderJapaneseSection(lesson) {
+      const sec = document.getElementById("sec-japanese");
+      const navBtn = document.getElementById("nav-japanese-btn");
+      const items = (lesson.course && Array.isArray(lesson.course.japanese)) ? lesson.course.japanese : [];
+      if (items.length === 0) {
+        if (sec) sec.classList.add("hidden");
+        if (navBtn) navBtn.classList.add("hidden");
+        return;
+      }
+      if (sec) sec.classList.remove("hidden");
+      if (navBtn) navBtn.classList.remove("hidden");
       const grid = document.getElementById("japanese-grid");
       grid.innerHTML = "";
 
@@ -1007,6 +1047,7 @@
     }
 
     function renderDialogueSection(lesson) {
+      const dt = document.getElementById("dialogue-section-title"); if (dt) dt.textContent = `💬 實用句型 & ${lesson.course.dialogue.length} 句短對話`;
       document.getElementById("pattern-en").textContent = lesson.course.pattern.en;
       document.getElementById("pattern-zh").textContent = lesson.course.pattern.zh;
 
@@ -1242,7 +1283,8 @@
       }
 
       // Prepare wrongIndices when all 6 questions are answered
-      if (answeredCount === 6) {
+      const totalQ = lesson.course.quiz.length;
+      if (answeredCount === totalQ) {
         const rs = ensureRetestState(lesson.id);
         if (!rs.started && !rs.finished) {
           rs.wrongIndices = lesson.course.quiz
@@ -1255,7 +1297,7 @@
       renderQuizSection(lesson);
       lucide.createIcons();
 
-      if (answeredCount === 6 && score >= 5 && typeof confetti === "function") {
+      if (answeredCount === totalQ && score >= totalQ - 1 && typeof confetti === "function") {
         confetti({ particleCount: 70, spread: 65, origin: { y: 0.7 } });
       }
     }
@@ -1264,25 +1306,29 @@
       const answers = state.quizAnswers[lesson.id] || {};
       const answeredCount = Object.keys(answers).length;
       const score = Object.values(answers).filter(a => a.correct).length;
+      const qLen = lesson.course.quiz.length;
       document.getElementById("quiz-score-now").textContent = score;
+      const qtNow = document.getElementById("quiz-total-now"); if (qtNow) qtNow.textContent = qLen;
+      const qTitle = document.getElementById("quiz-section-title"); if (qTitle) qTitle.textContent = `✍️ 互動小測驗（共 ${qLen} 題）`;
 
       const banner = document.getElementById("quiz-complete-banner");
       const retestWrap = document.getElementById("retest-trigger-wrap");
       const rs = ensureRetestState(lesson.id);
 
-      if (answeredCount === 6) {
+      const totalQ = lesson.course.quiz.length;
+      if (answeredCount === totalQ) {
         banner.classList.remove("hidden");
-        const wrongCount = 6 - score;
-        if (score === 6) {
+        const wrongCount = qLen - score;
+        if (score === qLen) {
           banner.className = "rounded-2xl p-5 border border-emerald-200 bg-emerald-50 text-emerald-900 text-center space-y-1.5";
           document.getElementById("quiz-complete-emoji").textContent = "🏆🎉";
-          document.getElementById("quiz-complete-title").textContent = "太強了！6 題全對滿分通關！";
+          document.getElementById("quiz-complete-title").textContent = `太強了！${qLen} 題全對滿分通關！`;
           document.getElementById("quiz-complete-desc").textContent = "沒有任何錯題，不需要補考，快去挑戰本週下一個主題吧！";
           retestWrap.classList.add("hidden");
         } else {
           banner.className = "rounded-2xl p-5 border border-amber-200 bg-amber-50 text-amber-900 text-center space-y-1.5";
           document.getElementById("quiz-complete-emoji").textContent = score >= 4 ? "🌟💪" : "📖💡";
-          document.getElementById("quiz-complete-title").textContent = `完成測驗！得分 ${score} / 6（錯 ${wrongCount} 題）`;
+          document.getElementById("quiz-complete-title").textContent = `完成測驗！得分 ${score} / ${qLen}（錯 ${wrongCount} 題）`;
           document.getElementById("quiz-complete-desc").textContent = rs.finished
             ? "你已經完成這輪錯題的重點複習與類似題再測（反覆一次結束），表現很棒！"
             : "系統已抓出你答錯的題型！點擊下方按鈕進行簡單複習＋類似題再測（反覆一次就好）。";
