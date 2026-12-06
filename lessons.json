@@ -50,39 +50,39 @@
             "funny_point_zh": "Jony 偷拿媽媽籃子裡的塑膠花去比賽，全班都在拍手時，一隻不速之客突然飛進教室！",
             "vocab": [
               {
-                "word": "flower",
-                "kk": "/ˈflaʊɚ/",
-                "zh": "花",
-                "example": "This flower is very bright.",
-                "example_zh": "這朵花非常明亮。"
+                "word": "sprout",
+                "kk": "/spraʊt/",
+                "zh": "嫩芽；幼苗",
+                "example": "A tiny sprout grows fast.",
+                "example_zh": "一株小嫩芽長得很快。"
               },
               {
-                "word": "water",
-                "kk": "/ˈwɔtɚ/",
-                "zh": "澆水；水",
-                "example": "Lily waters her plant daily.",
-                "example_zh": "Lily 每天幫她的植物澆水。"
+                "word": "patience",
+                "kk": "/ˈpeʃəns/",
+                "zh": "耐心",
+                "example": "Real flowers need daily patience.",
+                "example_zh": "真花需要每天的耐心。"
               },
               {
                 "word": "plastic",
                 "kk": "/ˈplæstɪk/",
                 "zh": "塑膠（的）",
-                "example": "The yellow flower is plastic.",
-                "example_zh": "那朵黃花是塑膠做的。"
+                "example": "This shiny flower is plastic.",
+                "example_zh": "這朵亮晶晶的花是塑膠做的。"
               },
               {
-                "word": "bee",
-                "kk": "/bi/",
-                "zh": "蜜蜂",
-                "example": "A small bee flies in.",
-                "example_zh": "一隻小蜜蜂飛進來了。"
+                "word": "bloom",
+                "kk": "/blum/",
+                "zh": "開花；綻放",
+                "example": "Goldie blooms in the sun.",
+                "example_zh": "Goldie 在陽光下綻放了。"
               },
               {
-                "word": "truth",
-                "kk": "/truθ/",
-                "zh": "真相；實話",
-                "example": "Jony tells the truth now.",
-                "example_zh": "Jony 現在說出實話了。"
+                "word": "honest",
+                "kk": "/ˈɑnɪst/",
+                "zh": "誠實的",
+                "example": "Jony is honest with everyone.",
+                "example_zh": "Jony 對每個人都很誠實。"
               }
             ],
             "japanese": [
@@ -184,25 +184,25 @@
               },
               {
                 "type": "mcq",
-                "question": "哪一個英文單字的意思是「塑膠（的）」？",
+                "question": "哪一個英文單字的意思是「耐心」？",
                 "options": [
-                  "A. truth",
-                  "B. water",
+                  "A. sprout",
+                  "B. patience",
                   "C. plastic"
                 ],
-                "answer": "C",
-                "explain_zh": "plastic 是「塑膠（的）」，影片裡 Jony 拿塑膠花假裝是真的向日葵。",
-                "review_zh": "重點複習：plastic（塑膠的）、truth（真相／實話）、water（水／澆水）、bee（蜜蜂）。",
+                "answer": "B",
+                "explain_zh": "patience 是「耐心」，影片裡老師說種出真花需要每天的耐心。",
+                "review_zh": "重點複習：patience（耐心）、sprout（嫩芽）、bloom（綻放）、honest（誠實的）。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「真相；實話」？",
+                  "question": "【類似題再測】哪一個英文單字的意思是「誠實的」？",
                   "options": [
-                    "A. plastic",
-                    "B. truth",
-                    "C. bee"
+                    "A. honest",
+                    "B. bloom",
+                    "C. plastic"
                   ],
-                  "answer": "B",
-                  "explain_zh": "truth 是「真相；實話」，tell the truth 就是「說實話」。"
+                  "answer": "A",
+                  "explain_zh": "honest 是「誠實的」，影片最後 Jony 鼓起勇氣誠實認錯。"
                 }
               },
               {
@@ -230,15 +230,15 @@
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：我每天照顧我的花。 → I take care of my ______ every day.",
-                "answer": "flower",
-                "explain_zh": "「花」的英文是 flower。",
-                "review_zh": "重點複習：flower（花）、water（澆水／水）。這兩個字在影片裡重複出現很多次！",
+                "question": "中翻英填空（只缺 1 個字）：真花需要每天的耐心。 → Real flowers need daily ______.",
+                "answer": "patience",
+                "explain_zh": "「耐心」的英文是 patience。",
+                "review_zh": "重點複習：patience（耐心）、bloom（開花）、sprout（嫩芽）。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我每天幫我的植物澆水。 → I ______ my plant every day.",
-                  "answer": "water",
-                  "explain_zh": "「澆水」的英文動詞是 water。"
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：Jony 對每個人都很誠實。 → Jony is ______ with everyone.",
+                  "answer": "honest",
+                  "explain_zh": "「誠實的」英文是 honest。"
                 }
               },
               {
@@ -308,39 +308,39 @@
             "funny_point_zh": "Henry 肚子超餓打開便當，結果裡面跑出恐龍和機器人，他崩潰大喊「我不能吃玩具恐龍」！",
             "vocab": [
               {
-                "word": "hungry",
-                "kk": "/ˈhʌŋɡri/",
-                "zh": "飢餓的",
-                "example": "Henry is very hungry today.",
-                "example_zh": "Henry 今天非常餓。"
+                "word": "pocket",
+                "kk": "/ˈpɑkɪt/",
+                "zh": "口袋",
+                "example": "Check your other bag pocket.",
+                "example_zh": "檢查你書包的另一個口袋。"
               },
               {
-                "word": "sandwich",
-                "kk": "/ˈsændwɪtʃ/",
-                "zh": "三明治",
-                "example": "Mom makes a cheese sandwich.",
-                "example_zh": "媽媽做了一個起司三明治。"
+                "word": "promise",
+                "kk": "/ˈprɑmɪs/",
+                "zh": "答應；承諾",
+                "example": "I promise to eat lunch.",
+                "example_zh": "我答應會吃午餐。"
               },
               {
-                "word": "apple",
-                "kk": "/ˈæpəl/",
-                "zh": "蘋果",
-                "example": "I eat a red apple.",
-                "example_zh": "我吃一顆紅蘋果。"
+                "word": "genius",
+                "kk": "/ˈdʒinjəs/",
+                "zh": "天才",
+                "example": "Lily is a clever genius.",
+                "example_zh": "Lily 是個聰明的小天才。"
               },
               {
-                "word": "cookie",
-                "kk": "/ˈkʊki/",
-                "zh": "餅乾",
-                "example": "Lily gives Henry two cookies.",
-                "example_zh": "Lily 給 Henry 兩片餅乾。"
+                "word": "disappear",
+                "kk": "/ˌdɪsəˈpɪr/",
+                "zh": "消失",
+                "example": "My cheese sandwich disappears fast!",
+                "example_zh": "我的起司三明治很快消失了！"
               },
               {
-                "word": "joke",
-                "kk": "/dʒok/",
-                "zh": "玩笑；惡作劇",
-                "example": "Lily plays a funny joke.",
-                "example_zh": "Lily 開了一個好笑的玩笑。"
+                "word": "unusual",
+                "kk": "/ʌnˈjuʒuəl/",
+                "zh": "不尋常的；特別的",
+                "example": "Toys make an unusual lunch.",
+                "example_zh": "玩具真是頓不尋常的午餐。"
               }
             ],
             "japanese": [
@@ -442,25 +442,25 @@
               },
               {
                 "type": "mcq",
-                "question": "肚子很餓時，可以用哪一個英文單字形容？",
+                "question": "哪一個英文單字的意思是「消失」？",
                 "options": [
-                  "A. joke",
-                  "B. cookie",
-                  "C. hungry"
+                  "A. promise",
+                  "B. pocket",
+                  "C. disappear"
                 ],
                 "answer": "C",
-                "explain_zh": "hungry 是「飢餓的」，影片裡 Henry 一直說 I am hungry。",
-                "review_zh": "重點複習：hungry（飢餓的）、cookie（餅乾）、joke（玩笑；惡作劇）、apple（蘋果）。",
+                "explain_zh": "disappear 是「消失」，影片裡 Lily 說要在紙條寫 Warning: this sandwich may disappear。",
+                "review_zh": "重點複習：disappear（消失）、promise（承諾）、pocket（口袋）、unusual（不尋常的）。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「玩笑；惡作劇」？",
+                  "question": "【類似題再測】哪一個英文單字的意思是「不尋常的；特別的」？",
                   "options": [
-                    "A. hungry",
-                    "B. joke",
-                    "C. apple"
+                    "A. unusual",
+                    "B. genius",
+                    "C. pocket"
                   ],
-                  "answer": "B",
-                  "explain_zh": "joke 是「玩笑；惡作劇」，play a joke 就是「開玩笑」。"
+                  "answer": "A",
+                  "explain_zh": "unusual 是「不尋常的」，影片裡爸爸笑說玩具便當是很 unusual 的午餐。"
                 }
               },
               {
@@ -488,15 +488,15 @@
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：我的三明治在哪裡？ → Where is my ______?",
-                "answer": "sandwich",
-                "explain_zh": "「三明治」的英文是 sandwich。",
-                "review_zh": "重點複習：sandwich（三明治）、apple（蘋果）、cookie（餅乾）。拼字時可以念出聲音幫助記憶！",
+                "question": "中翻英填空（只缺 1 個字）：檢查你書包的另一個口袋。 → Check your other bag ______.",
+                "answer": "pocket",
+                "explain_zh": "「口袋」的英文是 pocket。",
+                "review_zh": "重點複習：pocket（口袋）、promise（答應）、genius（天才）。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我的蘋果在哪裡？ → Where is my ______?",
-                  "answer": "apple",
-                  "explain_zh": "「蘋果」的英文是 apple。"
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我答應會吃午餐。 → I ______ to eat lunch.",
+                  "answer": "promise",
+                  "explain_zh": "「答應；承諾」的英文是 promise。"
                 }
               },
               {
@@ -566,39 +566,39 @@
             "funny_point_zh": "Billy 賽前超有自信嗆說「我不需要運氣，我只需要速度」，結果跑輸後竟然懷疑比賽作弊！",
             "vocab": [
               {
-                "word": "race",
-                "kk": "/res/",
-                "zh": "賽跑；比賽",
-                "example": "Today is our big race.",
-                "example_zh": "今天是我們的大賽跑。"
+                "word": "champion",
+                "kk": "/ˈtʃæmpiən/",
+                "zh": "冠軍",
+                "example": "True champions lose with kindness.",
+                "example_zh": "真正的冠軍輸了也能保持友善。"
               },
               {
-                "word": "fast",
-                "kk": "/fæst/",
-                "zh": "快的；快速地",
-                "example": "Leo runs very fast today.",
-                "example_zh": "Leo 今天跑得非常快。"
+                "word": "attitude",
+                "kk": "/ˈætəˌtud/",
+                "zh": "態度",
+                "example": "Cilli has a great attitude.",
+                "example_zh": "Cilli 有很棒的態度。"
               },
               {
-                "word": "win",
-                "kk": "/wɪn/",
-                "zh": "贏得",
-                "example": "Billy wants to win first.",
-                "example_zh": "Billy 想要贏得第一名。"
+                "word": "disappointed",
+                "kk": "/ˌdɪsəˈpɔɪntɪd/",
+                "zh": "失望的",
+                "example": "Billy feels disappointed right now.",
+                "example_zh": "Billy 現在覺得很失望。"
               },
               {
-                "word": "lose",
-                "kk": "/luz/",
-                "zh": "輸掉",
-                "example": "Good players lose with smiles.",
-                "example_zh": "好選手輸了也能微笑。"
+                "word": "partner",
+                "kk": "/ˈpɑrtnɚ/",
+                "zh": "搭檔；夥伴",
+                "example": "You are my best partner.",
+                "example_zh": "你是我最棒的搭檔。"
               },
               {
-                "word": "team",
-                "kk": "/tim/",
-                "zh": "隊伍；團隊",
-                "example": "We make a great team.",
-                "example_zh": "我們是很棒的一隊。"
+                "word": "proud",
+                "kk": "/praʊd/",
+                "zh": "驕傲的；自豪的",
+                "example": "Mom is proud of Billy.",
+                "example_zh": "媽媽以 Billy 為傲。"
               }
             ],
             "japanese": [
@@ -700,25 +700,25 @@
               },
               {
                 "type": "mcq",
-                "question": "哪一個英文單字的意思是「隊伍；團隊」？",
+                "question": "哪一個英文單字的意思是「搭檔；夥伴」？",
                 "options": [
-                  "A. team",
-                  "B. lose",
-                  "C. fast"
+                  "A. partner",
+                  "B. attitude",
+                  "C. proud"
                 ],
                 "answer": "A",
-                "explain_zh": "team 是「隊伍；團隊」，影片裡 Billy 和 Cilli 最後說 We make a great team。",
-                "review_zh": "重點複習：team（隊伍）、win（贏得）、lose（輸掉）、fast（快的）。",
+                "explain_zh": "partner 是「搭檔；夥伴」，影片裡 Cilli 邀請 Billy 當她的二人三腳搭檔。",
+                "review_zh": "重點複習：partner（搭檔）、champion（冠軍）、attitude（態度）、disappointed（失望的）。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「輸掉」？",
+                  "question": "【類似題再測】哪一個英文單字的意思是「態度」？",
                   "options": [
-                    "A. win",
-                    "B. team",
-                    "C. lose"
+                    "A. proud",
+                    "B. champion",
+                    "C. attitude"
                   ],
                   "answer": "C",
-                  "explain_zh": "lose 是「輸掉」，和 win（贏得）剛好相反。"
+                  "explain_zh": "attitude 是「態度」，影片裡媽媽稱讚 Cilli 有很棒的比賽態度。"
                 }
               },
               {
@@ -746,15 +746,15 @@
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：Leo 跑得很快。 → Leo runs very ______.",
-                "answer": "fast",
-                "explain_zh": "「快地」的英文副詞是 fast。",
-                "review_zh": "重點複習：fast（快地）、team（隊伍；一隊）、race（賽跑）。",
+                "question": "中翻英填空（只缺 1 個字）：媽媽以 Billy 為傲。 → Mom is ______ of Billy.",
+                "answer": "proud",
+                "explain_zh": "「以……為傲」是 be proud of。",
+                "review_zh": "重點複習：proud（自豪的）、partner（搭檔）、champion（冠軍）。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我們是很棒的一隊。 → We make a great ______.",
-                  "answer": "team",
-                  "explain_zh": "「隊伍；一隊」的英文是 team。"
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：你是我最棒的搭檔。 → You are my best ______.",
+                  "answer": "partner",
+                  "explain_zh": "「搭檔」的英文是 partner。"
                 }
               },
               {
@@ -835,57 +835,57 @@
                 "word": "refugee",
                 "kk": "/ˌrɛfjʊˈdʒi/",
                 "zh": "難民；逃難者",
-                "example": "A refugee leaves home to find safety.",
-                "example_zh": "難民離開家園以尋找安全之地。"
-              },
-              {
-                "word": "escape",
-                "kk": "/ɪˈskep/",
-                "zh": "逃離；逃脫",
-                "example": "Josef's family tries to escape from Germany.",
-                "example_zh": "Josef 一家人試著逃離德國。"
-              },
-              {
-                "word": "danger",
-                "kk": "/ˈdendʒɚ/",
-                "zh": "危險",
-                "example": "They face great danger during the trip.",
-                "example_zh": "他們在旅途中面臨極大的危險。"
-              },
-              {
-                "word": "board",
-                "kk": "/bord/",
-                "zh": "登上（船、飛機、火車）",
-                "example": "The family boards a big ship to Cuba.",
-                "example_zh": "這家人登上一艘開往古巴的大船。"
-              },
-              {
-                "word": "hope",
-                "kk": "/hop/",
-                "zh": "希望",
-                "example": "They never lose hope for tomorrow.",
-                "example_zh": "他們從未失去對明天的希望。"
-              },
-              {
-                "word": "harbor",
-                "kk": "/ˈhɑrbɚ/",
-                "zh": "港口；海港",
-                "example": "The passenger ship arrives at Havana harbor.",
-                "example_zh": "這艘客輪抵達了哈瓦那港口。"
+                "example": "A refugee flees conflict in search of safety.",
+                "example_zh": "難民逃離衝突以尋找安全之地。"
               },
               {
                 "word": "persecution",
                 "kk": "/ˌpɝsɪˈkjuʃən/",
                 "zh": "迫害",
-                "example": "Many families flee to escape religious persecution.",
-                "example_zh": "許多家庭為了躲避宗教迫害而逃離。"
+                "example": "Jewish families flee to escape brutal persecution.",
+                "example_zh": "猶太家庭為了躲避殘酷迫害而逃離。"
               },
               {
-                "word": "protect",
-                "kk": "/prəˈtɛkt/",
-                "zh": "保護",
-                "example": "Josef wants to protect his mother and sister.",
-                "example_zh": "Josef 想要保護他的媽媽和妹妹。"
+                "word": "traumatized",
+                "kk": "/ˈtrɔməˌtaɪzd/",
+                "zh": "受到嚴重創傷的",
+                "example": "Josef's father returns from Dachau deeply traumatized.",
+                "example_zh": "Josef 的父親從達豪集中營回來後深受創傷。"
+              },
+              {
+                "word": "sanctuary",
+                "kk": "/ˈsæŋktʃuˌɛri/",
+                "zh": "庇護所；避難之地",
+                "example": "They hope Cuba will become their sanctuary.",
+                "example_zh": "他們希望古巴能成為他們的避難之地。"
+              },
+              {
+                "word": "voyage",
+                "kk": "/ˈvɔɪɪdʒ/",
+                "zh": "航海；遠航",
+                "example": "The long ocean voyage tests everyone's courage.",
+                "example_zh": "漫長的跨海航行考驗著每個人的勇氣。"
+              },
+              {
+                "word": "authority",
+                "kk": "/əˈθɔrəti/",
+                "zh": "當局；權威",
+                "example": "Cuban authorities refuse to let passengers land.",
+                "example_zh": "古巴當局拒絕讓乘客登岸。"
+              },
+              {
+                "word": "dignity",
+                "kk": "/ˈdɪɡnəti/",
+                "zh": "尊嚴",
+                "example": "Josef tries to keep his family's dignity alive.",
+                "example_zh": "Josef 努力守護家人的尊嚴。"
+              },
+              {
+                "word": "sacrifice",
+                "kk": "/ˈsækrəˌfaɪs/",
+                "zh": "犧牲",
+                "example": "He makes a brave sacrifice to save Ruthie.",
+                "example_zh": "他為了救妹妹 Ruthie 做出了勇敢的犧牲。"
               }
             ],
             "japanese": [],
@@ -1039,14 +1039,14 @@
                 "review_zh": "重點複習：Josef 的故事線背景是 1938–1939 年納粹德國（Nazi Germany），一家人搭上 MS St. Louis 客輪逃難。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「港口；海港」？",
+                  "question": "【類似題再測】哪一個英文單字的意思是「庇護所；避難之地」？",
                   "options": [
-                    "A. hope",
-                    "B. harbor",
-                    "C. danger"
+                    "A. voyage",
+                    "B. sanctuary",
+                    "C. authority"
                   ],
                   "answer": "B",
-                  "explain_zh": "harbor 是「港口；海港」。"
+                  "explain_zh": "sanctuary 是「庇護所；避難之地」，voyage 是「遠航」，authority 是「當局」。"
                 }
               },
               {
@@ -1074,28 +1074,28 @@
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：這家人試著逃離德國。 → The family tries to ______ from Germany.",
-                "answer": "escape",
-                "explain_zh": "「逃離」的英文動詞是 escape。",
-                "review_zh": "重點複習：escape（逃離）、protect（保護）、hope（希望）。",
+                "question": "中翻英填空（只缺 1 個字）：他們希望古巴成為他們的避難之地。 → They hope Cuba becomes their ______.",
+                "answer": "sanctuary",
+                "explain_zh": "「庇護所；避難之地」的英文是 sanctuary。",
+                "review_zh": "重點複習：sanctuary（避難之地）、voyage（遠航）、dignity（尊嚴）、sacrifice（犧牲）。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：Josef 想要保護他的妹妹。 → Josef wants to ______ his sister.",
-                  "answer": "protect",
-                  "explain_zh": "「保護」的英文動詞是 protect。"
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：漫長的遠航考驗著大家的勇氣。 → The long ocean ______ tests everyone's courage.",
+                  "answer": "voyage",
+                  "explain_zh": "「遠航；航海」的英文是 voyage。"
                 }
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：他們從未失去希望。 → They never lose ______.",
-                "answer": "hope",
-                "explain_zh": "「希望」的英文是 hope。",
-                "review_zh": "重點複習：hope（希望）、board（登船）、harbor（港口）。",
+                "question": "中翻英填空（只缺 1 個字）：Josef 努力守護家人的尊嚴。 → Josef tries to keep his family's ______.",
+                "answer": "dignity",
+                "explain_zh": "「尊嚴」的英文是 dignity。",
+                "review_zh": "重點複習：dignity（尊嚴）、sacrifice（犧牲）、traumatized（受創傷的）。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：客輪抵達了哈瓦那港口。 → The ship arrives at Havana ______.",
-                  "answer": "harbor",
-                  "explain_zh": "「港口」的英文是 harbor。"
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：他為了救妹妹做出勇敢的犧牲。 → He makes a brave ______ to save Ruthie.",
+                  "answer": "sacrifice",
+                  "explain_zh": "「犧牲」的英文是 sacrifice。"
                 }
               }
             ]
@@ -1143,60 +1143,60 @@
             "funny_point_zh": "閱讀看點：在狂風暴雨的海上，Isabel 腦中一直聽見古巴音樂的節奏「clave」，這股節奏如何陪她撐過險境？",
             "vocab": [
               {
-                "word": "freedom",
-                "kk": "/ˈfridəm/",
-                "zh": "自由",
-                "example": "Isabel's family dreams of living in freedom.",
-                "example_zh": "Isabel 的家人夢想著生活在自由之中。"
+                "word": "regime",
+                "kk": "/rəˈʒim/",
+                "zh": "政權；統治制度",
+                "example": "Many Cubans suffer under the strict regime.",
+                "example_zh": "許多古巴人在嚴苛的政權下受苦。"
               },
               {
-                "word": "raft",
-                "kk": "/ræft/",
-                "zh": "木筏；簡陋小船",
-                "example": "They cross the ocean on a small raft.",
-                "example_zh": "他們乘著一艘小木筏橫渡大海。"
-              },
-              {
-                "word": "storm",
-                "kk": "/stɔrm/",
-                "zh": "暴風雨",
-                "example": "A huge storm hits their boat at night.",
-                "example_zh": "一場巨大的暴風雨在夜晚襲擊了他們的船。"
-              },
-              {
-                "word": "trade",
-                "kk": "/tred/",
-                "zh": "交換；買賣",
-                "example": "Isabel trades her trumpet for boat fuel.",
-                "example_zh": "Isabel 用她的小號換取船用汽油。"
-              },
-              {
-                "word": "courage",
-                "kk": "/ˈkɝɪdʒ/",
-                "zh": "勇氣",
-                "example": "It takes great courage to leave home.",
-                "example_zh": "離開家鄉需要極大的勇氣。"
-              },
-              {
-                "word": "riot",
-                "kk": "/ˈraɪət/",
-                "zh": "暴動；動亂",
-                "example": "A sudden riot breaks out in Havana.",
-                "example_zh": "哈瓦那突然爆發了一場街頭暴動。"
+                "word": "upheaval",
+                "kk": "/ʌpˈhivəl/",
+                "zh": "動盪；劇變",
+                "example": "Economic upheaval pushes families to leave Havana.",
+                "example_zh": "經濟動盪迫使許多家庭離開哈瓦那。"
               },
               {
                 "word": "desperate",
                 "kk": "/ˈdɛsprɪt/",
-                "zh": "絕望的；極度渴望的",
-                "example": "Hungry people are desperate for food and freedom.",
-                "example_zh": "飢餓的人們極度渴望食物與自由。"
+                "zh": "絕望的；孤注一擲的",
+                "example": "Desperate families build boats from scrap metal.",
+                "example_zh": "孤注一擲的家庭拿廢鐵打造小船。"
               },
               {
-                "word": "shore",
-                "kk": "/ʃor/",
-                "zh": "海岸；岸邊",
-                "example": "They paddle hard toward the Florida shore.",
-                "example_zh": "他們拚命划水朝佛羅里達海岸前進。"
+                "word": "treacherous",
+                "kk": "/ˈtrɛtʃərəs/",
+                "zh": "險惡的；暗藏危機的",
+                "example": "The treacherous sea nearly sinks their small raft.",
+                "example_zh": "險惡的大海差點吞沒他們的小木筏。"
+              },
+              {
+                "word": "sacrifice",
+                "kk": "/ˈsækrəˌfaɪs/",
+                "zh": "犧牲；割愛",
+                "example": "Isabel sacrifices her beloved trumpet for fuel.",
+                "example_zh": "Isabel 忍痛割愛最心愛的小號換取汽油。"
+              },
+              {
+                "word": "resilience",
+                "kk": "/rɪˈzɪljəns/",
+                "zh": "韌性；復原力",
+                "example": "Music gives Isabel resilience during the storm.",
+                "example_zh": "音樂在暴風雨中帶給 Isabel 堅強的韌性。"
+              },
+              {
+                "word": "distract",
+                "kk": "/dɪˈstrækt/",
+                "zh": "分散注意力",
+                "example": "Lito jumps overboard to distract the Coast Guard.",
+                "example_zh": "外公 Lito 跳下海以分散海岸警衛隊的注意力。"
+              },
+              {
+                "word": "horizon",
+                "kk": "/həˈraɪzən/",
+                "zh": "地平線；海平線",
+                "example": "They spot the Miami skyline on the horizon.",
+                "example_zh": "他們在海平線上看見了邁阿密的天際線。"
               }
             ],
             "japanese": [],
@@ -1350,14 +1350,14 @@
                 "review_zh": "重點複習：Isabel 的故事線是 1994 年古巴（Cuba），為了逃離動盪與貧困，航向美國邁阿密（Miami）。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「海岸；岸邊」？",
+                  "question": "【類似題再測】哪一個英文單字的意思是「韌性；復原力」？",
                   "options": [
-                    "A. raft",
-                    "B. riot",
-                    "C. shore"
+                    "A. regime",
+                    "B. resilience",
+                    "C. horizon"
                   ],
-                  "answer": "C",
-                  "explain_zh": "shore 是「海岸；岸邊」。"
+                  "answer": "B",
+                  "explain_zh": "resilience 是「韌性；復原力」，regime 是「政權」，horizon 是「地平線」。"
                 }
               },
               {
@@ -1385,28 +1385,28 @@
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：他們夢想著過自由的生活。 → They dream of living in ______.",
-                "answer": "freedom",
-                "explain_zh": "「自由」的名詞是 freedom。",
-                "review_zh": "重點複習：freedom（自由）、courage（勇氣）、storm（暴風雨）。",
+                "question": "中翻英填空（只缺 1 個字）：險惡的大海差點吞沒他們的小船。 → The ______ sea nearly sinks their raft.",
+                "answer": "treacherous",
+                "explain_zh": "「險惡的；暗藏危機的」英文是 treacherous。",
+                "review_zh": "重點複習：treacherous（險惡的）、upheaval（動盪）、resilience（韌性）、horizon（海平線）。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：離開家需要極大的勇氣。 → Leaving home takes great ______.",
-                  "answer": "courage",
-                  "explain_zh": "「勇氣」的英文是 courage。"
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：他們在海平線上看見邁阿密。 → They spot Miami on the ______.",
+                  "answer": "horizon",
+                  "explain_zh": "「海平線；地平線」的英文是 horizon。"
                 }
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：他們朝佛羅里達海岸前進。 → They move toward the Florida ______.",
-                "answer": "shore",
-                "explain_zh": "「海岸；岸邊」的英文是 shore。",
-                "review_zh": "重點複習：shore（海岸）、raft（木筏）、storm（暴風雨）。",
+                "question": "中翻英填空（只缺 1 個字）：音樂在暴風雨中帶給 Isabel 韌性。 → Music gives Isabel ______ in the storm.",
+                "answer": "resilience",
+                "explain_zh": "「韌性；復原力」的英文是 resilience。",
+                "review_zh": "重點複習：resilience（韌性）、distract（分散注意力）、regime（政權）。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：一場大暴風雨襲擊了小船。 → A huge ______ hits the boat.",
-                  "answer": "storm",
-                  "explain_zh": "「暴風雨」的英文是 storm。"
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：外公跳下海分散警衛隊的注意力。 → Lito jumps overboard to ______ the Coast Guard.",
+                  "answer": "distract",
+                  "explain_zh": "「分散注意力」的英文動詞是 distract。"
                 }
               }
             ]
