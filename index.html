@@ -416,19 +416,20 @@
     </div>
   </div>
 
-  <!-- Floating Audio Player Bar (Google TTS MP3 + SpeechSynthesis Fallback) -->
+  <!-- Floating Speech Status Bar (iOS Safari Safe - No competing <audio> session) -->
   <div id="audio-bar" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-xl bg-slate-900 text-white rounded-2xl shadow-2xl border border-slate-700/80 px-4 py-3 flex flex-col gap-2">
     <div class="flex items-center justify-between gap-2">
       <div class="flex items-center gap-2 min-w-0">
         <span id="audio-bar-status" class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-        <span id="audio-bar-text" class="text-xs sm:text-sm font-bold truncate">正在播放發音...</span>
+        <span id="audio-bar-text" class="text-xs sm:text-sm font-bold truncate">正在朗讀...</span>
       </div>
-      <div class="flex items-center gap-2 shrink-0">
-        <a id="audio-bar-ext" href="#" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-bold transition">新分頁播放 ↗</a>
-        <button id="audio-bar-close" type="button" class="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800" aria-label="關閉播放器">✕</button>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="audio-bar-replay" type="button" class="px-2.5 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-[11px] font-bold transition">重念</button>
+        <a id="audio-bar-ext" href="#" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-bold transition">Google 音檔 ↗</a>
+        <button id="audio-bar-close" type="button" class="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800" aria-label="關閉發音列">✕</button>
       </div>
     </div>
-    <audio id="tts-audio-player" controls referrerpolicy="no-referrer" class="w-full h-8 rounded-lg"></audio>
+    <div class="text-[11px] text-slate-400">iPhone 若無聲：請確認機身左側靜音鍵已關閉並調大媒體音量，或點「Google 音檔 ↗」。</div>
   </div>
 
   <!-- Toast Notification -->
@@ -762,81 +763,67 @@
       }
     }
 
+    let lastSpoken = { text: "", lang: "en-US", rate: 0.95 };
+
     function speakText(text, lang = "en-US", rate = 0.95, btnEl = null) {
+      const cleanText = String(text || "").replace(/\s*\.\.\.\s*/g, ". ").trim();
+      if (!cleanText) return;
+      lastSpoken = { text: cleanText, lang, rate };
+
+      // Step 1 (CRITICAL FOR iOS SAFARI): Call speechSynthesis.speak() synchronously FIRST before any DOM/audio work!
+      let speechOk = false;
+      try {
+        if ("speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined") {
+          if (window.speechSynthesis.speaking) {
+            window.speechSynthesis.cancel();
+          }
+          const utter = new SpeechSynthesisUtterance(cleanText);
+          utter.lang = lang;
+          utter.rate = Math.max(0.5, Math.min(1.2, rate));
+          utter.pitch = 1.0;
+          utter.volume = 1.0;
+
+          const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+          const normLang = lang.toLowerCase().replace("_", "-");
+          const prefix = normLang.slice(0, 2);
+          const localMatch =
+            voices.find(v => v.localService && v.lang && v.lang.toLowerCase().replace("_", "-") === normLang) ||
+            voices.find(v => v.localService && v.lang && v.lang.toLowerCase().startsWith(prefix));
+          if (localMatch) utter.voice = localMatch;
+
+          window.__currentUtterance = utter;
+          utter.onend = () => clearSpeakingPulse();
+          utter.onerror = () => clearSpeakingPulse();
+          window.speechSynthesis.speak(utter);
+          speechOk = true;
+        }
+      } catch (e) {
+        speechOk = false;
+      }
+
+      // Step 2: Update visual feedback bar (zero <audio> manipulation so Safari AVAudioSession is never disrupted)
       clearSpeakingPulse();
       if (btnEl) {
         activeSpeakBtn = btnEl;
         btnEl.classList.add("speaking-pulse");
       }
 
-      const cleanText = String(text || "").replace(/\s*\.\.\.\s*/g, ". ").trim();
       const ttsUrl = getStep6TtsUrl(cleanText, lang, rate);
       const bar = document.getElementById("audio-bar");
       const barText = document.getElementById("audio-bar-text");
       const barExt = document.getElementById("audio-bar-ext");
-      const audioEl = document.getElementById("tts-audio-player");
-
       const speedTag = lang.toLowerCase().startsWith("ja")
         ? "日語慢速"
         : (rate < 0.85 ? "英語慢速" : "英語正常");
 
-      if (bar && barText && barExt && audioEl) {
+      if (bar && barText && barExt) {
         barText.textContent = `🔊 ${speedTag}：${cleanText}`;
         barExt.href = ttsUrl;
-        audioEl.pause();
-        audioEl.setAttribute("referrerpolicy", "no-referrer");
-        audioEl.src = ttsUrl;
         bar.classList.remove("hidden");
       }
 
-      // Mobile-safe Tier 1: MUST call speechSynthesis.speak() synchronously inside the tap gesture!
-      let spokeSynchronously = false;
-      try {
-        if ("speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined") {
-          if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
-            window.speechSynthesis.cancel();
-          }
-          try { window.speechSynthesis.resume(); } catch (e) {}
-
-          const utter = new SpeechSynthesisUtterance(cleanText);
-          utter.lang = lang;
-          utter.rate = rate;
-
-          refreshVoices();
-          const prefix = lang.toLowerCase().slice(0, 2);
-          const matchVoice = cachedVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.toLowerCase()))
-            || cachedVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
-          if (matchVoice) utter.voice = matchVoice;
-
-          window.__currentUtterance = utter;
-          utter.onend = () => clearSpeakingPulse();
-          utter.onerror = () => {
-            clearSpeakingPulse();
-            if (audioEl) {
-              const p = audioEl.play();
-              if (p && typeof p.catch === "function") {
-                p.catch(() => showToast("請確認手機未開靜音，或點下方播放器／新分頁播放！"));
-              }
-            }
-          };
-
-          window.speechSynthesis.speak(utter);
-          spokeSynchronously = true;
-        }
-      } catch (e) {
-        spokeSynchronously = false;
-      }
-
-      // Fallback Tier 2: Direct <audio> play if speechSynthesis is unavailable
-      if (!spokeSynchronously && audioEl) {
-        audioEl.onended = () => clearSpeakingPulse();
-        const p = audioEl.play();
-        if (p && typeof p.catch === "function") {
-          p.catch(() => {
-            clearSpeakingPulse();
-            showToast("請點下方黑色播放器的 ▶ 按鈕或「新分頁播放 ↗」！");
-          });
-        }
+      if (!speechOk) {
+        showToast("此瀏覽器不支援系統語音，請點下方「Google 音檔 ↗」播放！");
       }
     }
 
@@ -1682,11 +1669,15 @@
       const closeAudioBtn = document.getElementById("audio-bar-close");
       if (closeAudioBtn) {
         closeAudioBtn.addEventListener("click", () => {
-          const audioEl = document.getElementById("tts-audio-player");
-          if (audioEl) { audioEl.pause(); audioEl.removeAttribute("src"); }
           try { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); } catch (e) {}
           clearSpeakingPulse();
           document.getElementById("audio-bar").classList.add("hidden");
+        });
+      }
+      const replayAudioBtn = document.getElementById("audio-bar-replay");
+      if (replayAudioBtn) {
+        replayAudioBtn.addEventListener("click", () => {
+          if (lastSpoken.text) speakText(lastSpoken.text, lastSpoken.lang, lastSpoken.rate, replayAudioBtn);
         });
       }
 
