@@ -229,7 +229,9 @@ def main():
         prev_lessons = existing_tracks.get(tid, {}).get("lessons", [])
         lessons_by_slot = {i: prev_lessons[i] for i in range(min(3, len(prev_lessons)))}
 
-        if track.get("enabled"):
+        day_code = {6: "sun", 0: "mon", 1: "tue", 2: "wed", 3: "thu", 4: "fri", 5: "sat"}[weekday]
+        allowed_days = track.get("update_days", ["sun", "wed", "sat"])
+        if track.get("enabled") and (update_mode == "all" or day_code in allowed_days):
             for slot_idx in slots_to_update:
                 t_idx = (base_topic + slot_idx) % 12
                 t_name = topics_12[t_idx]
