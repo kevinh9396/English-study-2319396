@@ -321,11 +321,11 @@
         <div class="rounded-2xl bg-slate-50 border border-slate-200/80 p-4 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-2">
-              <span class="text-sm font-extrabold text-slate-800">📊 累積錯誤題型與錯誤率紀錄</span>
+              <span id="inline-error-title" class="text-sm font-extrabold text-slate-800">📊 本專案錯誤題型與錯誤率紀錄</span>
               <span id="weakest-type-badge" class="hidden px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-rose-700"></span>
             </div>
             <button id="btn-clear-stats" type="button" class="text-xs font-semibold text-slate-500 hover:text-rose-600 transition">
-              重設錯誤統計
+              重設本專案統計
             </button>
           </div>
           <div id="inline-error-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-2.5"></div>
@@ -378,12 +378,16 @@
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
       <div class="p-5 border-b border-slate-100 flex items-center justify-between">
         <div>
-          <h3 class="text-lg font-extrabold text-slate-900">📊 測驗錯誤題型與比例報表</h3>
-          <p class="text-xs text-slate-500 mt-0.5">跨本週三個主題自動累積統計，協助家長與學生找出最常錯的題型。</p>
+          <h3 class="text-lg font-extrabold text-slate-900">📊 測驗錯誤題型與比例報表（分專案統計）</h3>
+          <p class="text-xs text-slate-500 mt-0.5">兩個專案各自獨立紀錄錯誤題型與比例，互不混淆。</p>
         </div>
         <button id="close-errors" type="button" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
+      </div>
+      <div class="px-5 pt-3 pb-3 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2 bg-slate-50/70">
+        <div id="modal-error-track-tabs" class="flex flex-wrap items-center gap-2"></div>
+        <button id="btn-modal-clear-track-stats" type="button" class="text-xs font-semibold text-slate-500 hover:text-rose-600 transition">清除此專案紀錄</button>
       </div>
       <div class="p-5 overflow-y-auto space-y-4">
         <div id="modal-error-overview" class="grid grid-cols-3 gap-3"></div>
@@ -587,7 +591,7 @@
     // =========================================================
     // 4. App State & Persistence (with Error Stats + 1-Time Retest)
     // =========================================================
-    const STORAGE_KEY = "kevin_weekly_english_w49_v2";
+    const STORAGE_KEY = "kevin_weekly_english_w49_v3";
 
     function createEmptyErrorStats() {
       return {
@@ -600,14 +604,35 @@
 
     let state = {
       activeLessonId: "lesson-1",
+      errorModalTrackId: "",
       hideDialogueZh: false,
       activeJsonTab: "course",
       masteredVocab: {}, // { "lesson-1:flower": true }
       quizAnswers: {},   // { "lesson-1": { 0: { picked: "A", correct: true }, ... } }
       retestState: {},   // { "lesson-1": { started: false, finished: false, wrongIndices: [], answers: {} } }
       bestScores: {},    // { "lesson-1": 6 }
-      errorStats: createEmptyErrorStats()
+      errorStatsByTrack: {} // { "a2-junior": { listening: ..., ... }, "b1-next": { ... } }
     };
+
+    function getTrackErrorStats(trackId) {
+      const tid = trackId || ACTIVE_TRACK_ID || "default";
+      if (!state.errorStatsByTrack[tid]) {
+        state.errorStatsByTrack[tid] = createEmptyErrorStats();
+      }
+      return state.errorStatsByTrack[tid];
+    }
+
+    function getTrackQuestionTypes(trackId) {
+      const track = TRACKS.find(t => t.id === trackId);
+      if (!track || !Array.isArray(track.lessons) || track.lessons.length === 0) {
+        return QUESTION_TYPES;
+      }
+      const hasJa = track.lessons.some(l =>
+        l.course && ((Array.isArray(l.course.japanese) && l.course.japanese.length > 0) ||
+        (Array.isArray(l.course.quiz) && l.course.quiz.some(q => q.type === "ja_mcq")))
+      );
+      return hasJa ? QUESTION_TYPES : QUESTION_TYPES.filter(qt => qt.key !== "ja_mcq");
+    }
 
     function loadState() {
       try {
@@ -617,17 +642,20 @@
           if (parsed && typeof parsed === "object") {
             state.masteredVocab = parsed.masteredVocab || {};
             state.bestScores = parsed.bestScores || {};
-            if (parsed.errorStats) {
-              const base = createEmptyErrorStats();
-              QUESTION_TYPES.forEach(qt => {
-                if (parsed.errorStats[qt.key]) {
-                  base[qt.key] = {
-                    attempts: Number(parsed.errorStats[qt.key].attempts) || 0,
-                    errors: Number(parsed.errorStats[qt.key].errors) || 0
-                  };
-                }
+            if (parsed.errorStatsByTrack && typeof parsed.errorStatsByTrack === "object") {
+              Object.keys(parsed.errorStatsByTrack).forEach(tid => {
+                const base = createEmptyErrorStats();
+                QUESTION_TYPES.forEach(qt => {
+                  const src = parsed.errorStatsByTrack[tid] && parsed.errorStatsByTrack[tid][qt.key];
+                  if (src) {
+                    base[qt.key] = {
+                      attempts: Number(src.attempts) || 0,
+                      errors: Number(src.errors) || 0
+                    };
+                  }
+                });
+                state.errorStatsByTrack[tid] = base;
               });
-              state.errorStats = base;
             }
           }
         }
@@ -641,7 +669,7 @@
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
           masteredVocab: state.masteredVocab,
           bestScores: state.bestScores,
-          errorStats: state.errorStats
+          errorStatsByTrack: state.errorStatsByTrack
         }));
       } catch (e) {
         // Ignore storage errors
@@ -660,12 +688,13 @@
     }
 
     function recordTypeStat(typeKey, isCorrect) {
-      if (!state.errorStats[typeKey]) {
-        state.errorStats[typeKey] = { attempts: 0, errors: 0 };
+      const stats = getTrackErrorStats(ACTIVE_TRACK_ID);
+      if (!stats[typeKey]) {
+        stats[typeKey] = { attempts: 0, errors: 0 };
       }
-      state.errorStats[typeKey].attempts += 1;
+      stats[typeKey].attempts += 1;
       if (!isCorrect) {
-        state.errorStats[typeKey].errors += 1;
+        stats[typeKey].errors += 1;
       }
       saveState();
     }
@@ -1080,12 +1109,20 @@
     }
 
     function renderErrorAnalyticsStrip() {
+      const activeTrack = TRACKS.find(t => t.id === ACTIVE_TRACK_ID);
+      const titleEl = document.getElementById("inline-error-title");
+      if (titleEl && activeTrack) {
+        titleEl.textContent = `📊 錯誤題型與錯誤率（${activeTrack.name}）`;
+      }
+      const qTypes = getTrackQuestionTypes(ACTIVE_TRACK_ID);
+      const trackStats = getTrackErrorStats(ACTIVE_TRACK_ID);
       const container = document.getElementById("inline-error-stats");
+      container.className = qTypes.length === 3 ? "grid grid-cols-1 sm:grid-cols-3 gap-2.5" : "grid grid-cols-2 lg:grid-cols-4 gap-2.5";
       container.innerHTML = "";
 
       let weakest = null;
-      QUESTION_TYPES.forEach((qt) => {
-        const st = state.errorStats[qt.key] || { attempts: 0, errors: 0 };
+      qTypes.forEach((qt) => {
+        const st = trackStats[qt.key] || { attempts: 0, errors: 0 };
         const rate = getErrorRate(st);
         if (st.errors > 0 && (!weakest || rate > weakest.rate || (rate === weakest.rate && st.errors > weakest.errors))) {
           weakest = { label: qt.short, rate, errors: st.errors };
@@ -1519,13 +1556,44 @@
     // =========================================================
     // 8. Modals: Error Report, 12-Topic Roadmap & Teacher JSON
     // =========================================================
-    function renderErrorReportModal() {
+    function renderErrorReportModal(selectedTrackId = null) {
+      if (selectedTrackId) {
+        state.errorModalTrackId = selectedTrackId;
+      } else if (!state.errorModalTrackId || !TRACKS.some(t => t.id === state.errorModalTrackId)) {
+        state.errorModalTrackId = ACTIVE_TRACK_ID || (TRACKS[0] ? TRACKS[0].id : "default");
+      }
+
+      const tabsEl = document.getElementById("modal-error-track-tabs");
+      if (tabsEl) {
+        tabsEl.innerHTML = "";
+        TRACKS.forEach(t => {
+          const isSel = t.id === state.errorModalTrackId;
+          const tStats = getTrackErrorStats(t.id);
+          const qTypes = getTrackQuestionTypes(t.id);
+          const tErrs = qTypes.reduce((sum, qt) => sum + ((tStats[qt.key] && tStats[qt.key].errors) || 0), 0);
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold border transition ${
+            isSel
+              ? "bg-slate-900 text-white border-slate-900 shadow-sm"
+              : "bg-white text-slate-600 border-slate-200 hover:border-indigo-300 hover:text-indigo-700"
+          }`;
+          btn.innerHTML = `<span>${t.name}</span><span class="px-1.5 py-0.5 rounded-md text-[10px] ${isSel ? "bg-rose-500 text-white" : "bg-slate-100 text-slate-500"}">錯 ${tErrs}</span>`;
+          btn.addEventListener("click", () => renderErrorReportModal(t.id));
+          tabsEl.appendChild(btn);
+        });
+      }
+
+      const curTrack = TRACKS.find(t => t.id === state.errorModalTrackId) || { name: "目前專案" };
+      const qTypes = getTrackQuestionTypes(state.errorModalTrackId);
+      const trackStats = getTrackErrorStats(state.errorModalTrackId);
+
       let totalAttempts = 0;
       let totalErrors = 0;
       let weakest = null;
 
-      QUESTION_TYPES.forEach(qt => {
-        const st = state.errorStats[qt.key] || { attempts: 0, errors: 0 };
+      qTypes.forEach(qt => {
+        const st = trackStats[qt.key] || { attempts: 0, errors: 0 };
         totalAttempts += st.attempts;
         totalErrors += st.errors;
         const rate = getErrorRate(st);
@@ -1538,22 +1606,22 @@
 
       document.getElementById("modal-error-overview").innerHTML = `
         <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 text-center">
-          <div class="text-xs text-slate-500 font-semibold">累積作答題數</div>
+          <div class="text-xs text-slate-500 font-semibold">本專案累積作答</div>
           <div class="text-2xl font-black text-slate-900 mt-1">${totalAttempts}</div>
         </div>
         <div class="rounded-xl bg-rose-50 border border-rose-200 p-3 text-center">
-          <div class="text-xs text-rose-600 font-semibold">累積錯題數</div>
+          <div class="text-xs text-rose-600 font-semibold">本專案累積錯題</div>
           <div class="text-2xl font-black text-rose-700 mt-1">${totalErrors}</div>
         </div>
         <div class="rounded-xl bg-indigo-50 border border-indigo-200 p-3 text-center">
-          <div class="text-xs text-indigo-600 font-semibold">總體錯誤比例</div>
+          <div class="text-xs text-indigo-600 font-semibold">本專案錯誤比例</div>
           <div class="text-2xl font-black text-indigo-700 mt-1">${overallRate}%</div>
         </div>
       `;
 
       const barsEl = document.getElementById("modal-error-bars");
-      barsEl.innerHTML = QUESTION_TYPES.map(qt => {
-        const st = state.errorStats[qt.key] || { attempts: 0, errors: 0 };
+      barsEl.innerHTML = qTypes.map(qt => {
+        const st = trackStats[qt.key] || { attempts: 0, errors: 0 };
         const rate = getErrorRate(st);
         const shareOfErrors = totalErrors > 0 ? Math.round((st.errors / totalErrors) * 100) : 0;
         return `
@@ -1567,16 +1635,16 @@
             <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
               <div class="h-full rounded-full ${rate >= 40 ? "bg-rose-500" : rate > 0 ? "bg-amber-400" : "bg-emerald-500"}" style="width: ${rate}%"></div>
             </div>
-            <div class="text-[11px] text-slate-500">佔全部錯題比例：${shareOfErrors}%</div>
+            <div class="text-[11px] text-slate-500">佔本專案錯題比例：${shareOfErrors}%</div>
           </div>
         `;
       }).join("");
 
       const tipEl = document.getElementById("modal-error-tip");
       if (weakest) {
-        tipEl.innerHTML = `<span class="font-extrabold">📌 學習建議（目前最常錯：${weakest.label}，錯誤率 ${weakest.rate}%）：</span>${weakest.tip}`;
+        tipEl.innerHTML = `<span class="font-extrabold">📌 ${curTrack.name} 學習建議（最常錯：${weakest.label}，錯誤率 ${weakest.rate}%）：</span>${weakest.tip}`;
       } else {
-        tipEl.innerHTML = `<span class="font-extrabold">📌 學習建議：</span>目前還沒有錯題紀錄！完成各單元的 6 題測驗後，這裡會自動分析各題型錯誤比例。`;
+        tipEl.innerHTML = `<span class="font-extrabold">📌 ${curTrack.name} 學習建議：</span>這個專案目前還沒有錯題紀錄！完成測驗後，這裡會獨立統計本專案各題型的錯誤比例。`;
       }
     }
 
@@ -1738,15 +1806,27 @@
       });
 
       document.getElementById("btn-clear-stats").addEventListener("click", () => {
-        state.errorStats = createEmptyErrorStats();
+        state.errorStatsByTrack[ACTIVE_TRACK_ID] = createEmptyErrorStats();
         saveState();
         renderErrorAnalyticsStrip();
-        showToast("已清除累積的錯題題型統計紀錄。");
+        showToast("已清除目前專案的錯題統計紀錄。");
       });
+
+      const modalClearBtn = document.getElementById("btn-modal-clear-track-stats");
+      if (modalClearBtn) {
+        modalClearBtn.addEventListener("click", () => {
+          const tid = state.errorModalTrackId || ACTIVE_TRACK_ID;
+          state.errorStatsByTrack[tid] = createEmptyErrorStats();
+          saveState();
+          renderErrorAnalyticsStrip();
+          renderErrorReportModal(tid);
+          showToast("已清除此專案的錯題統計紀錄。");
+        });
+      }
 
       // Error Report Modal
       document.getElementById("btn-error-report").addEventListener("click", () => {
-        renderErrorReportModal();
+        renderErrorReportModal(ACTIVE_TRACK_ID);
         document.getElementById("modal-errors").classList.remove("hidden");
       });
       document.getElementById("close-errors").addEventListener("click", () => {
