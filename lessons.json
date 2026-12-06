@@ -1,0 +1,796 @@
+{
+  "passcode": "2026",
+  "isoWeek": 49,
+  "dateLabel": "2026-12-06",
+  "tracks": [
+    {
+      "id": "a2-junior",
+      "name": "國一基礎 A2 動畫班",
+      "badge": "A2 基礎",
+      "description": "適合台灣國一、基礎起步，每週三支 10 分鐘內 A2 動畫故事與互動測驗。",
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "topicIndex": 1,
+          "dayLabel": "週日單元",
+          "topicName": "學校生活與社團",
+          "emoji": "🌻",
+          "accent": "indigo",
+          "video": {
+            "videoId": "9IjlcPaJiu0",
+            "url": "https://www.youtube.com/watch?v=9IjlcPaJiu0",
+            "title": "SLOW ENGLISH | GOOD VS BAD AT THE SCHOOL | How a Bee Exposed Jonys Lie | Easy English Story A2 Level",
+            "channel": "Ana Daily English"
+          },
+          "audit": {
+            "duration_mmss": "08:12",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "學校舉辦種植向日葵比賽，Lily 每天細心澆水照顧她的花，而 Jony 只顧著玩平板讓幼苗枯萎。為了贏得比賽，Jony 偷偷把媽媽的塑膠假花插進花盆裡企圖蒙混過關。就在全班拍手稱讚時，一隻真蜜蜂飛進教室停在 Lily 的真花上，直接揭穿了 Jony 的謊言。",
+            "key_english_words_heard": [
+              "flower",
+              "water",
+              "plastic",
+              "bee",
+              "truth",
+              "plant",
+              "patience"
+            ],
+            "sample_lines_heard": [
+              "This flower is plastic.",
+              "Look, a bee flew in!",
+              "My hands are shaking now."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：為什麼蜜蜂飛進教室後，只停在 Lily 的向日葵上，卻不靠近 Jony 的花？",
+            "funny_point_zh": "Jony 偷拿媽媽籃子裡的塑膠花去比賽，全班都在拍手時，一隻不速之客突然飛進教室！",
+            "vocab": [
+              {
+                "word": "flower",
+                "kk": "/ˈflaʊɚ/",
+                "zh": "花",
+                "example": "This flower is very bright.",
+                "example_zh": "這朵花非常明亮。"
+              },
+              {
+                "word": "water",
+                "kk": "/ˈwɔtɚ/",
+                "zh": "澆水；水",
+                "example": "Lily waters her plant daily.",
+                "example_zh": "Lily 每天幫她的植物澆水。"
+              },
+              {
+                "word": "plastic",
+                "kk": "/ˈplæstɪk/",
+                "zh": "塑膠（的）",
+                "example": "The yellow flower is plastic.",
+                "example_zh": "那朵黃花是塑膠做的。"
+              },
+              {
+                "word": "bee",
+                "kk": "/bi/",
+                "zh": "蜜蜂",
+                "example": "A small bee flies in.",
+                "example_zh": "一隻小蜜蜂飛進來了。"
+              },
+              {
+                "word": "truth",
+                "kk": "/truθ/",
+                "zh": "真相；實話",
+                "example": "Jony tells the truth now.",
+                "example_zh": "Jony 現在說出實話了。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "はな",
+                "romaji": "hana",
+                "zh": "花",
+                "emoji": "🌻"
+              },
+              {
+                "kana": "みず",
+                "romaji": "mizu",
+                "zh": "水",
+                "emoji": "💧"
+              },
+              {
+                "kana": "はち",
+                "romaji": "hachi",
+                "zh": "蜜蜂",
+                "emoji": "🐝"
+              }
+            ],
+            "pattern": {
+              "en": "I take care of my ___.",
+              "zh": "我照顧我的 ___。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Lily",
+                "en": "I water my plant daily.",
+                "zh": "我每天幫我的植物澆水。"
+              },
+              {
+                "speaker": "Jony",
+                "en": "I play my tablet now.",
+                "zh": "我現在要玩平板。"
+              },
+              {
+                "speaker": "Miss Carter",
+                "en": "Look! A bee flies in!",
+                "zh": "快看！一隻蜜蜂飛進來了！"
+              },
+              {
+                "speaker": "Jony",
+                "en": "Sorry, my flower is plastic.",
+                "zh": "對不起，我的花是塑膠的。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "The bee likes real flowers.",
+                "question_zh": "請點播放聽英文句子，請問這句話的意思是什麼？",
+                "options": [
+                  "A. 蜜蜂喜歡真的花。",
+                  "B. 蜜蜂害怕黃色的花。",
+                  "C. 蜜蜂喜歡塑膠花。"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"The bee likes real flowers.\"，real 是「真的」，所以蜜蜂喜歡真的花。",
+                "review_zh": "重點複習：real 是「真的」，flower 是「花」，bee 是「蜜蜂」。聽力題先抓主詞和關鍵形容詞！",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "A real flower smells nice.",
+                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
+                  "options": [
+                    "A. 真的花聞起來很香。",
+                    "B. 塑膠花看起來很亮。",
+                    "C. 蜜蜂飛回花盆裡。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"A real flower smells nice.\"，smells nice 是「聞起來很香」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "I take care of Goldie.",
+                "question_zh": "請點播放聽英文句子，請問說話的人正在做什麼？",
+                "options": [
+                  "A. 她正在買一朵新花。",
+                  "B. 她正在照顧 Goldie。",
+                  "C. 她正在把花藏起來。"
+                ],
+                "answer": "B",
+                "explain_zh": "音檔念的是 \"I take care of Goldie.\"，take care of 是「照顧」的意思。",
+                "review_zh": "重點複習：take care of = 照顧，後面直接接要照顧的人、寵物或植物名稱。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "I take care of Pip.",
+                  "question_zh": "【類似題再測】請聽音檔，請問說話的人正在做什麼？",
+                  "options": [
+                    "A. 他正在畫一株小芽。",
+                    "B. 他正在照顧 Pip。",
+                    "C. 他正在玩平板遊戲。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "音檔念的是 \"I take care of Pip.\"，Pip 是 Jony 後來認真照顧的真幼苗！"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "哪一個英文單字的意思是「塑膠（的）」？",
+                "options": [
+                  "A. truth",
+                  "B. water",
+                  "C. plastic"
+                ],
+                "answer": "C",
+                "explain_zh": "plastic 是「塑膠（的）」，影片裡 Jony 拿塑膠花假裝是真的向日葵。",
+                "review_zh": "重點複習：plastic（塑膠的）、truth（真相／實話）、water（水／澆水）、bee（蜜蜂）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】哪一個英文單字的意思是「真相；實話」？",
+                  "options": [
+                    "A. plastic",
+                    "B. truth",
+                    "C. bee"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "truth 是「真相；實話」，tell the truth 就是「說實話」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出正確的句子來表達「我照顧我的植物」。",
+                "options": [
+                  "A. I take care of my plant.",
+                  "B. I take plastic of my plant.",
+                  "C. I water care my plant."
+                ],
+                "answer": "A",
+                "explain_zh": "「照顧」的固定句型是 take care of + 名詞。",
+                "review_zh": "重點複習：固定句型「I take care of my + 名詞.」表示「我照顧我的……」，三個字 take care of 不能漏掉喔！",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】選出正確的句子來表達「我照顧我的花」。",
+                  "options": [
+                    "A. I take care my flower.",
+                    "B. I care of my flower.",
+                    "C. I take care of my flower."
+                  ],
+                  "answer": "C",
+                  "explain_zh": "完整片語是 take care of，所以是 I take care of my flower.。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（只缺 1 個字）：我每天照顧我的花。 → I take care of my ______ every day.",
+                "answer": "flower",
+                "explain_zh": "「花」的英文是 flower。",
+                "review_zh": "重點複習：flower（花）、water（澆水／水）。這兩個字在影片裡重複出現很多次！",
+                "retest": {
+                  "type": "fill",
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我每天幫我的植物澆水。 → I ______ my plant every day.",
+                  "answer": "water",
+                  "explain_zh": "「澆水」的英文動詞是 water。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日語平假名「はな (hana)」的中文意思是什麼？",
+                "options": [
+                  "A. 水",
+                  "B. 花",
+                  "C. 蜜蜂"
+                ],
+                "answer": "B",
+                "explain_zh": "はな (hana) 是「花」，みず 是「水」，はち 是「蜜蜂」。",
+                "review_zh": "重點複習：はな (hana) = 花 🌻、みず (mizu) = 水 💧、はち (hachi) = 蜜蜂 🐝。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "【類似題再測】日語平假名「みず (mizu)」的中文意思是什麼？",
+                  "options": [
+                    "A. 水",
+                    "B. 蜜蜂",
+                    "C. 花"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "みず (mizu) 是「水」。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lesson-2",
+          "topicIndex": 2,
+          "dayLabel": "週三單元",
+          "topicName": "食物與便當",
+          "emoji": "🍱",
+          "accent": "amber",
+          "video": {
+            "videoId": "4wZMxQhgnv0",
+            "url": "https://www.youtube.com/watch?v=4wZMxQhgnv0",
+            "title": "Henry Opened His Lunch Box… But It Was FULL of Toys! 😱🍱 | Easy English Listening (A2)",
+            "channel": "Everyday Family English"
+          },
+          "audit": {
+            "duration_mmss": "06:14",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 5,
+            "summary_zh_tw": "Henry 滿懷期待在學校打開便當盒，想吃媽媽做的起司三明治和巧克力蛋糕，結果裡面竟然裝滿了恐龍、機器人和泰迪熊玩具。原來是妹妹 Lily 開了個小玩笑，把真正的便當藏在書包另一個口袋裡。最後 Lily 道歉並答應賠償兩片餅乾，兄妹一起笑著和好。",
+            "key_english_words_heard": [
+              "hungry",
+              "sandwich",
+              "apple",
+              "cookie",
+              "joke",
+              "lunchbox",
+              "toys"
+            ],
+            "sample_lines_heard": [
+              "Where is my sandwich?",
+              "I cannot eat a toy dinosaur!",
+              "Okay, but now you owe me one chocolate cake."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Henry 打開便當盒發現全是玩具，那他真正的起司三明治最後藏在哪裡？",
+            "funny_point_zh": "Henry 肚子超餓打開便當，結果裡面跑出恐龍和機器人，他崩潰大喊「我不能吃玩具恐龍」！",
+            "vocab": [
+              {
+                "word": "hungry",
+                "kk": "/ˈhʌŋɡri/",
+                "zh": "飢餓的",
+                "example": "Henry is very hungry today.",
+                "example_zh": "Henry 今天非常餓。"
+              },
+              {
+                "word": "sandwich",
+                "kk": "/ˈsændwɪtʃ/",
+                "zh": "三明治",
+                "example": "Mom makes a cheese sandwich.",
+                "example_zh": "媽媽做了一個起司三明治。"
+              },
+              {
+                "word": "apple",
+                "kk": "/ˈæpəl/",
+                "zh": "蘋果",
+                "example": "I eat a red apple.",
+                "example_zh": "我吃一顆紅蘋果。"
+              },
+              {
+                "word": "cookie",
+                "kk": "/ˈkʊki/",
+                "zh": "餅乾",
+                "example": "Lily gives Henry two cookies.",
+                "example_zh": "Lily 給 Henry 兩片餅乾。"
+              },
+              {
+                "word": "joke",
+                "kk": "/dʒok/",
+                "zh": "玩笑；惡作劇",
+                "example": "Lily plays a funny joke.",
+                "example_zh": "Lily 開了一個好笑的玩笑。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "ぱん",
+                "romaji": "pan",
+                "zh": "麵包",
+                "emoji": "🍞"
+              },
+              {
+                "kana": "りんご",
+                "romaji": "ringo",
+                "zh": "蘋果",
+                "emoji": "🍎"
+              },
+              {
+                "kana": "あまい",
+                "romaji": "amai",
+                "zh": "甜的",
+                "emoji": "🍰"
+              }
+            ],
+            "pattern": {
+              "en": "Where is my ___?",
+              "zh": "我的 ___ 在哪裡？"
+            },
+            "dialogue": [
+              {
+                "speaker": "Henry",
+                "en": "Where is my cheese sandwich?",
+                "zh": "我的起司三明治在哪裡？"
+              },
+              {
+                "speaker": "Henry",
+                "en": "Only toys are in here!",
+                "zh": "這裡面只有玩具！"
+              },
+              {
+                "speaker": "Lily",
+                "en": "Check your other bag pocket.",
+                "zh": "檢查你書包的另一個口袋。"
+              },
+              {
+                "speaker": "Henry",
+                "en": "Aha! My lunch is here!",
+                "zh": "啊哈！我的午餐在這裡！"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "I cannot eat a toy.",
+                "question_zh": "請點播放聽英文句子，請問這句話的意思是什麼？",
+                "options": [
+                  "A. 我喜歡玩恐龍玩具。",
+                  "B. 我不能吃玩具。",
+                  "C. 我想買一個新玩具。"
+                ],
+                "answer": "B",
+                "explain_zh": "音檔念的是 \"I cannot eat a toy.\"，cannot eat 是「不能吃」。",
+                "review_zh": "重點複習：eat 是「吃」，cannot eat 是「不能吃」，cheese sandwich 是「起司三明治」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "I eat my cheese sandwich.",
+                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
+                  "options": [
+                    "A. 我做了起司三明治。",
+                    "B. 我吃我的起司三明治。",
+                    "C. 我找不到起司三明治。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "音檔念的是 \"I eat my cheese sandwich.\"，eat 是「吃」。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Where is my lunch box?",
+                "question_zh": "請點播放聽英文句子，請問說話的人在問什麼？",
+                "options": [
+                  "A. 我的便當盒在哪裡？",
+                  "B. 誰吃了我的蘋果？",
+                  "C. 午餐時間到了嗎？"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"Where is my lunch box?\"，Where is... 是問「……在哪裡？」。",
+                "review_zh": "重點複習：聽到 Where is... 就是問「……在哪裡？」，注意聽最後提到的物品名稱！",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Where is my red apple?",
+                  "question_zh": "【類似題再測】請聽音檔，請問說話的人在問什麼？",
+                  "options": [
+                    "A. 我的紅蘋果在哪裡？",
+                    "B. 這顆蘋果甜不甜？",
+                    "C. 誰想吃紅蘋果？"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"Where is my red apple?\"，問的是「我的紅蘋果在哪裡？」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "肚子很餓時，可以用哪一個英文單字形容？",
+                "options": [
+                  "A. joke",
+                  "B. cookie",
+                  "C. hungry"
+                ],
+                "answer": "C",
+                "explain_zh": "hungry 是「飢餓的」，影片裡 Henry 一直說 I am hungry。",
+                "review_zh": "重點複習：hungry（飢餓的）、cookie（餅乾）、joke（玩笑；惡作劇）、apple（蘋果）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】哪一個英文單字的意思是「玩笑；惡作劇」？",
+                  "options": [
+                    "A. hungry",
+                    "B. joke",
+                    "C. apple"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "joke 是「玩笑；惡作劇」，play a joke 就是「開玩笑」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "想問「我的蘋果在哪裡？」，應該怎麼說？",
+                "options": [
+                  "A. Where is my apple?",
+                  "B. What is my apple?",
+                  "C. Where are my apple?"
+                ],
+                "answer": "A",
+                "explain_zh": "單數名詞 apple 要搭配 is，所以是 Where is my apple?。",
+                "review_zh": "重點複習：問單數物品位置用「Where is my + 單數名詞?」，問「哪裡」用 Where（不是 What 或 Who）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】想問「我的餅乾在哪裡？」，應該怎麼說？",
+                  "options": [
+                    "A. Where is my cookie?",
+                    "B. What is my cookie?",
+                    "C. Who is my cookie?"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "問地點用 Where，單數 cookie 搭配 is，所以是 Where is my cookie?。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（只缺 1 個字）：我的三明治在哪裡？ → Where is my ______?",
+                "answer": "sandwich",
+                "explain_zh": "「三明治」的英文是 sandwich。",
+                "review_zh": "重點複習：sandwich（三明治）、apple（蘋果）、cookie（餅乾）。拼字時可以念出聲音幫助記憶！",
+                "retest": {
+                  "type": "fill",
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我的蘋果在哪裡？ → Where is my ______?",
+                  "answer": "apple",
+                  "explain_zh": "「蘋果」的英文是 apple。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日語平假名「りんご (ringo)」的中文意思是什麼？",
+                "options": [
+                  "A. 麵包",
+                  "B. 蘋果",
+                  "C. 甜的"
+                ],
+                "answer": "B",
+                "explain_zh": "りんご (ringo) 是「蘋果」，ぱん 是「麵包」，あまい 是「甜的」。",
+                "review_zh": "重點複習：ぱん (pan) = 麵包 🍞、りんご (ringo) = 蘋果 🍎、あまい (amai) = 甜的 🍰。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "【類似題再測】日語平假名「ぱん (pan)」的中文意思是什麼？",
+                  "options": [
+                    "A. 甜的",
+                    "B. 蘋果",
+                    "C. 麵包"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "ぱん (pan) 是「麵包」。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "lesson-3",
+          "topicIndex": 3,
+          "dayLabel": "週六單元",
+          "topicName": "運動與比賽",
+          "emoji": "🏃",
+          "accent": "emerald",
+          "video": {
+            "videoId": "cXiaQEP6INM",
+            "url": "https://www.youtube.com/watch?v=cXiaQEP6INM",
+            "title": "GOOD VS BAD SPORTSMANSHIP Win or Lose the Right Way English Story A2",
+            "channel": "Simple English Village"
+          },
+          "audit": {
+            "duration_mmss": "03:26",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "學校運動會開跑，好勝的 Billy 賽前誇口自己不需要運氣只需要速度，但最後卻只拿到第三名並氣呼呼抱怨比賽不公平。Cilli 不但沒有生氣，還邀請 Billy 當搭檔一起參加趣味競賽。Billy 最後開心大笑，體會到展現運動家精神比輸贏更重要。",
+            "key_english_words_heard": [
+              "race",
+              "fast",
+              "win",
+              "lose",
+              "team",
+              "runner",
+              "partner"
+            ],
+            "sample_lines_heard": [
+              "I don't need luck. I need speed!",
+              "Come on, legs! Run, run, run!",
+              "This is actually fun!"
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Billy 在跑步比賽拿到第幾名？最後 Cilli 邀他一起當搭檔時，Billy 說了什麼？",
+            "funny_point_zh": "Billy 賽前超有自信嗆說「我不需要運氣，我只需要速度」，結果跑輸後竟然懷疑比賽作弊！",
+            "vocab": [
+              {
+                "word": "race",
+                "kk": "/res/",
+                "zh": "賽跑；比賽",
+                "example": "Today is our big race.",
+                "example_zh": "今天是我們的大賽跑。"
+              },
+              {
+                "word": "fast",
+                "kk": "/fæst/",
+                "zh": "快的；快速地",
+                "example": "Leo runs very fast today.",
+                "example_zh": "Leo 今天跑得非常快。"
+              },
+              {
+                "word": "win",
+                "kk": "/wɪn/",
+                "zh": "贏得",
+                "example": "Billy wants to win first.",
+                "example_zh": "Billy 想要贏得第一名。"
+              },
+              {
+                "word": "lose",
+                "kk": "/luz/",
+                "zh": "輸掉",
+                "example": "Good players lose with smiles.",
+                "example_zh": "好選手輸了也能微笑。"
+              },
+              {
+                "word": "team",
+                "kk": "/tim/",
+                "zh": "隊伍；團隊",
+                "example": "We make a great team.",
+                "example_zh": "我們是很棒的一隊。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "はしる",
+                "romaji": "hashiru",
+                "zh": "跑步",
+                "emoji": "🏃"
+              },
+              {
+                "kana": "かつ",
+                "romaji": "katsu",
+                "zh": "贏",
+                "emoji": "🏆"
+              },
+              {
+                "kana": "あし",
+                "romaji": "ashi",
+                "zh": "腳",
+                "emoji": "👟"
+              }
+            ],
+            "pattern": {
+              "en": "Let's ___ together!",
+              "zh": "我們一起 ___ 吧！"
+            },
+            "dialogue": [
+              {
+                "speaker": "Billy",
+                "en": "I run very fast today!",
+                "zh": "我今天跑得非常快！"
+              },
+              {
+                "speaker": "Cilli",
+                "en": "Let's have fun together!",
+                "zh": "我們一起玩得開心吧！"
+              },
+              {
+                "speaker": "Billy",
+                "en": "Oh no, I lose today.",
+                "zh": "喔不，我今天輸了。"
+              },
+              {
+                "speaker": "Cilli",
+                "en": "We make a great team!",
+                "zh": "我們是很棒的一隊！"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Let's run together now!",
+                "question_zh": "請點播放聽英文句子，請問這句話的意思是什麼？",
+                "options": [
+                  "A. 我們現在一起跑吧！",
+                  "B. 你自己先跑吧！",
+                  "C. 我們現在休息吧！"
+                ],
+                "answer": "A",
+                "explain_zh": "音檔念的是 \"Let's run together now!\"，Let's... together 是「我們一起……吧！」。",
+                "review_zh": "重點複習：Let's ___ together! 表示「我們一起……吧！」，play a game 是「玩遊戲」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Let's play a game together!",
+                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
+                  "options": [
+                    "A. 我們一起玩遊戲吧！",
+                    "B. 我今天不想玩遊戲。",
+                    "C. 比賽現在結束了。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔念的是 \"Let's play a game together!\"，邀請大家一起玩遊戲。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "I want to win today.",
+                "question_zh": "請點播放聽英文句子，請問說話的人想要做什麼？",
+                "options": [
+                  "A. 他今天想回家睡覺。",
+                  "B. 他今天想要贏得比賽。",
+                  "C. 他今天想當裁判。"
+                ],
+                "answer": "B",
+                "explain_zh": "音檔念的是 \"I want to win today.\"，win 是「贏」。",
+                "review_zh": "重點複習：win（贏）、runs（跑）、very fast（非常快）。注意聽動詞動作！",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Billy runs very fast today.",
+                  "question_zh": "【類似題再測】請聽音檔，請問這句話在說什麼？",
+                  "options": [
+                    "A. Billy 今天不想跑步。",
+                    "B. Billy 今天跑得非常快。",
+                    "C. Billy 今天拿到第一名。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "音檔念的是 \"Billy runs very fast today.\"，runs very fast 是「跑得非常快」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "哪一個英文單字的意思是「隊伍；團隊」？",
+                "options": [
+                  "A. team",
+                  "B. lose",
+                  "C. fast"
+                ],
+                "answer": "A",
+                "explain_zh": "team 是「隊伍；團隊」，影片裡 Billy 和 Cilli 最後說 We make a great team。",
+                "review_zh": "重點複習：team（隊伍）、win（贏得）、lose（輸掉）、fast（快的）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】哪一個英文單字的意思是「輸掉」？",
+                  "options": [
+                    "A. win",
+                    "B. team",
+                    "C. lose"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "lose 是「輸掉」，和 win（贏得）剛好相反。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "想邀請同學「我們一起玩吧！」，該怎麼說？",
+                "options": [
+                  "A. Let's play together!",
+                  "B. Let's playing together!",
+                  "C. Let play together!"
+                ],
+                "answer": "A",
+                "explain_zh": "Let's 後面要接原形動詞，所以是 Let's play together!。",
+                "review_zh": "重點複習：Let's 後面一定要接「原形動詞」（不能加 -s 或 -ing），例如 Let's run together!。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "【類似題再測】想邀請朋友「我們一起跑吧！」，該怎麼說？",
+                  "options": [
+                    "A. Let's runs together!",
+                    "B. Let's run together!",
+                    "C. Let's running together!"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "Let's 後面接原形動詞 run，所以是 Let's run together!。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（只缺 1 個字）：Leo 跑得很快。 → Leo runs very ______.",
+                "answer": "fast",
+                "explain_zh": "「快地」的英文副詞是 fast。",
+                "review_zh": "重點複習：fast（快地）、team（隊伍；一隊）、race（賽跑）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我們是很棒的一隊。 → We make a great ______.",
+                  "answer": "team",
+                  "explain_zh": "「隊伍；一隊」的英文是 team。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日語平假名「はしる (hashiru)」的中文意思是什麼？",
+                "options": [
+                  "A. 腳",
+                  "B. 贏",
+                  "C. 跑步"
+                ],
+                "answer": "C",
+                "explain_zh": "はしる (hashiru) 是「跑步」，かつ 是「贏」，あし 是「腳」。",
+                "review_zh": "重點複習：はしる (hashiru) = 跑步 🏃、かつ (katsu) = 贏 🏆、あし (ashi) = 腳 👟。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "【類似題再測】日語平假名「かつ (katsu)」的中文意思是什麼？",
+                  "options": [
+                    "A. 贏",
+                    "B. 跑步",
+                    "C. 腳"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "かつ (katsu) 是「贏」。"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1-next",
+      "name": "第二程度教材（預留區）",
+      "badge": "規劃中",
+      "description": "之後可在 lessons.json 的這個區塊直接加入另一個程度的每週三主題課程。",
+      "lessons": []
+    }
+  ]
+}

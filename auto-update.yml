@@ -1,0 +1,48 @@
+name: Auto Update Weekly Lessons (3x/week)
+
+on:
+  schedule:
+    # 台灣時間每週日、三、六 早上 07:00（UTC 週六、二、五 23:00）自動更新
+    - cron: '0 23 * * 2,5,6'
+  workflow_dispatch:
+    inputs:
+      update_mode:
+        description: '更新模式：single（更新當日主題）或 all（一次更新本週 3 個主題）'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - single
+          - all
+
+permissions:
+  contents: write
+
+jobs:
+  update-lessons:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Gemini SDK
+        run: pip install --quiet google-genai
+
+      - name: Generate updated lessons.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UPDATE_MODE: ${{ github.event.inputs.update_mode || 'single' }}
+        run: python scripts/generate_lesson.py
+
+      - name: Commit and push updated lessons.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lessons.json
+          git diff --staged --quiet || git commit -m "chore: auto update lessons ($(date +'%Y-%m-%d'))"
+          git push

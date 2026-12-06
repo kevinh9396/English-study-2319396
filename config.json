@@ -1,0 +1,53 @@
+{
+  "passcode": "2026",
+  "topics_12": [
+    "自我介紹與朋友",
+    "學校生活與社團",
+    "食物與便當",
+    "運動與比賽",
+    "冒險與旅行",
+    "家人與寵物",
+    "天氣與季節",
+    "魔法與奇幻",
+    "夢想與職業",
+    "感情與表情",
+    "數字時間與日常作息",
+    "節慶與假期"
+  ],
+  "tracks": [
+    {
+      "id": "a2-junior",
+      "enabled": true,
+      "name": "國一基礎 A2 動畫班",
+      "badge": "A2 基礎",
+      "description": "適合台灣國一、基礎起步，每週三支 10 分鐘內 A2 動畫故事與互動測驗。",
+      "cefr_target": "A2",
+      "max_duration_min": 10,
+      "student_profile": "台灣國中一年級、英文基礎較弱，教材只用國小～國一常見基礎單字",
+      "max_sentence_words": 6,
+      "tense_rule": "只用現在式",
+      "preferred_channels": [
+        "Ana Daily English",
+        "Everyday Family English",
+        "Simple English Village"
+      ],
+      "include_japanese": true,
+      "japanese_rule": "3 個幼兒園～國小一年級程度、2–3 個平假名的超基本詞"
+    },
+    {
+      "id": "b1-next",
+      "enabled": false,
+      "name": "第二程度教材（進階預留）",
+      "badge": "B1 進階",
+      "description": "想啟用第二個程度時，把 enabled 改成 true 即可自動每週更新 3 課！",
+      "cefr_target": "B1",
+      "max_duration_min": 12,
+      "student_profile": "台灣國中二年級以上、具備基礎聽力，適合生活對話與短篇故事",
+      "max_sentence_words": 10,
+      "tense_rule": "可使用現在式與過去式",
+      "preferred_channels": [],
+      "include_japanese": true,
+      "japanese_rule": "3 個常見日常生活平假名詞彙"
+    }
+  ]
+}

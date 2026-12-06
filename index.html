@@ -1,0 +1,1740 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <title>Kevin 的每週三主題英日語動畫教室｜ISO 第 49 週</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    .tab-pill {
+      transition: all 0.2s ease;
+    }
+    .speaking-pulse {
+      animation: pulseRing 1.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    @keyframes pulseRing {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.45); }
+      50% { box-shadow: 0 0 0 8px rgba(79, 70, 229, 0); }
+    }
+    .fade-in {
+      animation: fadeIn 0.25s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-indigo-100 selection:text-indigo-900">
+  <!-- Passcode Gate Overlay -->
+  <div id="passcode-gate" class="fixed inset-0 z-50 bg-slate-900/95 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 sm:p-7 shadow-2xl border border-slate-200 space-y-5 text-center">
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-md">
+        <i data-lucide="lock" class="w-7 h-7"></i>
+      </div>
+      <div>
+        <h2 class="text-xl font-black text-slate-900">專屬學習教室</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">請輸入進入密碼以開始本週課程</p>
+      </div>
+      <div class="space-y-3 text-left">
+        <input id="passcode-input" type="password" inputmode="numeric" autocomplete="off" placeholder="請輸入密碼..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center text-lg font-extrabold tracking-widest text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        <label class="flex items-center justify-center gap-2 text-xs text-slate-600 cursor-pointer select-none">
+          <input id="passcode-remember" type="checkbox" checked class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+          <span>記住這台電腦（下次免輸入密碼）</span>
+        </label>
+        <div id="passcode-error" class="hidden text-xs font-bold text-rose-600 text-center">密碼錯誤，請再試一次！</div>
+        <button id="btn-unlock-site" type="button" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-extrabold shadow-sm transition">
+          進入教室
+        </button>
+      </div>
+      <p class="text-[11px] text-slate-400">可隨時在 lessons.json 的 passcode 欄位更改密碼</p>
+    </div>
+  </div>
+
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-sm shrink-0">
+          <i data-lucide="clapperboard" class="w-5 h-5"></i>
+        </div>
+        <div class="truncate">
+          <div class="font-extrabold text-slate-900 text-sm sm:text-base tracking-tight truncate">每週三主題・動畫英日語教室</div>
+          <div class="text-xs text-slate-500 hidden sm:block">台灣國一 A2 動畫故事 × 互動單字日語 × 錯題分析再測</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-error-report" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-rose-700 bg-rose-50 hover:bg-rose-100 transition">
+          <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">錯題比例統計</span>
+          <span class="sm:hidden">錯題</span>
+        </button>
+        <button id="btn-lock-site" type="button" title="鎖定畫面" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">
+          <i data-lucide="lock" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">鎖定</span>
+        </button>
+        <button id="btn-roadmap" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">
+          <i data-lucide="calendar-range" class="w-4 h-4 text-indigo-600"></i>
+          <span class="hidden sm:inline">12 週主題表</span>
+          <span class="sm:hidden">主題表</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <div id="json-load-error" class="hidden rounded-2xl bg-rose-50 border border-rose-300 text-rose-900 p-4 text-sm font-bold"></div>
+
+    <!-- Level / Track Switcher -->
+    <div id="track-switcher-bar" class="flex flex-wrap items-center gap-2"></div>
+
+    <!-- Weekly Banner & 3-Topic Selector -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-5 border-b border-slate-100">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold mb-2">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span id="week-banner-badge">2026-12-06｜ISO 第 49 週（49 % 12 = 1）</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">本週三個教學主題</h1>
+          <p class="text-sm text-slate-500 mt-1">精選 10 分鐘內 A2 動畫故事，先看影片抓看點，再學 5 個單字、3 個超基本日語與 6 題互動測驗（自動記錄錯題並提供一次類似題再測）。</p>
+        </div>
+
+        <!-- Weekly Progress Summary -->
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70 min-w-[220px]">
+          <div class="flex items-center justify-between text-xs font-semibold text-slate-600 mb-1.5">
+            <span>本週學習總進度</span>
+            <span id="weekly-progress-label" class="text-indigo-600 font-bold">0 / 3 單元</span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+            <div id="weekly-progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-emerald-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div id="weekly-vocab-summary" class="text-[11px] text-slate-500 mt-1.5">已學會 0 / 15 個單字</div>
+        </div>
+      </div>
+
+      <!-- 3 Topic Cards -->
+      <div id="topic-selector-grid" class="grid grid-cols-1 md:grid-cols-3 gap-3.5 pt-5"></div>
+    </section>
+
+    <!-- Empty Track Placeholder (for future level) -->
+    <div id="empty-track-panel" class="hidden bg-white rounded-2xl border-2 border-dashed border-slate-300 p-8 text-center space-y-2">
+      <div class="text-4xl">📚</div>
+      <h2 id="empty-track-title" class="text-lg font-extrabold text-slate-800">尚未新增本程度教材</h2>
+      <p class="text-sm text-slate-500 max-w-md mx-auto">之後從手機或電腦打開 GitHub 的 <code class="px-1.5 py-0.5 rounded bg-slate-100 text-indigo-700 font-mono text-xs">lessons.json</code>，把新程度的課程陣列貼進這個程度的 <code class="px-1.5 py-0.5 rounded bg-slate-100 text-indigo-700 font-mono text-xs">lessons</code> 欄位即可自動顯示！</p>
+    </div>
+
+    <!-- Active Lesson Workspace -->
+    <div id="lesson-workspace" class="space-y-6 fade-in">
+
+      <!-- Section Nav Pills -->
+      <nav aria-label="單元章節導覽" class="flex items-center gap-2 overflow-x-auto pb-1">
+        <button data-section="video" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-indigo-600 text-white shadow-sm">
+          <span>🎬 1. 動畫與任務</span>
+        </button>
+        <button data-section="vocab" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+          <span>📖 2. 核心單字 (5)</span>
+        </button>
+        <button data-section="japanese" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+          <span>🇯🇵 3. 基礎日語 (3)</span>
+        </button>
+        <button data-section="dialogue" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+          <span>💬 4. 句型與對話</span>
+        </button>
+        <button data-section="quiz" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+          <span>✍️ 5. 測驗與錯題再測</span>
+        </button>
+      </nav>
+
+      <!-- Section 1: Video & Pre-Watch Tasks -->
+      <section id="sec-video" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
+        <div class="p-5 sm:p-6 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-1.5">
+              <span id="lesson-day-badge" class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-indigo-100 text-indigo-700"></span>
+              <span id="lesson-cefr-badge" class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-emerald-100 text-emerald-700"></span>
+              <span id="lesson-duration-badge" class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-slate-100 text-slate-700"></span>
+              <span id="lesson-funny-badge" class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-amber-100 text-amber-800"></span>
+            </div>
+            <h2 id="lesson-title" class="text-lg sm:text-xl font-extrabold text-slate-900"></h2>
+            <p id="lesson-channel" class="text-xs sm:text-sm text-slate-500 mt-0.5"></p>
+          </div>
+          <a id="lesson-yt-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold shadow-sm transition shrink-0">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>在 YouTube 開啟</span>
+          </a>
+        </div>
+
+        <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- YouTube Embed -->
+          <div class="lg:col-span-7 space-y-3">
+            <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-slate-900 shadow-inner border border-slate-200">
+              <iframe id="lesson-yt-iframe" class="w-full h-full" src="" title="YouTube 動畫英語故事" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+              <span>建議開啟英文字幕（CC）看一遍，再關字幕挑戰聽力！</span>
+              <button id="btn-toggle-audit" type="button" class="inline-flex items-center gap-1 font-semibold text-indigo-600 hover:text-indigo-800">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                <span>查看影片審核摘要</span>
+              </button>
+            </div>
+            <!-- Collapsible Step 3 Audit Summary -->
+            <div id="audit-summary-box" class="hidden rounded-xl bg-slate-50 border border-slate-200 p-4 text-xs space-y-2">
+              <div class="font-bold text-slate-800 flex items-center gap-1.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i>
+                <span>步驟 3 審核通過（符合全部採用條件）</span>
+              </div>
+              <p id="audit-summary-zh" class="text-slate-600 leading-relaxed"></p>
+              <div class="pt-1">
+                <span class="font-semibold text-slate-700">影片實際聽到的句子：</span>
+                <ul id="audit-sample-lines" class="list-disc list-inside text-slate-600 mt-1 space-y-0.5"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pre-Watch Cards -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="rounded-2xl bg-indigo-50/80 border border-indigo-200/70 p-4 sm:p-5">
+              <div class="flex items-center gap-2 text-indigo-800 font-extrabold text-sm mb-2">
+                <span class="text-lg">👂</span>
+                <span>看影片前・注意聽任務</span>
+              </div>
+              <p id="watch-task-text" class="text-slate-800 text-sm sm:text-base font-medium leading-relaxed"></p>
+            </div>
+
+            <div class="rounded-2xl bg-amber-50/80 border border-amber-200/80 p-4 sm:p-5">
+              <div class="flex items-center gap-2 text-amber-900 font-extrabold text-sm mb-2">
+                <span class="text-lg">😂</span>
+                <span>好笑看點（不爆雷！）</span>
+              </div>
+              <p id="funny-point-text" class="text-slate-800 text-sm sm:text-base font-medium leading-relaxed"></p>
+            </div>
+
+            <div class="mt-auto rounded-2xl bg-slate-50 border border-slate-200/80 p-4 flex items-center justify-between gap-3">
+              <div class="text-xs text-slate-600">
+                <div class="font-bold text-slate-800">看完影片了嗎？</div>
+                <div>點右側按鈕直接開始背單字與測驗！</div>
+              </div>
+              <button id="btn-goto-vocab" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold transition shrink-0">
+                學單字 →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: 5 Core English Vocab -->
+      <section id="sec-vocab" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2">
+              <span>📖 核心單字 5 個</span>
+              <span id="vocab-mastered-pill" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">0 / 5 已學會</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">取自本集動畫，例句皆為 3–6 字現在式。點擊喇叭即時朗讀，也可開啟 Google 原始發音連結。</p>
+          </div>
+        </div>
+        <div id="vocab-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- Section 3: 3 Basic Japanese Words -->
+      <section id="sec-japanese" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">🇯🇵 輕鬆學日語（3 個超基本平假名）</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">精選與本週主題相關、2–3 個平假名的超入門單字，搭配慢速發音輕鬆記！</p>
+        </div>
+        <div id="japanese-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- Section 4: Sentence Pattern & 4-Line Dialogue -->
+      <section id="sec-dialogue" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">💬 實用句型 & 4 句短對話</h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">每句 3–6 字現在式，跟著角色慢速念一遍！</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-toggle-zh" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              <i data-lucide="eye-off" class="w-3.5 h-3.5"></i>
+              <span id="toggle-zh-label">隱藏中文練習</span>
+            </button>
+            <button id="btn-play-all-dialogue" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition">
+              <i data-lucide="volume-2" class="w-4 h-4"></i>
+              <span>慢速播放整段對話</span>
+            </button>
+            <a id="dialogue-tts-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 transition">
+              <i data-lucide="headphones" class="w-3.5 h-3.5"></i>
+              <span>Google 慢速音檔</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pattern Highlight -->
+        <div class="rounded-2xl bg-gradient-to-r from-violet-50 to-indigo-50 border border-indigo-200/70 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-indigo-600 mb-1">本課必學句型</div>
+            <div id="pattern-en" class="text-lg sm:text-xl font-black text-slate-900"></div>
+            <div id="pattern-zh" class="text-sm text-slate-600 mt-0.5 font-medium"></div>
+          </div>
+          <button id="btn-play-pattern" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-indigo-200 text-indigo-700 hover:bg-indigo-50 text-xs font-bold shadow-sm transition shrink-0 self-start sm:self-center">
+            <i data-lucide="volume-2" class="w-4 h-4"></i>
+            <span>聽句型發音</span>
+          </button>
+        </div>
+
+        <!-- 4-Line Dialogue Bubbles -->
+        <div id="dialogue-list" class="space-y-3"></div>
+      </section>
+
+      <!-- Section 5: 6-Question Interactive Quiz + Error Analytics + One-Time Similar Retest -->
+      <section id="sec-quiz" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">✍️ 互動小測驗（共 6 題）</h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">第 1–2 題聽力、第 3–4 題單字句型、第 5 題中翻英填空、第 6 題日語詞意。有錯題會自動提供簡單複習與類似題再測 1 次！</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-sm font-extrabold">
+              目前得分：<span id="quiz-score-now" class="text-indigo-600">0</span> / 6
+            </div>
+            <button id="btn-reset-quiz" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold text-slate-600 bg-white border border-slate-200 hover:bg-slate-50 transition">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+              <span>重新作答</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Error-Type Analytics Strip -->
+        <div class="rounded-2xl bg-slate-50 border border-slate-200/80 p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="text-sm font-extrabold text-slate-800">📊 累積錯誤題型與錯誤率紀錄</span>
+              <span id="weakest-type-badge" class="hidden px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-rose-700"></span>
+            </div>
+            <button id="btn-clear-stats" type="button" class="text-xs font-semibold text-slate-500 hover:text-rose-600 transition">
+              重設錯誤統計
+            </button>
+          </div>
+          <div id="inline-error-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-2.5"></div>
+        </div>
+
+        <div id="quiz-container" class="space-y-4"></div>
+
+        <!-- Quiz Result Banner -->
+        <div id="quiz-complete-banner" class="hidden rounded-2xl p-5 border text-center space-y-2">
+          <div id="quiz-complete-emoji" class="text-3xl"></div>
+          <div id="quiz-complete-title" class="text-lg font-black"></div>
+          <p id="quiz-complete-desc" class="text-sm"></p>
+          <div id="retest-trigger-wrap" class="pt-2 hidden">
+            <button id="btn-start-retest" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-extrabold shadow-sm transition">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              <span id="btn-start-retest-label">開始錯題重點複習＋類似題再測（限 1 次）</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- One-Time Review & Similar Retest Panel (反覆一次就好) -->
+        <div id="retest-panel" class="hidden rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 p-5 space-y-4 fade-in">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-indigo-200/70 pb-3">
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-[11px] font-bold mb-1">
+                <span>🎯 錯題補強・反覆一次就好</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-extrabold text-slate-900">先看重點小複習，再用類似題再測一次！</h3>
+            </div>
+            <div class="text-xs font-extrabold text-indigo-700 bg-white px-3 py-1.5 rounded-xl border border-indigo-200 shrink-0">
+              補救進度：<span id="retest-score-label">0 / 0</span>
+            </div>
+          </div>
+
+          <div id="retest-items-container" class="space-y-4"></div>
+
+          <!-- One-Time Retest Completion Summary -->
+          <div id="retest-done-banner" class="hidden rounded-xl p-4 bg-white border border-indigo-200 text-center space-y-1">
+            <div id="retest-done-title" class="text-base font-black text-indigo-900"></div>
+            <p id="retest-done-desc" class="text-xs sm:text-sm text-slate-600"></p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Modal: Error Analytics Full Report -->
+  <div id="modal-errors" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="p-5 border-b border-slate-100 flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-900">📊 測驗錯誤題型與比例報表</h3>
+          <p class="text-xs text-slate-500 mt-0.5">跨本週三個主題自動累積統計，協助家長與學生找出最常錯的題型。</p>
+        </div>
+        <button id="close-errors" type="button" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-4">
+        <div id="modal-error-overview" class="grid grid-cols-3 gap-3"></div>
+        <div id="modal-error-bars" class="space-y-3"></div>
+        <div id="modal-error-tip" class="rounded-xl bg-amber-50 border border-amber-200 p-3.5 text-xs text-amber-900 leading-relaxed"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: 12-Topic ISO Week Roadmap -->
+  <div id="modal-roadmap" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="p-5 border-b border-slate-100 flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-900">📅 12 主題輪替總覽（ISO 週次 % 12）</h3>
+          <p class="text-xs text-slate-500 mt-0.5">每週依 ISO 週次取餘數決定起始主題，並連續安排三個教學主題。</p>
+        </div>
+        <button id="close-roadmap" type="button" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-4">
+        <div class="flex flex-wrap items-center gap-3 bg-indigo-50/80 border border-indigo-200/70 rounded-xl p-3.5">
+          <label for="sim-week-input" class="text-xs font-bold text-indigo-900">試算任意 ISO 週次（1–53）：</label>
+          <input id="sim-week-input" type="number" min="1" max="53" value="49" class="w-20 px-2.5 py-1 rounded-lg border border-indigo-300 bg-white text-sm font-bold text-center text-indigo-900 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <span id="sim-week-result" class="text-xs font-semibold text-indigo-700"></span>
+        </div>
+        <div id="roadmap-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Audio Player Bar (Google TTS MP3 + SpeechSynthesis Fallback) -->
+  <div id="audio-bar" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-xl bg-slate-900 text-white rounded-2xl shadow-2xl border border-slate-700/80 px-4 py-3 flex flex-col gap-2">
+    <div class="flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span id="audio-bar-status" class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+        <span id="audio-bar-text" class="text-xs sm:text-sm font-bold truncate">正在播放發音...</span>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <a id="audio-bar-ext" href="#" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-bold transition">新分頁播放 ↗</a>
+        <button id="audio-bar-close" type="button" class="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800" aria-label="關閉播放器">✕</button>
+      </div>
+    </div>
+    <audio id="tts-audio-player" controls referrerpolicy="no-referrer" class="w-full h-8 rounded-lg"></audio>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-lg"></div>
+
+  <script>
+    // =========================================================
+    // 1. 12-Topic Weekly Rotation Data (Step 1) & Question Types
+    // =========================================================
+    const ALL_TOPICS = [
+      { id: 0, name: "自我介紹與朋友", emoji: "👋" },
+      { id: 1, name: "學校生活與社團", emoji: "🏫" },
+      { id: 2, name: "食物與便當", emoji: "🍱" },
+      { id: 3, name: "運動與比賽", emoji: "🏃" },
+      { id: 4, name: "冒險與旅行", emoji: "🧭" },
+      { id: 5, name: "家人與寵物", emoji: "🐶" },
+      { id: 6, name: "天氣與季節", emoji: "🌦️" },
+      { id: 7, name: "魔法與奇幻", emoji: "✨" },
+      { id: 8, name: "夢想與職業", emoji: "🚀" },
+      { id: 9, name: "感情與表情", emoji: "😊" },
+      { id: 10, name: "數字時間與日常作息", emoji: "⏰" },
+      { id: 11, name: "節慶與假期", emoji: "🎉" }
+    ];
+
+    const QUESTION_TYPES = [
+      { key: "listening", label: "聽力題", short: "聽力", color: "indigo", tip: "建議先用慢速播放聽 2 遍，抓住關鍵名詞和動詞再選中文意思！" },
+      { key: "mcq", label: "英文單字／句型", short: "單字句型", color: "sky", tip: "作答前先回頭看一眼核心單字卡和本課必學句型，注意固定搭配。" },
+      { key: "fill", label: "中翻英填空", short: "中翻英填空", color: "amber", tip: "多念幾次單字並看 KK 音標拆音節記拼字，遇到不確定可先點首字母提示。" },
+      { key: "ja_mcq", label: "日語詞意選擇", short: "日語詞意", color: "rose", tip: "搭配 emoji 圖像和慢速日語發音一起記，2–3 個平假名很快就能背起來！" }
+    ];
+
+    const CURRENT_ISO_WEEK = 49; // 2026-12-06 -> ISO Week 49 -> 49 % 12 = 1
+
+    // =========================================================
+    // 2. Step 6 Google Translate TTS URL Builder
+    // =========================================================
+    function buildEnNormalTTS(text) {
+      return "https://translate.google.com/translate_tts?ie=UTF-8&tl=en&client=tw-ob&q=" + encodeURIComponent(text);
+    }
+    function buildEnSlowTTS(text) {
+      return "https://translate.google.com/translate_tts?ie=UTF-8&tl=en&client=tw-ob&ttsspeed=0.24&q=" + encodeURIComponent(text);
+    }
+    function buildJaSlowTTS(kana) {
+      return "https://translate.google.com/translate_tts?ie=UTF-8&tl=ja&client=tw-ob&ttsspeed=0.24&q=" + encodeURIComponent(kana);
+    }
+
+    // =========================================================
+    // 3. Verified Weekly 3 Lessons + Review & 1-Time Retest Bank
+    // =========================================================
+    let TRACKS = [];
+    let WEEKLY_LESSONS = [];
+    let ACTIVE_TRACK_ID = "a2-junior";
+    let ACTIVE_ISO_WEEK = 49;
+    let ACTIVE_DATE_LABEL = "2026-12-06";
+    let SITE_PASSCODE = "2026";
+    const UNLOCK_KEY = "kevin_academy_unlocked_v1";
+
+    function isUnlocked() {
+      try {
+        return localStorage.getItem(UNLOCK_KEY) === SITE_PASSCODE;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function applyGateVisibility() {
+      const gate = document.getElementById("passcode-gate");
+      if (!gate) return;
+      if (!SITE_PASSCODE || isUnlocked()) {
+        gate.classList.add("hidden");
+      } else {
+        gate.classList.remove("hidden");
+      }
+    }
+
+    function selectTrack(trackId) {
+      const track = TRACKS.find(t => t.id === trackId) || TRACKS[0];
+      if (!track) return;
+      ACTIVE_TRACK_ID = track.id;
+      WEEKLY_LESSONS = Array.isArray(track.lessons) ? track.lessons : [];
+      state.activeLessonId = WEEKLY_LESSONS.length > 0 ? WEEKLY_LESSONS[0].id : "";
+      renderTrackSwitcher();
+      const ws = document.getElementById("lesson-workspace");
+      const emptyPanel = document.getElementById("empty-track-panel");
+      if (WEEKLY_LESSONS.length === 0) {
+        renderTopSelector();
+        if (ws) ws.classList.add("hidden");
+        if (emptyPanel) {
+          emptyPanel.classList.remove("hidden");
+          document.getElementById("empty-track-title").textContent = `${track.name} — 尚未新增本程度教材`;
+        }
+      } else {
+        if (ws) ws.classList.remove("hidden");
+        if (emptyPanel) emptyPanel.classList.add("hidden");
+        renderAll();
+      }
+      lucide.createIcons();
+    }
+
+    function renderTrackSwitcher() {
+      const bar = document.getElementById("track-switcher-bar");
+      if (!bar) return;
+      bar.innerHTML = "";
+      TRACKS.forEach((t) => {
+        const active = t.id === ACTIVE_TRACK_ID;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition ${
+          active
+            ? "bg-slate-900 text-white border-slate-900 shadow-sm"
+            : "bg-white text-slate-600 border-slate-200 hover:border-indigo-300 hover:text-indigo-700"
+        }`;
+        btn.innerHTML = `<span>${t.name}</span><span class="px-2 py-0.5 rounded-md text-[10px] ${active ? "bg-indigo-500 text-white" : "bg-slate-100 text-slate-500"}">${t.badge || ""}</span>`;
+        btn.addEventListener("click", () => selectTrack(t.id));
+        bar.appendChild(btn);
+      });
+    }
+
+    async function loadLessonsFromJson() {
+      try {
+        const res = await fetch("./lessons.json?v=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        if (data && typeof data.passcode === "string") {
+          SITE_PASSCODE = data.passcode.trim();
+        }
+        if (data && Array.isArray(data.tracks) && data.tracks.length > 0) {
+          TRACKS = data.tracks;
+        } else if (data && Array.isArray(data.lessons) && data.lessons.length > 0) {
+          TRACKS = [{ id: "default", name: "預設英語課程", badge: "A2", lessons: data.lessons }];
+        } else {
+          throw new Error("lessons.json 格式不正確");
+        }
+        ACTIVE_ISO_WEEK = Number(data.isoWeek) || 49;
+        ACTIVE_DATE_LABEL = data.dateLabel || "2026-12-06";
+        const badge = document.getElementById("week-banner-badge");
+        if (badge) {
+          badge.textContent = `${ACTIVE_DATE_LABEL}｜ISO 第 ${ACTIVE_ISO_WEEK} 週（${ACTIVE_ISO_WEEK} % 12 = ${ACTIVE_ISO_WEEK % 12}）`;
+        }
+        const simInput = document.getElementById("sim-week-input");
+        if (simInput) simInput.value = ACTIVE_ISO_WEEK;
+        applyGateVisibility();
+        selectTrack(TRACKS[0].id);
+        return true;
+      } catch (err) {
+        applyGateVisibility();
+        const errBox = document.getElementById("json-load-error");
+        if (errBox) {
+          errBox.classList.remove("hidden");
+          errBox.textContent = "⚠️ 無法讀取 lessons.json（" + err.message + "）。若您剛在手機上編輯過 lessons.json，請檢查逗號或引號格式是否正確；若在本機直接雙擊開啟，請改從 GitHub Pages 網址開啟。";
+        }
+        return false;
+      }
+    }
+    // =========================================================
+    // 4. App State & Persistence (with Error Stats + 1-Time Retest)
+    // =========================================================
+    const STORAGE_KEY = "kevin_weekly_english_w49_v2";
+
+    function createEmptyErrorStats() {
+      return {
+        listening: { attempts: 0, errors: 0 },
+        mcq: { attempts: 0, errors: 0 },
+        fill: { attempts: 0, errors: 0 },
+        ja_mcq: { attempts: 0, errors: 0 }
+      };
+    }
+
+    let state = {
+      activeLessonId: "lesson-1",
+      hideDialogueZh: false,
+      activeJsonTab: "course",
+      masteredVocab: {}, // { "lesson-1:flower": true }
+      quizAnswers: {},   // { "lesson-1": { 0: { picked: "A", correct: true }, ... } }
+      retestState: {},   // { "lesson-1": { started: false, finished: false, wrongIndices: [], answers: {} } }
+      bestScores: {},    // { "lesson-1": 6 }
+      errorStats: createEmptyErrorStats()
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            state.masteredVocab = parsed.masteredVocab || {};
+            state.bestScores = parsed.bestScores || {};
+            if (parsed.errorStats) {
+              const base = createEmptyErrorStats();
+              QUESTION_TYPES.forEach(qt => {
+                if (parsed.errorStats[qt.key]) {
+                  base[qt.key] = {
+                    attempts: Number(parsed.errorStats[qt.key].attempts) || 0,
+                    errors: Number(parsed.errorStats[qt.key].errors) || 0
+                  };
+                }
+              });
+              state.errorStats = base;
+            }
+          }
+        }
+      } catch (e) {
+        // Ignore storage errors in sandboxed iframes
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          masteredVocab: state.masteredVocab,
+          bestScores: state.bestScores,
+          errorStats: state.errorStats
+        }));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function getActiveLesson() {
+      return WEEKLY_LESSONS.find(l => l.id === state.activeLessonId) || WEEKLY_LESSONS[0];
+    }
+
+    function ensureRetestState(lessonId) {
+      if (!state.retestState[lessonId]) {
+        state.retestState[lessonId] = { started: false, finished: false, wrongIndices: [], answers: {} };
+      }
+      return state.retestState[lessonId];
+    }
+
+    function recordTypeStat(typeKey, isCorrect) {
+      if (!state.errorStats[typeKey]) {
+        state.errorStats[typeKey] = { attempts: 0, errors: 0 };
+      }
+      state.errorStats[typeKey].attempts += 1;
+      if (!isCorrect) {
+        state.errorStats[typeKey].errors += 1;
+      }
+      saveState();
+    }
+
+    function getErrorRate(stat) {
+      if (!stat || stat.attempts <= 0) return 0;
+      return Math.round((stat.errors / stat.attempts) * 100);
+    }
+
+    // =========================================================
+    // 5. Speech Synthesis Engine (Instant Audio + Step 6 Links)
+    // =========================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add("hidden"), 2500);
+    }
+
+    let cachedVoices = [];
+    function refreshVoices() {
+      try {
+        if ("speechSynthesis" in window) {
+          cachedVoices = window.speechSynthesis.getVoices() || [];
+        }
+      } catch (e) {}
+    }
+    if ("speechSynthesis" in window) {
+      refreshVoices();
+      window.speechSynthesis.onvoiceschanged = refreshVoices;
+    }
+
+    function getStep6TtsUrl(text, lang, rate) {
+      const isJa = lang.toLowerCase().startsWith("ja");
+      if (isJa) return buildJaSlowTTS(text);
+      return rate < 0.85 ? buildEnSlowTTS(text) : buildEnNormalTTS(text);
+    }
+
+    let activeSpeakBtn = null;
+    function clearSpeakingPulse() {
+      if (activeSpeakBtn) {
+        activeSpeakBtn.classList.remove("speaking-pulse");
+        activeSpeakBtn = null;
+      }
+    }
+
+    function speakWithWebSpeech(text, lang, rate, btnEl, onFail) {
+      try {
+        if (!("speechSynthesis" in window)) {
+          if (onFail) onFail();
+          return;
+        }
+        window.speechSynthesis.cancel();
+        try { window.speechSynthesis.resume(); } catch (e) {}
+
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = lang;
+        utter.rate = rate;
+
+        refreshVoices();
+        const prefix = lang.toLowerCase().slice(0, 2);
+        const matchVoice = cachedVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang.toLowerCase()))
+          || cachedVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
+        if (matchVoice) utter.voice = matchVoice;
+
+        window.__currentUtterance = utter;
+        let started = false;
+        const watchdog = setTimeout(() => {
+          if (!started && !window.speechSynthesis.speaking) {
+            clearSpeakingPulse();
+            if (onFail) onFail();
+          }
+        }, 700);
+
+        utter.onstart = () => {
+          started = true;
+          clearTimeout(watchdog);
+        };
+        utter.onend = () => {
+          clearTimeout(watchdog);
+          clearSpeakingPulse();
+        };
+        utter.onerror = () => {
+          clearTimeout(watchdog);
+          clearSpeakingPulse();
+          if (onFail) onFail();
+        };
+
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        clearSpeakingPulse();
+        if (onFail) onFail();
+      }
+    }
+
+    function speakText(text, lang = "en-US", rate = 0.95, btnEl = null) {
+      clearSpeakingPulse();
+      if (btnEl) {
+        activeSpeakBtn = btnEl;
+        btnEl.classList.add("speaking-pulse");
+      }
+
+      const cleanText = String(text || "").replace(/\s*\.\.\.\s*/g, ". ").trim();
+      const ttsUrl = getStep6TtsUrl(cleanText, lang, rate);
+      const bar = document.getElementById("audio-bar");
+      const barText = document.getElementById("audio-bar-text");
+      const barExt = document.getElementById("audio-bar-ext");
+      const audioEl = document.getElementById("tts-audio-player");
+
+      const speedTag = lang.toLowerCase().startsWith("ja")
+        ? "日語慢速"
+        : (rate < 0.85 ? "英語慢速" : "英語正常");
+
+      if (bar && barText && barExt && audioEl) {
+        barText.textContent = `🔊 ${speedTag}：${cleanText}`;
+        barExt.href = ttsUrl;
+        bar.classList.remove("hidden");
+
+        // Tier 1: Try real Google Translate TTS MP3 directly in <audio referrerpolicy="no-referrer">
+        audioEl.pause();
+        audioEl.setAttribute("referrerpolicy", "no-referrer");
+        audioEl.src = ttsUrl;
+        audioEl.onended = () => clearSpeakingPulse();
+
+        let fallbackTriggered = false;
+        const triggerFallback = () => {
+          if (fallbackTriggered) return;
+          fallbackTriggered = true;
+          // Tier 2: Fallback to browser Web Speech API
+          speakWithWebSpeech(cleanText, lang, rate, btnEl, () => {
+            // Tier 3: Inform user they can tap the visible player or open in new tab
+            showToast("若瀏覽器限制自動播放，請點下方「新分頁播放 ↗」聽發音！");
+          });
+        };
+
+        audioEl.onerror = triggerFallback;
+        const playPromise = audioEl.play();
+        if (playPromise && typeof playPromise.catch === "function") {
+          playPromise.catch(triggerFallback);
+        }
+      } else {
+        speakWithWebSpeech(cleanText, lang, rate, btnEl, () => {
+          showToast("語音無法自動播放，請點擊 Google 發音連結。");
+        });
+      }
+    }
+
+    // =========================================================
+    // 6. Render Functions
+    // =========================================================
+    function renderTopSelector() {
+      const grid = document.getElementById("topic-selector-grid");
+      grid.innerHTML = "";
+
+      let completedUnits = 0;
+      let totalMasteredVocab = 0;
+
+      WEEKLY_LESSONS.forEach((lesson) => {
+        const isActive = lesson.id === state.activeLessonId;
+        const masteredCount = lesson.course.vocab.filter(v => state.masteredVocab[`${lesson.id}:${v.word}`]).length;
+        totalMasteredVocab += masteredCount;
+        const bestScore = state.bestScores[lesson.id] || 0;
+        const isDone = bestScore >= 4;
+        if (isDone) completedUnits++;
+
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = `text-left p-4 rounded-xl border-2 transition-all flex flex-col justify-between gap-3 ${
+          isActive
+            ? "border-indigo-600 bg-indigo-50/50 shadow-sm"
+            : "border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50/60"
+        }`;
+
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-2 w-full">
+            <div class="flex items-center gap-2">
+              <span class="text-2xl">${lesson.emoji}</span>
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider ${isActive ? "text-indigo-600" : "text-slate-400"}">
+                  ${lesson.dayLabel}・主題 #${lesson.topicIndex}
+                </div>
+                <div class="font-extrabold text-slate-900 text-base">${lesson.topicName}</div>
+              </div>
+            </div>
+            ${isDone ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-bold shrink-0">已完成 ✓</span>` : ""}
+          </div>
+          <div class="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100 w-full">
+            <span>⏱ ${lesson.audit.duration_mmss}｜${lesson.video.channel}</span>
+            <span class="font-bold ${bestScore >= 5 ? "text-emerald-600" : "text-slate-600"}">測驗 ${bestScore}/6</span>
+          </div>
+        `;
+
+        card.addEventListener("click", () => {
+          state.activeLessonId = lesson.id;
+          renderAll();
+        });
+        grid.appendChild(card);
+      });
+
+      const totalLessons = WEEKLY_LESSONS.length;
+      const totalVocab = WEEKLY_LESSONS.reduce((acc, l) => acc + ((l.course && l.course.vocab) ? l.course.vocab.length : 0), 0);
+      const pct = totalLessons > 0 ? Math.round((completedUnits / totalLessons) * 100) : 0;
+      document.getElementById("weekly-progress-label").textContent = `${completedUnits} / ${totalLessons} 單元`;
+      document.getElementById("weekly-progress-bar").style.width = `${pct}%`;
+      document.getElementById("weekly-vocab-summary").textContent = `已學會 ${totalMasteredVocab} / ${totalVocab} 個單字`;
+    }
+
+    function renderVideoSection(lesson) {
+      document.getElementById("lesson-day-badge").textContent = `${lesson.dayLabel}｜主題 #${lesson.topicIndex} ${lesson.topicName}`;
+      document.getElementById("lesson-cefr-badge").textContent = `CEFR ${lesson.audit.cefr_level}・${lesson.audit.speech_speed === "slow" ? "慢速清晰" : "正常語速"}`;
+      document.getElementById("lesson-duration-badge").textContent = `時長 ${lesson.audit.duration_mmss}`;
+      document.getElementById("lesson-funny-badge").textContent = `好笑指數 ${"★".repeat(lesson.audit.funny_score_1to5)}${"☆".repeat(5 - lesson.audit.funny_score_1to5)}`;
+      document.getElementById("lesson-title").textContent = lesson.video.title;
+      document.getElementById("lesson-channel").textContent = `頻道：${lesson.video.channel}`;
+      document.getElementById("lesson-yt-link").href = lesson.video.url;
+
+      const iframe = document.getElementById("lesson-yt-iframe");
+      const targetSrc = `https://www.youtube.com/embed/${lesson.video.videoId}`;
+      if (iframe.getAttribute("data-vid") !== lesson.video.videoId) {
+        iframe.src = targetSrc;
+        iframe.setAttribute("data-vid", lesson.video.videoId);
+      }
+
+      document.getElementById("watch-task-text").textContent = lesson.course.watch_task_zh;
+      document.getElementById("funny-point-text").textContent = lesson.course.funny_point_zh;
+
+      document.getElementById("audit-summary-zh").textContent = lesson.audit.summary_zh_tw;
+      const linesUl = document.getElementById("audit-sample-lines");
+      linesUl.innerHTML = lesson.audit.sample_lines_heard.map(line => `<li>"${line}"</li>`).join("");
+      document.getElementById("audit-summary-box").classList.add("hidden");
+    }
+
+    function renderVocabSection(lesson) {
+      const grid = document.getElementById("vocab-grid");
+      grid.innerHTML = "";
+      let masteredCount = 0;
+
+      lesson.course.vocab.forEach((v) => {
+        const key = `${lesson.id}:${v.word}`;
+        const isMastered = !!state.masteredVocab[key];
+        if (isMastered) masteredCount++;
+
+        const card = document.createElement("div");
+        card.className = `rounded-2xl border p-4 flex flex-col justify-between gap-3 transition ${
+          isMastered ? "bg-emerald-50/40 border-emerald-300" : "bg-slate-50/60 border-slate-200/90 hover:border-indigo-300"
+        }`;
+
+        const wordTTS = buildEnNormalTTS(v.word);
+
+        card.innerHTML = `
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-xl font-black text-slate-900 tracking-tight">${v.word}</div>
+                <div class="text-xs font-mono text-indigo-600 mt-0.5">${v.kk}</div>
+              </div>
+              <button type="button" class="btn-master px-2.5 py-1 rounded-lg text-xs font-bold border transition ${
+                isMastered
+                  ? "bg-emerald-600 text-white border-emerald-600"
+                  : "bg-white text-slate-500 border-slate-200 hover:border-emerald-400 hover:text-emerald-700"
+              }">
+                ${isMastered ? "已學會 ✓" : "標記學會"}
+              </button>
+            </div>
+            <div class="mt-2 inline-block px-2.5 py-0.5 rounded-md bg-white border border-slate-200 text-sm font-bold text-slate-800">${v.zh}</div>
+            <div class="mt-3 pt-3 border-t border-slate-200/70 space-y-1">
+              <div class="text-sm font-semibold text-slate-800">${v.example}</div>
+              <div class="text-xs text-slate-500">${v.example_zh}</div>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 pt-2">
+            <button type="button" class="btn-speak-word inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+              <span>念單字</span>
+            </button>
+            <button type="button" class="btn-speak-ex inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition">
+              <i data-lucide="play" class="w-3.5 h-3.5 text-indigo-600"></i>
+              <span>念例句</span>
+            </button>
+            <a href="${wordTTS}" target="_blank" rel="noopener noreferrer" title="開啟 Google 原始單字發音" class="ml-auto inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-600 hover:underline">
+              <span>Google 發音</span>
+              <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
+          </div>
+        `;
+
+        card.querySelector(".btn-master").addEventListener("click", () => {
+          state.masteredVocab[key] = !state.masteredVocab[key];
+          saveState();
+          renderTopSelector();
+          renderVocabSection(lesson);
+          lucide.createIcons();
+        });
+
+        card.querySelector(".btn-speak-word").addEventListener("click", (e) => {
+          speakText(v.word, "en-US", 0.95, e.currentTarget);
+        });
+
+        card.querySelector(".btn-speak-ex").addEventListener("click", (e) => {
+          speakText(v.example, "en-US", 0.9, e.currentTarget);
+        });
+
+        grid.appendChild(card);
+      });
+
+      document.getElementById("vocab-mastered-pill").textContent = `${masteredCount} / 5 已學會`;
+    }
+
+    function renderJapaneseSection(lesson) {
+      const grid = document.getElementById("japanese-grid");
+      grid.innerHTML = "";
+
+      lesson.course.japanese.forEach((item) => {
+        const ttsUrl = buildJaSlowTTS(item.kana);
+        const card = document.createElement("div");
+        card.className = "rounded-2xl bg-rose-50/50 border border-rose-200/70 p-4 flex flex-col items-center text-center gap-2";
+        card.innerHTML = `
+          <div class="text-4xl">${item.emoji}</div>
+          <div class="text-2xl font-black text-slate-900 tracking-wide">${item.kana}</div>
+          <div class="text-xs font-mono font-semibold text-rose-600">${item.romaji}</div>
+          <div class="text-sm font-bold text-slate-700">${item.zh}</div>
+          <div class="flex items-center gap-2 mt-2">
+            <button type="button" class="btn-speak-ja inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold transition">
+              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+              <span>慢速發音</span>
+            </button>
+            <a href="${ttsUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-rose-200 text-rose-700 hover:bg-rose-50 text-xs font-semibold transition">
+              <span>Google 音檔</span>
+              <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
+          </div>
+        `;
+        card.querySelector(".btn-speak-ja").addEventListener("click", (e) => {
+          speakText(item.kana, "ja-JP", 0.72, e.currentTarget);
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    function renderDialogueSection(lesson) {
+      document.getElementById("pattern-en").textContent = lesson.course.pattern.en;
+      document.getElementById("pattern-zh").textContent = lesson.course.pattern.zh;
+
+      const joinedDialogue = lesson.course.dialogue.map(d => d.en).join(" ");
+      document.getElementById("dialogue-tts-link").href = buildEnSlowTTS(joinedDialogue);
+      document.getElementById("toggle-zh-label").textContent = state.hideDialogueZh ? "顯示中文翻譯" : "隱藏中文練習";
+
+      const list = document.getElementById("dialogue-list");
+      list.innerHTML = "";
+
+      lesson.course.dialogue.forEach((line, idx) => {
+        const isRight = idx % 2 === 1;
+        const row = document.createElement("div");
+        row.className = `flex items-start gap-3 ${isRight ? "sm:flex-row-reverse" : ""}`;
+
+        row.innerHTML = `
+          <div class="w-10 h-10 rounded-full flex items-center justify-center font-black text-xs shrink-0 ${
+            isRight ? "bg-amber-100 text-amber-800" : "bg-indigo-100 text-indigo-800"
+          }">
+            ${line.speaker.slice(0, 2).toUpperCase()}
+          </div>
+          <div class="flex-1 max-w-xl rounded-2xl p-3.5 border ${
+            isRight ? "bg-amber-50/60 border-amber-200/70" : "bg-slate-50 border-slate-200/80"
+          }">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="text-xs font-extrabold text-slate-600">${line.speaker}</span>
+              <button type="button" class="btn-speak-line inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 hover:border-indigo-300 text-indigo-600 text-[11px] font-bold transition">
+                <i data-lucide="volume-2" class="w-3 h-3"></i>
+                <span>慢速念</span>
+              </button>
+            </div>
+            <div class="text-base font-bold text-slate-900">${line.en}</div>
+            <div class="text-xs text-slate-500 mt-1 ${state.hideDialogueZh ? "hidden" : ""}">${line.zh}</div>
+          </div>
+        `;
+
+        row.querySelector(".btn-speak-line").addEventListener("click", (e) => {
+          speakText(line.en, "en-US", 0.7, e.currentTarget);
+        });
+
+        list.appendChild(row);
+      });
+    }
+
+    function renderErrorAnalyticsStrip() {
+      const container = document.getElementById("inline-error-stats");
+      container.innerHTML = "";
+
+      let weakest = null;
+      QUESTION_TYPES.forEach((qt) => {
+        const st = state.errorStats[qt.key] || { attempts: 0, errors: 0 };
+        const rate = getErrorRate(st);
+        if (st.errors > 0 && (!weakest || rate > weakest.rate || (rate === weakest.rate && st.errors > weakest.errors))) {
+          weakest = { label: qt.short, rate, errors: st.errors };
+        }
+
+        const card = document.createElement("div");
+        card.className = "rounded-xl bg-white border border-slate-200/90 p-3 space-y-1.5";
+        card.innerHTML = `
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-bold text-slate-700">${qt.short}</span>
+            <span class="font-extrabold ${rate >= 40 ? "text-rose-600" : rate > 0 ? "text-amber-600" : "text-emerald-600"}">
+              ${st.attempts > 0 ? `錯 ${rate}%` : "尚無紀錄"}
+            </span>
+          </div>
+          <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+            <div class="h-full rounded-full transition-all duration-300 ${rate >= 40 ? "bg-rose-500" : rate > 0 ? "bg-amber-400" : "bg-emerald-400"}" style="width: ${st.attempts > 0 ? Math.max(rate, 6) : 0}%"></div>
+          </div>
+          <div class="text-[11px] text-slate-500">錯 ${st.errors} 題 / 共 ${st.attempts} 題</div>
+        `;
+        container.appendChild(card);
+      });
+
+      const weakBadge = document.getElementById("weakest-type-badge");
+      if (weakest) {
+        weakBadge.textContent = `最需加強：${weakest.label}（錯誤率 ${weakest.rate}%）`;
+        weakBadge.classList.remove("hidden");
+      } else {
+        weakBadge.classList.add("hidden");
+      }
+    }
+
+    function renderQuizSection(lesson) {
+      renderErrorAnalyticsStrip();
+
+      const container = document.getElementById("quiz-container");
+      container.innerHTML = "";
+
+      if (!state.quizAnswers[lesson.id]) {
+        state.quizAnswers[lesson.id] = {};
+      }
+      const answers = state.quizAnswers[lesson.id];
+
+      lesson.course.quiz.forEach((q, idx) => {
+        const userAns = answers[idx];
+        const card = document.createElement("div");
+        card.className = "rounded-2xl border border-slate-200/90 bg-slate-50/40 p-4 sm:p-5 space-y-3";
+
+        const badgeMap = {
+          listening: { text: `第 ${idx + 1} 題・聽力題`, cls: "bg-indigo-100 text-indigo-700" },
+          mcq: { text: `第 ${idx + 1} 題・單字句型`, cls: "bg-sky-100 text-sky-700" },
+          fill: { text: `第 ${idx + 1} 題・中翻英填空`, cls: "bg-amber-100 text-amber-800" },
+          ja_mcq: { text: `第 ${idx + 1} 題・日語詞意`, cls: "bg-rose-100 text-rose-700" }
+        };
+        const badge = badgeMap[q.type];
+
+        let html = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-extrabold ${badge.cls}">${badge.text}</span>
+            ${userAns ? `<span class="text-xs font-extrabold ${userAns.correct ? "text-emerald-600" : "text-rose-600"}">${userAns.correct ? "答對了！✓" : "答錯了 ✗（已記錄題型）"}</span>` : ""}
+          </div>
+        `;
+
+        if (q.type === "listening") {
+          const slowUrl = buildEnSlowTTS(q.listen_en);
+          html += `
+            <p class="text-sm sm:text-base font-bold text-slate-900">${q.question_zh}</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" class="btn-listen-q inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition">
+                <i data-lucide="volume-2" class="w-4 h-4"></i>
+                <span>播放聽力音檔（慢速）</span>
+              </button>
+              <a href="${slowUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">
+                <span>Google 慢速連結</span>
+                <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          `;
+        } else {
+          html += `<p class="text-sm sm:text-base font-bold text-slate-900">${q.question}</p>`;
+        }
+
+        if (q.type === "fill") {
+          const val = userAns ? userAns.picked : "";
+          html += `
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <input type="text" class="fill-input px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm font-bold text-slate-900 w-48 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="輸入 1 個英文單字..." value="${val}" ${userAns ? "disabled" : ""} />
+              <button type="button" class="btn-check-fill px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white text-xs font-bold transition" ${userAns ? "disabled" : ""}>送出答案</button>
+              <button type="button" class="btn-hint-fill px-3 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 text-xs font-semibold transition" ${userAns ? "disabled" : ""}>提示首字母</button>
+            </div>
+          `;
+        } else {
+          html += `<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">`;
+          q.options.forEach((opt) => {
+            const letter = opt.slice(0, 1);
+            let btnCls = "bg-white border-slate-200 text-slate-800 hover:border-indigo-400 hover:bg-indigo-50/40";
+            if (userAns) {
+              if (letter === q.answer) {
+                btnCls = "bg-emerald-50 border-emerald-500 text-emerald-900 font-bold";
+              } else if (letter === userAns.picked && !userAns.correct) {
+                btnCls = "bg-rose-50 border-rose-400 text-rose-800";
+              } else {
+                btnCls = "bg-white border-slate-200 text-slate-400 opacity-75";
+              }
+            }
+            html += `<button type="button" data-letter="${letter}" class="btn-opt text-left px-3.5 py-2.5 rounded-xl border text-sm font-medium transition ${btnCls}" ${userAns ? "disabled" : ""}>${opt}</button>`;
+          });
+          html += `</div>`;
+        }
+
+        if (userAns) {
+          html += `
+            <div class="rounded-xl p-3 text-xs leading-relaxed ${
+              userAns.correct ? "bg-emerald-50 text-emerald-900 border border-emerald-200" : "bg-rose-50 text-rose-900 border border-rose-200"
+            }">
+              <span class="font-extrabold">${userAns.correct ? "解析：" : `正確答案是 ${q.answer}。解析：`}</span>${q.explain_zh}
+            </div>
+          `;
+        }
+
+        card.innerHTML = html;
+
+        const listenBtn = card.querySelector(".btn-listen-q");
+        if (listenBtn) {
+          listenBtn.addEventListener("click", (e) => {
+            speakText(q.listen_en, "en-US", 0.68, e.currentTarget);
+          });
+        }
+
+        card.querySelectorAll(".btn-opt").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const picked = btn.getAttribute("data-letter");
+            submitQuizAnswer(lesson, idx, picked, picked === q.answer);
+          });
+        });
+
+        const checkFillBtn = card.querySelector(".btn-check-fill");
+        const fillInput = card.querySelector(".fill-input");
+        const hintFillBtn = card.querySelector(".btn-hint-fill");
+        if (checkFillBtn && fillInput) {
+          const handleFill = () => {
+            const raw = fillInput.value.trim();
+            if (!raw) {
+              showToast("請先輸入英文單字再送出！");
+              return;
+            }
+            const isCorrect = raw.toLowerCase() === q.answer.toLowerCase();
+            submitQuizAnswer(lesson, idx, raw, isCorrect);
+          };
+          checkFillBtn.addEventListener("click", handleFill);
+          fillInput.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") handleFill();
+          });
+          if (hintFillBtn) {
+            hintFillBtn.addEventListener("click", () => {
+              showToast(`提示：答案是 "${q.answer[0]}" 開頭，共 ${q.answer.length} 個字母！`);
+            });
+          }
+        }
+
+        container.appendChild(card);
+      });
+
+      updateQuizScoreUI(lesson);
+      renderRetestPanel(lesson);
+    }
+
+    function submitQuizAnswer(lesson, qIdx, picked, correct) {
+      if (!state.quizAnswers[lesson.id]) state.quizAnswers[lesson.id] = {};
+      if (state.quizAnswers[lesson.id][qIdx]) return; // Prevent double counting
+
+      const q = lesson.course.quiz[qIdx];
+      state.quizAnswers[lesson.id][qIdx] = { picked, correct };
+      recordTypeStat(q.type, correct);
+
+      const answers = state.quizAnswers[lesson.id];
+      const answeredCount = Object.keys(answers).length;
+      const score = Object.values(answers).filter(a => a.correct).length;
+
+      if (score > (state.bestScores[lesson.id] || 0)) {
+        state.bestScores[lesson.id] = score;
+        saveState();
+      }
+
+      // Prepare wrongIndices when all 6 questions are answered
+      if (answeredCount === 6) {
+        const rs = ensureRetestState(lesson.id);
+        if (!rs.started && !rs.finished) {
+          rs.wrongIndices = lesson.course.quiz
+            .map((_, i) => i)
+            .filter(i => answers[i] && !answers[i].correct);
+        }
+      }
+
+      renderTopSelector();
+      renderQuizSection(lesson);
+      lucide.createIcons();
+
+      if (answeredCount === 6 && score >= 5 && typeof confetti === "function") {
+        confetti({ particleCount: 70, spread: 65, origin: { y: 0.7 } });
+      }
+    }
+
+    function updateQuizScoreUI(lesson) {
+      const answers = state.quizAnswers[lesson.id] || {};
+      const answeredCount = Object.keys(answers).length;
+      const score = Object.values(answers).filter(a => a.correct).length;
+      document.getElementById("quiz-score-now").textContent = score;
+
+      const banner = document.getElementById("quiz-complete-banner");
+      const retestWrap = document.getElementById("retest-trigger-wrap");
+      const rs = ensureRetestState(lesson.id);
+
+      if (answeredCount === 6) {
+        banner.classList.remove("hidden");
+        const wrongCount = 6 - score;
+        if (score === 6) {
+          banner.className = "rounded-2xl p-5 border border-emerald-200 bg-emerald-50 text-emerald-900 text-center space-y-1.5";
+          document.getElementById("quiz-complete-emoji").textContent = "🏆🎉";
+          document.getElementById("quiz-complete-title").textContent = "太強了！6 題全對滿分通關！";
+          document.getElementById("quiz-complete-desc").textContent = "沒有任何錯題，不需要補考，快去挑戰本週下一個主題吧！";
+          retestWrap.classList.add("hidden");
+        } else {
+          banner.className = "rounded-2xl p-5 border border-amber-200 bg-amber-50 text-amber-900 text-center space-y-1.5";
+          document.getElementById("quiz-complete-emoji").textContent = score >= 4 ? "🌟💪" : "📖💡";
+          document.getElementById("quiz-complete-title").textContent = `完成測驗！得分 ${score} / 6（錯 ${wrongCount} 題）`;
+          document.getElementById("quiz-complete-desc").textContent = rs.finished
+            ? "你已經完成這輪錯題的重點複習與類似題再測（反覆一次結束），表現很棒！"
+            : "系統已抓出你答錯的題型！點擊下方按鈕進行簡單複習＋類似題再測（反覆一次就好）。";
+
+          if (!rs.started && !rs.finished && wrongCount > 0) {
+            document.getElementById("btn-start-retest-label").textContent = `開始 ${wrongCount} 題錯題複習＋類似題再測（限 1 次）`;
+            retestWrap.classList.remove("hidden");
+          } else {
+            retestWrap.classList.add("hidden");
+          }
+        }
+      } else {
+        banner.classList.add("hidden");
+        retestWrap.classList.add("hidden");
+      }
+    }
+
+    // =========================================================
+    // 7. One-Time Review & Similar Retest Renderer (反覆一次就好)
+    // =========================================================
+    function renderRetestPanel(lesson) {
+      const panel = document.getElementById("retest-panel");
+      const rs = ensureRetestState(lesson.id);
+
+      if (!rs.started || rs.wrongIndices.length === 0) {
+        panel.classList.add("hidden");
+        return;
+      }
+
+      panel.classList.remove("hidden");
+      const container = document.getElementById("retest-items-container");
+      container.innerHTML = "";
+
+      const total = rs.wrongIndices.length;
+      const answeredCount = Object.keys(rs.answers).length;
+      const correctCount = Object.values(rs.answers).filter(a => a.correct).length;
+      document.getElementById("retest-score-label").textContent = `${correctCount} / ${total} 題答對`;
+
+      rs.wrongIndices.forEach((origIdx) => {
+        const origQ = lesson.course.quiz[origIdx];
+        const rq = origQ.retest;
+        const userAns = rs.answers[origIdx];
+        const qtMeta = QUESTION_TYPES.find(t => t.key === origQ.type) || { short: "測驗" };
+
+        const card = document.createElement("div");
+        card.className = "rounded-2xl bg-white border border-indigo-200/80 p-4 sm:p-5 space-y-3 shadow-sm";
+
+        let html = `
+          <div class="rounded-xl bg-amber-50/90 border border-amber-200/80 p-3 text-xs sm:text-sm text-amber-950 flex items-start gap-2">
+            <span class="text-base shrink-0">💡</span>
+            <div>
+              <div class="font-extrabold text-amber-900 mb-0.5">原第 ${origIdx + 1} 題（${qtMeta.short}）簡單複習</div>
+              <div class="leading-relaxed">${origQ.review_zh}</div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <span class="px-2.5 py-0.5 rounded-md text-xs font-extrabold bg-indigo-100 text-indigo-700">🔁 類似題再測（限 1 次）</span>
+            ${userAns ? `<span class="text-xs font-extrabold ${userAns.correct ? "text-emerald-600" : "text-rose-600"}">${userAns.correct ? "補救成功！✓" : "這次沒中沒關係 ✗"}</span>` : ""}
+          </div>
+        `;
+
+        if (rq.type === "listening") {
+          const slowUrl = buildEnSlowTTS(rq.listen_en);
+          html += `
+            <p class="text-sm sm:text-base font-bold text-slate-900">${rq.question_zh}</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" class="btn-retest-listen inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition">
+                <i data-lucide="volume-2" class="w-4 h-4"></i>
+                <span>播放類似題音檔（慢速）</span>
+              </button>
+              <a href="${slowUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">
+                <span>Google 慢速連結</span>
+                <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          `;
+        } else {
+          html += `<p class="text-sm sm:text-base font-bold text-slate-900">${rq.question}</p>`;
+        }
+
+        if (rq.type === "fill") {
+          const val = userAns ? userAns.picked : "";
+          html += `
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <input type="text" class="retest-fill-input px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm font-bold text-slate-900 w-48 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder="輸入 1 個英文單字..." value="${val}" ${userAns ? "disabled" : ""} />
+              <button type="button" class="btn-retest-fill px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white text-xs font-bold transition" ${userAns ? "disabled" : ""}>送出答案</button>
+              <button type="button" class="btn-retest-hint px-3 py-2 rounded-xl bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 text-xs font-semibold transition" ${userAns ? "disabled" : ""}>提示首字母</button>
+            </div>
+          `;
+        } else {
+          html += `<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">`;
+          rq.options.forEach((opt) => {
+            const letter = opt.slice(0, 1);
+            let btnCls = "bg-white border-slate-200 text-slate-800 hover:border-indigo-400 hover:bg-indigo-50/40";
+            if (userAns) {
+              if (letter === rq.answer) {
+                btnCls = "bg-emerald-50 border-emerald-500 text-emerald-900 font-bold";
+              } else if (letter === userAns.picked && !userAns.correct) {
+                btnCls = "bg-rose-50 border-rose-400 text-rose-800";
+              } else {
+                btnCls = "bg-white border-slate-200 text-slate-400 opacity-75";
+              }
+            }
+            html += `<button type="button" data-letter="${letter}" class="btn-retest-opt text-left px-3.5 py-2.5 rounded-xl border text-sm font-medium transition ${btnCls}" ${userAns ? "disabled" : ""}>${opt}</button>`;
+          });
+          html += `</div>`;
+        }
+
+        if (userAns) {
+          html += `
+            <div class="rounded-xl p-3 text-xs leading-relaxed ${
+              userAns.correct ? "bg-emerald-50 text-emerald-900 border border-emerald-200" : "bg-rose-50 text-rose-900 border border-rose-200"
+            }">
+              <span class="font-extrabold">${userAns.correct ? "解析：" : `正確答案是 ${rq.answer}。解析：`}</span>${rq.explain_zh}
+            </div>
+          `;
+        }
+
+        card.innerHTML = html;
+
+        const listenBtn = card.querySelector(".btn-retest-listen");
+        if (listenBtn) {
+          listenBtn.addEventListener("click", (e) => {
+            speakText(rq.listen_en, "en-US", 0.68, e.currentTarget);
+          });
+        }
+
+        card.querySelectorAll(".btn-retest-opt").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const picked = btn.getAttribute("data-letter");
+            submitRetestAnswer(lesson, origIdx, picked, picked === rq.answer);
+          });
+        });
+
+        const fillBtn = card.querySelector(".btn-retest-fill");
+        const fillInput = card.querySelector(".retest-fill-input");
+        const hintBtn = card.querySelector(".btn-retest-hint");
+        if (fillBtn && fillInput) {
+          const handleFill = () => {
+            const raw = fillInput.value.trim();
+            if (!raw) {
+              showToast("請先輸入英文單字再送出！");
+              return;
+            }
+            const isCorrect = raw.toLowerCase() === rq.answer.toLowerCase();
+            submitRetestAnswer(lesson, origIdx, raw, isCorrect);
+          };
+          fillBtn.addEventListener("click", handleFill);
+          fillInput.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") handleFill();
+          });
+          if (hintBtn) {
+            hintBtn.addEventListener("click", () => {
+              showToast(`提示：答案是 "${rq.answer[0]}" 開頭，共 ${rq.answer.length} 個字母！`);
+            });
+          }
+        }
+
+        container.appendChild(card);
+      });
+
+      const doneBanner = document.getElementById("retest-done-banner");
+      if (answeredCount === total) {
+        rs.finished = true;
+        doneBanner.classList.remove("hidden");
+        document.getElementById("retest-done-title").textContent =
+          correctCount === total
+            ? `🎉 本輪錯題再測全對（${correctCount} / ${total}）！反覆一次完美過關！`
+            : `✅ 本輪錯題再測完成（補救 ${correctCount} / ${total} 題，反覆一次結束）`;
+        document.getElementById("retest-done-desc").textContent =
+          "錯題補強只反覆一次，不增加負擔！你可以繼續學本週下一個主題，或點上方「重新作答」開啟全新測驗。";
+      } else {
+        doneBanner.classList.add("hidden");
+      }
+    }
+
+    function submitRetestAnswer(lesson, origIdx, picked, correct) {
+      const rs = ensureRetestState(lesson.id);
+      if (rs.answers[origIdx]) return;
+
+      const origQ = lesson.course.quiz[origIdx];
+      rs.answers[origIdx] = { picked, correct };
+      recordTypeStat(origQ.type, correct);
+
+      const total = rs.wrongIndices.length;
+      const answeredCount = Object.keys(rs.answers).length;
+      const correctCount = Object.values(rs.answers).filter(a => a.correct).length;
+      if (answeredCount === total) {
+        rs.finished = true;
+        if (correctCount === total && typeof confetti === "function") {
+          confetti({ particleCount: 65, spread: 60, origin: { y: 0.75 } });
+        }
+      }
+
+      renderErrorAnalyticsStrip();
+      updateQuizScoreUI(lesson);
+      renderRetestPanel(lesson);
+      lucide.createIcons();
+    }
+
+    // =========================================================
+    // 8. Modals: Error Report, 12-Topic Roadmap & Teacher JSON
+    // =========================================================
+    function renderErrorReportModal() {
+      let totalAttempts = 0;
+      let totalErrors = 0;
+      let weakest = null;
+
+      QUESTION_TYPES.forEach(qt => {
+        const st = state.errorStats[qt.key] || { attempts: 0, errors: 0 };
+        totalAttempts += st.attempts;
+        totalErrors += st.errors;
+        const rate = getErrorRate(st);
+        if (st.errors > 0 && (!weakest || rate > weakest.rate || (rate === weakest.rate && st.errors > weakest.errors))) {
+          weakest = { ...qt, rate, errors: st.errors, attempts: st.attempts };
+        }
+      });
+
+      const overallRate = totalAttempts > 0 ? Math.round((totalErrors / totalAttempts) * 100) : 0;
+
+      document.getElementById("modal-error-overview").innerHTML = `
+        <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 text-center">
+          <div class="text-xs text-slate-500 font-semibold">累積作答題數</div>
+          <div class="text-2xl font-black text-slate-900 mt-1">${totalAttempts}</div>
+        </div>
+        <div class="rounded-xl bg-rose-50 border border-rose-200 p-3 text-center">
+          <div class="text-xs text-rose-600 font-semibold">累積錯題數</div>
+          <div class="text-2xl font-black text-rose-700 mt-1">${totalErrors}</div>
+        </div>
+        <div class="rounded-xl bg-indigo-50 border border-indigo-200 p-3 text-center">
+          <div class="text-xs text-indigo-600 font-semibold">總體錯誤比例</div>
+          <div class="text-2xl font-black text-indigo-700 mt-1">${overallRate}%</div>
+        </div>
+      `;
+
+      const barsEl = document.getElementById("modal-error-bars");
+      barsEl.innerHTML = QUESTION_TYPES.map(qt => {
+        const st = state.errorStats[qt.key] || { attempts: 0, errors: 0 };
+        const rate = getErrorRate(st);
+        const shareOfErrors = totalErrors > 0 ? Math.round((st.errors / totalErrors) * 100) : 0;
+        return `
+          <div class="rounded-xl border border-slate-200 p-3.5 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+              <span class="font-extrabold text-slate-800">${qt.label}</span>
+              <span class="font-bold ${rate >= 40 ? "text-rose-600" : rate > 0 ? "text-amber-600" : "text-emerald-600"}">
+                該題型錯誤率 ${rate}%（錯 ${st.errors} / 作答 ${st.attempts}）
+              </span>
+            </div>
+            <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+              <div class="h-full rounded-full ${rate >= 40 ? "bg-rose-500" : rate > 0 ? "bg-amber-400" : "bg-emerald-500"}" style="width: ${rate}%"></div>
+            </div>
+            <div class="text-[11px] text-slate-500">佔全部錯題比例：${shareOfErrors}%</div>
+          </div>
+        `;
+      }).join("");
+
+      const tipEl = document.getElementById("modal-error-tip");
+      if (weakest) {
+        tipEl.innerHTML = `<span class="font-extrabold">📌 學習建議（目前最常錯：${weakest.label}，錯誤率 ${weakest.rate}%）：</span>${weakest.tip}`;
+      } else {
+        tipEl.innerHTML = `<span class="font-extrabold">📌 學習建議：</span>目前還沒有錯題紀錄！完成各單元的 6 題測驗後，這裡會自動分析各題型錯誤比例。`;
+      }
+    }
+
+    function renderRoadmap(weekNum) {
+      const w = Math.max(1, Math.min(53, parseInt(weekNum, 10) || CURRENT_ISO_WEEK));
+      const base = w % 12;
+      const activeIndices = [base, (base + 1) % 12, (base + 2) % 12];
+      document.getElementById("sim-week-result").textContent = `第 ${w} 週 → 餘數 ${base} → 本週三主題：#${activeIndices.join("、#")}`;
+
+      const grid = document.getElementById("roadmap-grid");
+      grid.innerHTML = "";
+      ALL_TOPICS.forEach((t) => {
+        const pos = activeIndices.indexOf(t.id);
+        const dayNames = ["週一", "週三", "週五"];
+        const el = document.createElement("div");
+        el.className = `p-3 rounded-xl border flex items-center justify-between gap-2 ${
+          pos !== -1 ? "bg-indigo-50 border-indigo-400 shadow-sm" : "bg-slate-50 border-slate-200"
+        }`;
+        el.innerHTML = `
+          <div class="flex items-center gap-2.5">
+            <span class="text-xl">${t.emoji}</span>
+            <div>
+              <div class="text-[11px] font-bold ${pos !== -1 ? "text-indigo-600" : "text-slate-400"}">餘數 ${t.id}</div>
+              <div class="text-sm font-bold text-slate-900">${t.name}</div>
+            </div>
+          </div>
+          ${pos !== -1 ? `<span class="px-2 py-0.5 rounded-md bg-indigo-600 text-white text-[11px] font-bold">${dayNames[pos]}</span>` : ""}
+        `;
+        grid.appendChild(el);
+      });
+    }
+
+    function renderAll() {
+      const lesson = getActiveLesson();
+      renderTopSelector();
+      renderVideoSection(lesson);
+      renderVocabSection(lesson);
+      renderJapaneseSection(lesson);
+      renderDialogueSection(lesson);
+      renderQuizSection(lesson);
+      lucide.createIcons();
+    }
+
+    // =========================================================
+    // 9. Global Event Listeners & Boot
+    // =========================================================
+    document.addEventListener("DOMContentLoaded", async () => {
+      loadState();
+      lucide.createIcons();
+
+      const passInput = document.getElementById("passcode-input");
+      const passErr = document.getElementById("passcode-error");
+      const passRemember = document.getElementById("passcode-remember");
+      const unlockBtn = document.getElementById("btn-unlock-site");
+
+      function tryUnlock() {
+        const entered = (passInput ? passInput.value : "").trim();
+        if (entered === SITE_PASSCODE) {
+          if (passErr) passErr.classList.add("hidden");
+          if (passRemember && passRemember.checked) {
+            try { localStorage.setItem(UNLOCK_KEY, SITE_PASSCODE); } catch (e) {}
+          }
+          const gate = document.getElementById("passcode-gate");
+          if (gate) gate.classList.add("hidden");
+          if (passInput) passInput.value = "";
+        } else {
+          if (passErr) passErr.classList.remove("hidden");
+        }
+      }
+
+      if (unlockBtn) unlockBtn.addEventListener("click", tryUnlock);
+      if (passInput) {
+        passInput.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") tryUnlock();
+        });
+      }
+
+      const lockBtn = document.getElementById("btn-lock-site");
+      if (lockBtn) {
+        lockBtn.addEventListener("click", () => {
+          try { localStorage.removeItem(UNLOCK_KEY); } catch (e) {}
+          const gate = document.getElementById("passcode-gate");
+          if (gate) gate.classList.remove("hidden");
+          if (passInput) passInput.focus();
+        });
+      }
+
+      await loadLessonsFromJson();
+
+      const closeAudioBtn = document.getElementById("audio-bar-close");
+      if (closeAudioBtn) {
+        closeAudioBtn.addEventListener("click", () => {
+          const audioEl = document.getElementById("tts-audio-player");
+          if (audioEl) { audioEl.pause(); audioEl.removeAttribute("src"); }
+          try { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); } catch (e) {}
+          clearSpeakingPulse();
+          document.getElementById("audio-bar").classList.add("hidden");
+        });
+      }
+
+      // Section smooth scroll pills
+      document.querySelectorAll(".section-nav-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = "sec-" + btn.getAttribute("data-section");
+          const el = document.getElementById(targetId);
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+          document.querySelectorAll(".section-nav-btn").forEach(b => {
+            b.className = "section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50";
+          });
+          btn.className = "section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-indigo-600 text-white shadow-sm";
+        });
+      });
+
+      document.getElementById("btn-goto-vocab").addEventListener("click", () => {
+        document.getElementById("sec-vocab").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      document.getElementById("btn-toggle-audit").addEventListener("click", () => {
+        document.getElementById("audit-summary-box").classList.toggle("hidden");
+      });
+
+      document.getElementById("btn-toggle-zh").addEventListener("click", () => {
+        state.hideDialogueZh = !state.hideDialogueZh;
+        renderDialogueSection(getActiveLesson());
+        lucide.createIcons();
+      });
+
+      document.getElementById("btn-play-pattern").addEventListener("click", (e) => {
+        const cleanPattern = getActiveLesson().course.pattern.en.replace(/___/g, "something");
+        speakText(cleanPattern, "en-US", 0.82, e.currentTarget);
+      });
+
+      document.getElementById("btn-play-all-dialogue").addEventListener("click", (e) => {
+        const joined = getActiveLesson().course.dialogue.map(d => d.en).join(" ... ");
+        speakText(joined, "en-US", 0.7, e.currentTarget);
+      });
+
+      document.getElementById("btn-reset-quiz").addEventListener("click", () => {
+        const lesson = getActiveLesson();
+        state.quizAnswers[lesson.id] = {};
+        state.retestState[lesson.id] = { started: false, finished: false, wrongIndices: [], answers: {} };
+        renderQuizSection(lesson);
+        lucide.createIcons();
+        showToast("已重設本單元測驗，重新挑戰吧！");
+      });
+
+      document.getElementById("btn-start-retest").addEventListener("click", () => {
+        const lesson = getActiveLesson();
+        const rs = ensureRetestState(lesson.id);
+        if (rs.finished || rs.wrongIndices.length === 0) return;
+        rs.started = true;
+        renderQuizSection(lesson);
+        lucide.createIcons();
+        document.getElementById("retest-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      document.getElementById("btn-clear-stats").addEventListener("click", () => {
+        state.errorStats = createEmptyErrorStats();
+        saveState();
+        renderErrorAnalyticsStrip();
+        showToast("已清除累積的錯題題型統計紀錄。");
+      });
+
+      // Error Report Modal
+      document.getElementById("btn-error-report").addEventListener("click", () => {
+        renderErrorReportModal();
+        document.getElementById("modal-errors").classList.remove("hidden");
+      });
+      document.getElementById("close-errors").addEventListener("click", () => {
+        document.getElementById("modal-errors").classList.add("hidden");
+      });
+      document.getElementById("modal-errors").addEventListener("click", (e) => {
+        if (e.target.id === "modal-errors") e.currentTarget.classList.add("hidden");
+      });
+
+      // Roadmap Modal
+      document.getElementById("btn-roadmap").addEventListener("click", () => {
+        renderRoadmap(document.getElementById("sim-week-input").value);
+        document.getElementById("modal-roadmap").classList.remove("hidden");
+      });
+      document.getElementById("close-roadmap").addEventListener("click", () => {
+        document.getElementById("modal-roadmap").classList.add("hidden");
+      });
+      document.getElementById("sim-week-input").addEventListener("input", (e) => {
+        renderRoadmap(e.target.value);
+      });
+      document.getElementById("modal-roadmap").addEventListener("click", (e) => {
+        if (e.target.id === "modal-roadmap") e.currentTarget.classList.add("hidden");
+      });
+
+    });
+  </script>
+</body>
+</html>
