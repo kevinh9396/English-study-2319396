@@ -2904,6 +2904,199 @@
               }
             ]
           }
+        },
+        {
+          "id": "kevin-en-ja-gen-7",
+          "topicIndex": 3,
+          "dayLabel": "第 7 回・中高級英語",
+          "topicName": "聖經故事與教導",
+          "emoji": "🏃",
+          "accent": "indigo",
+          "video": {
+            "videoId": "hrISPUpa3sc",
+            "url": "https://www.youtube.com/watch?v=hrISPUpa3sc",
+            "title": "How to walk correctly - Allegra Pearl",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "05:42",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "本影片探討人類行走的複雜機制，介紹了被稱為步態週期（gait cycle）的支撐期與擺動期。影片接著說明步態可能受到的各種生理、解剖或行為因素影響，例如天生腳長差異或鞋子不合腳。最後強調理解個人的正常步態並注意異常訊號，是預防運動傷害的關鍵。",
+            "key_english_words_heard": [
+              "gait",
+              "pedestrianism",
+              "stance phase",
+              "swing phase",
+              "shin splints",
+              "plantar fasciitis"
+            ],
+            "sample_lines_heard": [
+              "Our gait can reveal us to be buoyant or bullish, dispirited or steadfast.",
+              "As simple as it seems, walking is a complex process that requires seamless coordination between the brain, muscles, bones, and joints.",
+              "The stance phase begins with initial contact, when the heel strikes the ground."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：人類行走的過程中，主要分為哪兩個階段？",
+            "funny_point_zh": "影片把走路拆解成高科技般的精密動作，還出現蝸牛和瓢蟲幫忙打分數，非常幽默！",
+            "vocab": [
+              {
+                "word": "pedestrianism",
+                "kk": "/pəˈdɛstriəˌnɪzəm/",
+                "zh": "競走；行人主義",
+                "example": "Pedestrianism became a popular sport in the late 19th century.",
+                "example_zh": "競走在19世紀末成為一項熱門運動。"
+              },
+              {
+                "word": "gait",
+                "kk": "/ɡeɪt/",
+                "zh": "步態；走路姿勢",
+                "example": "Her confident gait revealed a very strong and determined personality.",
+                "example_zh": "她自信的步態展現出非常堅定且果斷的性格。"
+              },
+              {
+                "word": "stance",
+                "kk": "/stæns/",
+                "zh": "站姿；立場；支撐期",
+                "example": "During the stance phase, the foot remains firmly on the ground.",
+                "example_zh": "在支撐期，腳掌穩穩地踩在地面上。"
+              },
+              {
+                "word": "circumduction",
+                "kk": "/ˌsɜːrkəmˈdʌkʃən/",
+                "zh": "環形運動；迴旋",
+                "example": "Circumduction helps shorter legs clear the ground during walking.",
+                "example_zh": "環形運動有助於較短的腿在走路時離地。"
+              },
+              {
+                "word": "shin splints",
+                "kk": "/ʃɪn splɪnts/",
+                "zh": "脛前痛；脛骨夾板症",
+                "example": "Running on hard surfaces without proper shoes can cause shin splints.",
+                "example_zh": "在硬質地面跑步且沒有穿合適的鞋子可能會導致脛前痛。"
+              },
+              {
+                "word": "fascia",
+                "kk": "/ˈfæʃə/",
+                "zh": "筋膜",
+                "example": "Plantar fascia is the band of tissue running from your heel to your toes.",
+                "example_zh": "足底筋膜是從腳跟延伸到腳趾的組織帶。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "While ___ not ___, most of us aim to ___.",
+                "zh": "雖然不是在___，但我們大多數人都旨在___。",
+                "explain": "用於對比日常行為與特定目標，常在簡報或演講中用來引導觀點。",
+                "example_en": "While we're not all trying to optimize our stride, most of us aim to move comfortably.",
+                "example_zh": "雖然我們不見得都在優化步伐，但多數人都希望走得舒服。"
+              },
+              {
+                "pattern": "___ can lead to ___, which ___.",
+                "zh": "___可能會導致___，進而___。",
+                "explain": "用於說明某個行為或狀況所造成的連帶影響，適合在醫療、運動或商業分析中使用。",
+                "example_en": "Poor arch support can put added strain on the muscles, which can lead to shin splints.",
+                "example_zh": "不良的足弓支撐會對肌肉增加負擔，這可能會導致脛前痛。"
+              }
+            ],
+            "pattern": {
+              "en": "___ can lead to ___",
+              "zh": "___可能會導致___"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Walking is a complex process that requires seamless coordination between the brain and muscles.",
+                "question_zh": "根據語音，走路這項複雜過程需要大腦與什麼部位之間的協調？",
+                "options": [
+                  "A. 僅有心臟與肺部",
+                  "B. 肌肉、骨骼和關節",
+                  "C. 只有眼睛與耳朵"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中提到走路需要大腦、肌肉、骨骼和關節之間的無縫協調。",
+                "review_zh": "複習：走路需要大腦與肌肉、骨骼、關節的完美配合。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Walking is a complex process that requires seamless coordination between the brain and muscles.",
+                  "question_zh": "根據語音，走路需要大腦與哪些身體部位協調？",
+                  "options": [
+                    "A. 肌肉、骨骼和關節",
+                    "B. 僅手臂與雙腿",
+                    "C. 只有腹部與背部"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片強調走路是高度複雜的協調動作，包含大腦、肌肉、骨骼與關節。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "影片中指出「步態週期 (gait cycle)」的兩個主要階段是什麼？",
+                "options": [
+                  "A. 起跑階段與衝刺階段",
+                  "B. 支撐期 (stance phase) 與擺動期 (swing phase)",
+                  "C. 加速期與減速期"
+                ],
+                "answer": "B",
+                "explain_zh": "影片明確指出步態週期包含當腳在地上的「stance phase（支撐期）」和在空中的「swing phase（擺動期）」。",
+                "review_zh": "複習：步態週期分為支撐期與擺動期。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "步態週期的兩個主要階段為何？",
+                  "options": [
+                    "A. 支撐期與擺動期",
+                    "B. 預備期與完成期",
+                    "C. 靜止期與運動期"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "步態週期由腳著地的支撐期和腳在空中的擺動期組成。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "關於人類步態的細節，下列敘述何者正確？",
+                "options": [
+                  "A. 大約90%的人天生雙腿長度完全一樣",
+                  "B. 約90%的人天生有一隻較長的腿，身體會透過環形運動等方式代償",
+                  "C. 走路姿勢每個人都完全相同，沒有差異"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中提到大約90%的人天生有一隻較長的腿，身體會透過像是環形運動（circumduction）等方式來補償。",
+                "review_zh": "複習：多數人雙腿長度有些微差異，身體會自動代償。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "關於人類的腿長與步態，下列說法正確的是？",
+                  "options": [
+                    "A. 身體會透過代償機制來適應腿長差異",
+                    "B. 每個人雙腿絕對等長",
+                    "C. 腿長差異不會影響任何走路姿勢"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "人體會透過如環形運動等代償方式來適應長短腿。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Running on hard surfaces with poor shoes can lead to shin _____.",
+                "answer": "splints",
+                "explain_zh": "句型中的 shin splints 意指「脛前痛」。",
+                "review_zh": "複習：shin splints 是跑步常見的脛前痛問題。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Wearing worn-out shoes can cause shin _____ in your lower legs.",
+                  "answer": "splints",
+                  "explain_zh": "搭配字彙 shin splints 表示小腿脛骨周圍的疼痛。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
