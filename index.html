@@ -1746,12 +1746,22 @@
       }
       sec.classList.remove("hidden");
       list.innerHTML = "";
-      notes.forEach((g) => {
+      notes.forEach((raw) => {
+        // 相容兩種資料格式：{title, explain_zh, en, zh} 與課程檔實際使用的 {pattern, zh, explain, example_en, example_zh}
+        const patObj = raw.pattern && typeof raw.pattern === "object" ? raw.pattern : null;
+        const g = {
+          title: raw.title || (patObj ? patObj.en : raw.pattern) || "",
+          meaning: (patObj ? patObj.zh : (raw.title ? "" : raw.zh)) || "",
+          explain_zh: raw.explain_zh || raw.explain || "",
+          en: raw.example_en || raw.en || "",
+          zh: raw.example_zh || (raw.example_en ? "" : raw.zh) || ""
+        };
         const gUrl = buildEnNormalTTS(g.en);
         const card = document.createElement("div");
         card.className = "rounded-2xl bg-indigo-50/40 border border-indigo-200/80 p-4 space-y-2";
         card.innerHTML = `
           <div class="text-sm sm:text-base font-black text-indigo-900">${g.title}</div>
+          ${g.meaning ? `<div class="text-xs sm:text-sm font-bold text-indigo-700">${g.meaning}</div>` : ""}
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${g.explain_zh}</p>
           <div class="rounded-xl bg-white border border-indigo-100 p-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
             <div>

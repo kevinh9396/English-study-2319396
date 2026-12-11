@@ -249,7 +249,7 @@ JSON 必須包含：
 - watch_task_zh: 一句「注意聽」問題（答案在影片裡聽得到）
 - funny_point_zh: 一句影片亮點
 - vocab: 6 個中高級英文單字或片語（取自影片），每項含 word, kk（KK 音標）, zh, example（原創例句 8–16 字）, example_zh
-- grammar_notes: 2 個實用句型，每項含 pattern, zh, explain（中文說明用法）, example_en, example_zh
+- grammar_notes: 2 個實用句型，每項含 pattern（英文句型字串，用 ___ 表示空格）, zh（句型中文意思，字串）, explain（中文說明用法）, example_en, example_zh
 - pattern: {{"en": "可套用的句型（用 ___ 表示空格）", "zh": "中文"}}
 - japanese: []（空陣列）
 - dialogue: []（空陣列）
@@ -266,6 +266,12 @@ JSON 必須包含：
     course = parse_json_response(resp.text)
     course["japanese"] = []
     course["dialogue"] = []
+    for g in course.get("grammar_notes", []):
+        if isinstance(g.get("pattern"), dict):
+            pz = g["pattern"].get("zh", "")
+            g["pattern"] = g["pattern"].get("en", "")
+            if pz and not g.get("zh"):
+                g["zh"] = pz
     assert len(course.get("vocab", [])) >= 4, "vocab must have >= 4 items"
     assert len(course.get("grammar_notes", [])) >= 1, "grammar_notes required"
     assert len(course.get("quiz", [])) >= 3, "quiz must have >= 3 questions"
