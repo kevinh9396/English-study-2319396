@@ -23,6 +23,23 @@ EMOJIS = ["👋", "🏫", "🍱", "🏃", "🧭", "🐶", "🌦️", "✨", "�
 ACCENTS = ["indigo", "amber", "emerald"]
 
 
+def gemini_call(client, **kwargs):
+    """Gemini 忙線（503）或短暫限流（429）時自動等待重試，最多 5 次"""
+    import time
+    from google.genai import errors as genai_errors
+    delay = 20
+    for attempt in range(5):
+        try:
+            return client.models.generate_content(**kwargs)
+        except (genai_errors.ServerError, genai_errors.ClientError) as e:
+            code = getattr(e, "code", None) or getattr(e, "status_code", None)
+            if code not in (429, 500, 503) or attempt == 4:
+                raise
+            print(f"Gemini busy ({code}); retrying in {delay}s...", file=sys.stderr)
+            time.sleep(delay)
+            delay = min(delay * 2, 120)
+
+
 def get_taipei_now():
     tz_tw = datetime.timezone(datetime.timedelta(hours=8))
     return datetime.datetime.now(tz_tw)
@@ -99,7 +116,7 @@ def search_candidates(client, topic_name: str, track: dict):
     prompt = f"Write 3 short English YouTube search queries to find {want}. Return ONLY a JSON array of strings."
     queries = []
     try:
-        resp = client.models.generate_content(
+        resp = gemini_call(client, 
             model=MODEL_NAME,
             contents=prompt,
             config=types.GenerateContentConfig(response_mime_type="application/json"),
@@ -147,7 +164,7 @@ def audit_video(client, video: dict, track: dict):
         '"summary_zh_tw":"<3 sentences Traditional Chinese>","key_english_words_heard":["..."],'
         '"sample_lines_heard":["<3 short lines actually spoken>"]}'
     )
-    resp = client.models.generate_content(
+    resp = gemini_call(client, 
         model=MODEL_NAME,
         contents=[types.Part.from_uri(file_uri=video["url"], mime_type="video/mp4"), prompt],
         config=types.GenerateContentConfig(response_mime_type="application/json"),
@@ -203,7 +220,7 @@ JSON 必須包含：
   - 第 5 題: type="fill", question（中翻英填空只缺 1 字）, answer（1 個英文單字）, explain_zh, review_zh, retest
   - 第 6 題: type="ja_mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest
 """
-    resp = client.models.generate_content(
+    resp = gemini_call(client, 
         model=MODEL_NAME,
         contents=[types.Part.from_uri(file_uri=video["url"], mime_type="video/mp4"), prompt],
         config=types.GenerateContentConfig(response_mime_type="application/json"),
@@ -238,7 +255,7 @@ JSON 必須包含：
   - 第 2-3 題: type="mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest
   - 第 4 題: type="fill", question（中翻英填空只缺 1 字）, answer（1 個英文單字）, explain_zh, review_zh, retest
 """
-    resp = client.models.generate_content(
+    resp = gemini_call(client, 
         model=MODEL_NAME,
         contents=[types.Part.from_uri(file_uri=video["url"], mime_type="video/mp4"), prompt],
         config=types.GenerateContentConfig(response_mime_type="application/json"),
@@ -271,7 +288,7 @@ JSON 必須包含：
 - dialogue: []（空陣列）
 - quiz: 2 題 type="ja_mcq"，每題含 question, options（A./B./C. 中文選項）, answer, explain_zh, review_zh, retest；{RETEST_RULE}
 """
-    resp = client.models.generate_content(
+    resp = gemini_call(client, 
         model=MODEL_NAME,
         contents=[types.Part.from_uri(file_uri=video["url"], mime_type="video/mp4"), prompt],
         config=types.GenerateContentConfig(response_mime_type="application/json"),
