@@ -76,6 +76,11 @@
       </div>
 
       <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-cloud-sync" type="button" title="跨裝置雲端同步設定" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-sky-800 bg-sky-50 hover:bg-sky-100 border border-sky-200/80 transition">
+          <span id="cloud-sync-dot" class="w-2 h-2 rounded-full bg-slate-400 shrink-0"></span>
+          <i data-lucide="cloud" class="w-4 h-4 text-sky-600"></i>
+          <span id="cloud-sync-label" class="hidden lg:inline">雲端同步</span>
+        </button>
         <button id="btn-monthly-review" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200/80 transition">
           <i data-lucide="calendar-check-2" class="w-4 h-4 text-amber-600"></i>
           <span class="hidden md:inline">月底錯題總複習</span>
@@ -430,6 +435,66 @@
     </div>
   </main>
 
+  <!-- Modal: Cloud Sync Settings (Firebase Realtime Database 跨裝置自動同步) -->
+  <div id="modal-cloud-sync" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between gap-2 bg-gradient-to-r from-sky-50 to-indigo-50">
+        <div>
+          <div class="flex items-center gap-2">
+            <h3 class="font-black text-slate-900 text-base sm:text-lg">☁️ 跨裝置雲端同步（免費 Firebase）</h3>
+            <span id="cloud-modal-badge" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-slate-200 text-slate-700">未連線</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-0.5">手機寫一半、電腦接著寫，作答進度・新生成單元・錯題統計・月底總複習全部自動同步。</p>
+        </div>
+        <button id="close-cloud-sync" type="button" class="w-8 h-8 rounded-lg hover:bg-white/80 flex items-center justify-center text-slate-500 shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4">
+        <div id="cloud-status-box" class="rounded-xl bg-slate-50 border border-slate-200 p-3.5 text-xs text-slate-700 space-y-1">
+          <div id="cloud-status-text" class="font-extrabold text-slate-900">尚未設定雲端資料庫（目前為單機暫存模式）</div>
+          <div id="cloud-last-sync-text" class="text-slate-500">貼上免費的 Firebase Realtime Database 網址即可啟用跨裝置即時同步。</div>
+        </div>
+
+        <div class="space-y-3">
+          <div>
+            <label for="input-firebase-url" class="block text-xs font-extrabold text-slate-700 mb-1">Firebase Realtime Database 網址</label>
+            <input id="input-firebase-url" type="url" placeholder="https://你的專案-default-rtdb.asia-southeast1.firebasedatabase.app" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-mono focus:outline-none focus:ring-2 focus:ring-sky-400" />
+          </div>
+          <div>
+            <label for="input-sync-room" class="block text-xs font-extrabold text-slate-700 mb-1">專屬同步代碼（手機與電腦填同一個即可同步）</label>
+            <input id="input-sync-room" type="text" value="kevin-family" placeholder="例如：kevin-family" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold focus:outline-none focus:ring-2 focus:ring-sky-400" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btn-save-cloud-sync" type="button" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-sky-600 text-white text-xs sm:text-sm font-extrabold hover:bg-sky-700 shadow-sm transition">
+            <i data-lucide="cloud-upload" class="w-4 h-4"></i>
+            <span>連線並立即同步</span>
+          </button>
+          <button id="btn-pull-cloud-now" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-50 transition">
+            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+            <span>立即拉取雲端進度</span>
+          </button>
+          <button id="btn-disconnect-cloud" type="button" class="inline-flex items-center gap-1 px-3 py-2.5 rounded-xl bg-rose-50 border border-rose-200 text-xs font-bold text-rose-700 hover:bg-rose-100 transition">
+            <span>中斷連線</span>
+          </button>
+        </div>
+
+        <details class="rounded-xl bg-amber-50/70 border border-amber-200 p-3.5 text-xs text-amber-950">
+          <summary class="font-extrabold cursor-pointer select-none">📖 2 分鐘免費取得 Firebase 網址步驟（點我展開）</summary>
+          <ol class="list-decimal list-inside space-y-1.5 mt-2.5 text-slate-700 leading-relaxed">
+            <li>開啟 <b>console.firebase.google.com</b> 並用 Google 帳號登入，點「建立專案」（免費 Spark 方案）。</li>
+            <li>左側選單點「<b>建構 → Realtime Database</b>」→ 按「建立資料庫」→ 地區選新加坡或美國 → 先選「<b>以測試模式啟動</b>」。</li>
+            <li>複製畫面最上方那串 <code>https://...-default-rtdb...firebasedatabase.app</code> 網址，貼到上方欄位按「連線並立即同步」就完成！</li>
+            <li>小技巧：若把同一個網址填進 GitHub 的 <code>lessons.json</code> → <code>cloudSync.firebaseDbUrl</code>，以後每一台手機或電腦打開都會<b>自動連上</b>，不用再手動貼。</li>
+          </ol>
+        </details>
+      </div>
+    </div>
+  </div>
+
   <!-- Modal: Monthly Wrong-Answer Review (每月底錯題總複習) -->
   <div id="modal-monthly-review" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
@@ -461,6 +526,15 @@
               <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
               <span>重做總複習</span>
             </button>
+            <button id="btn-export-wrong-backup" type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-100 transition">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span>匯出備份</span>
+            </button>
+            <label class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-100 cursor-pointer transition">
+              <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+              <span>匯入備份</span>
+              <input id="input-import-wrong-backup" type="file" accept=".json,application/json" class="hidden" />
+            </label>
             <button id="btn-clear-monthly-bank" type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-rose-50 border border-rose-200 text-xs font-bold text-rose-700 hover:bg-rose-100 transition">
               <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
               <span>清空本月錯題</span>
@@ -689,13 +763,18 @@
             if (kept.length > 0) t.lessons = kept;
           }
         });
-        ACTIVE_ISO_WEEK = Number(data.isoWeek) || 49;
+        ACTIVE_ISO_WEEK = Number(data.isoWeek) || 50;
         ACTIVE_DATE_LABEL = data.dateLabel || "2026-12-11";
+        loadCloudConfig(data.cloudSync || null);
+        updateCloudSyncBadgeUI();
         updateMonthlyStatusUI();
         const simInput = document.getElementById("sim-week-input");
         if (simInput) simInput.value = ACTIVE_ISO_WEEK;
         applyGateVisibility();
         selectTrack(TRACKS[0].id);
+        if (cloudConfig.firebaseDbUrl) {
+          pullFromCloud(true);
+        }
         return true;
       } catch (err) {
         applyGateVisibility();
@@ -737,8 +816,280 @@
       monthlyWrongBank: {},        // { "2026-12": [ ... ] }
       monthlyReviewAnswers: {},    // { "2026-12": { uid: { picked, correct } } }
       monthlyReviewUnlocked: {},   // { "2026-12": true }
-      monthlyFilterTrackId: "all"
+      monthlyFilterTrackId: "all",
+      updatedAt: 0
     };
+
+    // Cloud Sync Configuration (Firebase Realtime Database REST API)
+    const CLOUD_CFG_KEY = "kevin_academy_cloud_cfg_v1";
+    let cloudConfig = { firebaseDbUrl: "", roomId: "kevin-family" };
+    let cloudStatus = { connected: false, syncing: false, lastSyncedAt: 0, error: "" };
+    let cloudPushTimer = null;
+
+    function normalizeFirebaseUrl(raw) {
+      const s = String(raw || "").trim().replace(/\/+$/, "");
+      if (!s) return "";
+      if (!/^https:\/\/[a-z0-9.-]+\.(firebaseio\.com|firebasedatabase\.app)$/i.test(s)) {
+        return "";
+      }
+      return s;
+    }
+
+    function normalizeRoomId(raw) {
+      return String(raw || "kevin-family").trim().replace(/[^a-zA-Z0-9_-]/g, "") || "kevin-family";
+    }
+
+    function loadCloudConfig(jsonDefault) {
+      let saved = null;
+      try {
+        const raw = localStorage.getItem(CLOUD_CFG_KEY);
+        if (raw) saved = JSON.parse(raw);
+      } catch (e) {}
+      const fromJsonUrl = jsonDefault && normalizeFirebaseUrl(jsonDefault.firebaseDbUrl);
+      const fromJsonRoom = jsonDefault && jsonDefault.roomId ? normalizeRoomId(jsonDefault.roomId) : "kevin-family";
+      const fromLocalUrl = saved && normalizeFirebaseUrl(saved.firebaseDbUrl);
+      const fromLocalRoom = saved && saved.roomId ? normalizeRoomId(saved.roomId) : "";
+      cloudConfig.firebaseDbUrl = fromLocalUrl || fromJsonUrl || "";
+      cloudConfig.roomId = fromLocalRoom || fromJsonRoom || "kevin-family";
+    }
+
+    function saveCloudConfig() {
+      try {
+        localStorage.setItem(CLOUD_CFG_KEY, JSON.stringify(cloudConfig));
+      } catch (e) {}
+    }
+
+    function updateCloudSyncBadgeUI() {
+      const dot = document.getElementById("cloud-sync-dot");
+      const lbl = document.getElementById("cloud-sync-label");
+      const mBadge = document.getElementById("cloud-modal-badge");
+      const mStatus = document.getElementById("cloud-status-text");
+      const mTime = document.getElementById("cloud-last-sync-text");
+
+      if (!cloudConfig.firebaseDbUrl) {
+        if (dot) dot.className = "w-2 h-2 rounded-full bg-slate-400 shrink-0";
+        if (lbl) lbl.textContent = "雲端同步";
+        if (mBadge) { mBadge.textContent = "未連線"; mBadge.className = "px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-slate-200 text-slate-700"; }
+        if (mStatus) mStatus.textContent = "尚未設定雲端資料庫（目前為單機暫存模式）";
+        if (mTime) mTime.textContent = "貼上免費的 Firebase Realtime Database 網址即可啟用跨裝置即時同步。";
+        return;
+      }
+
+      if (cloudStatus.syncing) {
+        if (dot) dot.className = "w-2 h-2 rounded-full bg-amber-500 animate-pulse shrink-0";
+        if (lbl) lbl.textContent = "同步中...";
+        if (mBadge) { mBadge.textContent = "同步中..."; mBadge.className = "px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-amber-100 text-amber-800"; }
+      } else if (cloudStatus.error) {
+        if (dot) dot.className = "w-2 h-2 rounded-full bg-rose-500 shrink-0";
+        if (lbl) lbl.textContent = "同步異常";
+        if (mBadge) { mBadge.textContent = "連線失敗"; mBadge.className = "px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-rose-100 text-rose-800"; }
+        if (mStatus) mStatus.textContent = `⚠️ 無法連線雲端：${cloudStatus.error}`;
+        if (mTime) mTime.textContent = "請確認 Firebase Database 網址正確且安全規則允許讀寫。";
+      } else if (cloudStatus.connected) {
+        if (dot) dot.className = "w-2 h-2 rounded-full bg-emerald-500 shrink-0";
+        if (lbl) lbl.textContent = "已雲端同步";
+        if (mBadge) { mBadge.textContent = "已連線同步"; mBadge.className = "px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-emerald-100 text-emerald-800"; }
+        if (mStatus) mStatus.textContent = `✅ 已連線雲端（同步代碼：${cloudConfig.roomId}）`;
+        const tsStr = cloudStatus.lastSyncedAt ? new Date(cloudStatus.lastSyncedAt).toLocaleTimeString("zh-TW", { hour12: false }) : "剛剛";
+        if (mTime) mTime.textContent = `最近同步時間：${tsStr}｜手機與電腦打開同一個代碼即自動同步作答與錯題。`;
+      }
+    }
+
+    function getPersistablePayload() {
+      return {
+        masteredVocab: state.masteredVocab,
+        quizAnswers: state.quizAnswers,
+        retestState: state.retestState,
+        bestScores: state.bestScores,
+        errorStatsByTrack: state.errorStatsByTrack,
+        generatedLessonsByTrack: state.generatedLessonsByTrack,
+        generatedNextFor: state.generatedNextFor,
+        removedLessonIds: state.removedLessonIds,
+        monthlyWrongBank: state.monthlyWrongBank,
+        monthlyReviewAnswers: state.monthlyReviewAnswers,
+        monthlyReviewUnlocked: state.monthlyReviewUnlocked,
+        updatedAt: state.updatedAt || Date.now()
+      };
+    }
+
+    function mergeRemoteStateIntoLocal(remote) {
+      if (!remote || typeof remote !== "object") return false;
+      const localTs = Number(state.updatedAt) || 0;
+      const remoteTs = Number(remote.updatedAt) || 0;
+
+      if (remote.monthlyWrongBank && typeof remote.monthlyWrongBank === "object") {
+        Object.keys(remote.monthlyWrongBank).forEach(mk => {
+          const rList = Array.isArray(remote.monthlyWrongBank[mk]) ? remote.monthlyWrongBank[mk] : [];
+          if (!Array.isArray(state.monthlyWrongBank[mk])) state.monthlyWrongBank[mk] = [];
+          const lMap = new Map(state.monthlyWrongBank[mk].map(it => [it.uid, it]));
+          rList.forEach(rItem => {
+            const ex = lMap.get(rItem.uid);
+            if (!ex) {
+              state.monthlyWrongBank[mk].push(rItem);
+            } else {
+              ex.wrongCount = Math.max(ex.wrongCount || 1, rItem.wrongCount || 1);
+            }
+          });
+        });
+      }
+
+      if (remote.errorStatsByTrack && typeof remote.errorStatsByTrack === "object") {
+        Object.keys(remote.errorStatsByTrack).forEach(tid => {
+          const base = getTrackErrorStats(tid);
+          QUESTION_TYPES.forEach(qt => {
+            const rStat = remote.errorStatsByTrack[tid] && remote.errorStatsByTrack[tid][qt.key];
+            if (rStat) {
+              base[qt.key].attempts = Math.max(base[qt.key].attempts || 0, Number(rStat.attempts) || 0);
+              base[qt.key].errors = Math.max(base[qt.key].errors || 0, Number(rStat.errors) || 0);
+            }
+          });
+        });
+      }
+
+      state.masteredVocab = Object.assign({}, state.masteredVocab, remote.masteredVocab || {});
+      state.removedLessonIds = Object.assign({}, state.removedLessonIds, remote.removedLessonIds || {});
+      state.generatedNextFor = Object.assign({}, state.generatedNextFor, remote.generatedNextFor || {});
+      state.monthlyReviewUnlocked = Object.assign({}, state.monthlyReviewUnlocked, remote.monthlyReviewUnlocked || {});
+      if (remote.bestScores) {
+        Object.keys(remote.bestScores).forEach(lid => {
+          state.bestScores[lid] = Math.max(state.bestScores[lid] || 0, Number(remote.bestScores[lid]) || 0);
+        });
+      }
+
+      if (remote.quizAnswers && typeof remote.quizAnswers === "object") {
+        Object.keys(remote.quizAnswers).forEach(lid => {
+          if (!state.quizAnswers[lid]) state.quizAnswers[lid] = {};
+          state.quizAnswers[lid] = remoteTs >= localTs
+            ? Object.assign({}, state.quizAnswers[lid], remote.quizAnswers[lid])
+            : Object.assign({}, remote.quizAnswers[lid], state.quizAnswers[lid]);
+        });
+      }
+      if (remote.retestState && typeof remote.retestState === "object") {
+        Object.keys(remote.retestState).forEach(lid => {
+          if (!state.retestState[lid] || remoteTs >= localTs) {
+            state.retestState[lid] = remote.retestState[lid];
+          }
+        });
+      }
+      if (remote.monthlyReviewAnswers && typeof remote.monthlyReviewAnswers === "object") {
+        Object.keys(remote.monthlyReviewAnswers).forEach(mk => {
+          state.monthlyReviewAnswers[mk] = Object.assign({}, state.monthlyReviewAnswers[mk] || {}, remote.monthlyReviewAnswers[mk] || {});
+        });
+      }
+      if (remote.generatedLessonsByTrack && typeof remote.generatedLessonsByTrack === "object") {
+        Object.keys(remote.generatedLessonsByTrack).forEach(tid => {
+          const rArr = Array.isArray(remote.generatedLessonsByTrack[tid]) ? remote.generatedLessonsByTrack[tid] : [];
+          if (!Array.isArray(state.generatedLessonsByTrack[tid])) state.generatedLessonsByTrack[tid] = [];
+          const seen = new Set(state.generatedLessonsByTrack[tid].map(x => x.id));
+          rArr.forEach(item => {
+            if (!seen.has(item.id)) {
+              state.generatedLessonsByTrack[tid].push(item);
+              seen.add(item.id);
+            }
+          });
+        });
+      }
+
+      state.updatedAt = Math.max(localTs, remoteTs, Date.now());
+      return true;
+    }
+
+    function applyGeneratedAndRemovedToTracks() {
+      TRACKS.forEach(t => {
+        const extras = state.generatedLessonsByTrack[t.id];
+        if (Array.isArray(extras) && extras.length > 0) {
+          const existingIds = new Set((t.lessons || []).map(l => l.id));
+          extras.forEach(ex => {
+            if (!existingIds.has(ex.id)) {
+              t.lessons.push(ex);
+              existingIds.add(ex.id);
+            }
+          });
+        }
+        if (Array.isArray(t.lessons)) {
+          const kept = t.lessons.filter(l => !state.removedLessonIds[l.id]);
+          if (kept.length > 0) t.lessons = kept;
+        }
+      });
+      const curTrack = TRACKS.find(t => t.id === ACTIVE_TRACK_ID) || TRACKS[0];
+      if (curTrack) {
+        WEEKLY_LESSONS = curTrack.lessons || [];
+        if (!WEEKLY_LESSONS.some(l => l.id === state.activeLessonId) && WEEKLY_LESSONS.length > 0) {
+          state.activeLessonId = WEEKLY_LESSONS[0].id;
+        }
+      }
+    }
+
+    async function pullFromCloud(silent = true) {
+      if (!cloudConfig.firebaseDbUrl) {
+        updateCloudSyncBadgeUI();
+        return false;
+      }
+      cloudStatus.syncing = true;
+      cloudStatus.error = "";
+      updateCloudSyncBadgeUI();
+      try {
+        const endpoint = `${cloudConfig.firebaseDbUrl}/academy_sync/${encodeURIComponent(cloudConfig.roomId)}.json`;
+        const res = await fetch(endpoint, { method: "GET", cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const remote = await res.json();
+        if (remote) {
+          mergeRemoteStateIntoLocal(remote);
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(getPersistablePayload())); } catch (e) {}
+          applyGeneratedAndRemovedToTracks();
+          updateMonthlyStatusUI();
+          if (WEEKLY_LESSONS.length > 0) renderAll();
+        }
+        cloudStatus.connected = true;
+        cloudStatus.syncing = false;
+        cloudStatus.lastSyncedAt = Date.now();
+        updateCloudSyncBadgeUI();
+        if (!silent) showToast("☁️ 已從雲端同步最新作答與錯題紀錄！");
+        return true;
+      } catch (err) {
+        cloudStatus.syncing = false;
+        cloudStatus.connected = false;
+        cloudStatus.error = err.message || "網路錯誤";
+        updateCloudSyncBadgeUI();
+        if (!silent) showToast("⚠️ 雲端同步失敗：" + cloudStatus.error);
+        return false;
+      }
+    }
+
+    async function pushToCloud(silent = true) {
+      if (!cloudConfig.firebaseDbUrl) return false;
+      cloudStatus.syncing = true;
+      cloudStatus.error = "";
+      updateCloudSyncBadgeUI();
+      try {
+        const endpoint = `${cloudConfig.firebaseDbUrl}/academy_sync/${encodeURIComponent(cloudConfig.roomId)}.json`;
+        const res = await fetch(endpoint, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(getPersistablePayload())
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        cloudStatus.connected = true;
+        cloudStatus.syncing = false;
+        cloudStatus.lastSyncedAt = Date.now();
+        updateCloudSyncBadgeUI();
+        if (!silent) showToast("☁️ 已成功連線並同步到雲端！");
+        return true;
+      } catch (err) {
+        cloudStatus.syncing = false;
+        cloudStatus.connected = false;
+        cloudStatus.error = err.message || "網路錯誤";
+        updateCloudSyncBadgeUI();
+        if (!silent) showToast("⚠️ 雲端寫入失敗：" + cloudStatus.error);
+        return false;
+      }
+    }
+
+    function scheduleCloudPush() {
+      if (!cloudConfig.firebaseDbUrl) return;
+      clearTimeout(cloudPushTimer);
+      cloudPushTimer = setTimeout(() => { pushToCloud(true); }, 600);
+    }
 
     function getTrackErrorStats(trackId) {
       const tid = trackId || ACTIVE_TRACK_ID || "default";
@@ -767,7 +1118,10 @@
           const parsed = JSON.parse(raw);
           if (parsed && typeof parsed === "object") {
             state.masteredVocab = parsed.masteredVocab || {};
+            state.quizAnswers = parsed.quizAnswers || {};
+            state.retestState = parsed.retestState || {};
             state.bestScores = parsed.bestScores || {};
+            state.updatedAt = Number(parsed.updatedAt) || 0;
             state.generatedLessonsByTrack = parsed.generatedLessonsByTrack || {};
             state.generatedNextFor = parsed.generatedNextFor || {};
             state.removedLessonIds = parsed.removedLessonIds || {};
@@ -791,22 +1145,61 @@
             }
           }
         }
-        // Migrate previous v3 wrong-answer stats seamlessly if v4 has none yet
-        const legacyRaw = localStorage.getItem("kevin_weekly_english_w49_v3");
-        if (legacyRaw && Object.keys(state.errorStatsByTrack).length === 0) {
-          const legacy = JSON.parse(legacyRaw);
-          if (legacy && legacy.errorStatsByTrack && typeof legacy.errorStatsByTrack === "object") {
-            Object.keys(legacy.errorStatsByTrack).forEach(tid => {
-              const base = createEmptyErrorStats();
-              QUESTION_TYPES.forEach(qt => {
-                const src = legacy.errorStatsByTrack[tid] && legacy.errorStatsByTrack[tid][qt.key];
-                if (src) {
-                  base[qt.key] = { attempts: Number(src.attempts) || 0, errors: Number(src.errors) || 0 };
-                }
-              });
-              state.errorStatsByTrack[tid] = base;
+        // Helper: check total recorded attempts currently in state.errorStatsByTrack
+        const countTotalAttempts = (byTrack) => {
+          let sum = 0;
+          Object.keys(byTrack || {}).forEach(tid => {
+            QUESTION_TYPES.forEach(qt => {
+              sum += Number(byTrack[tid] && byTrack[tid][qt.key] && byTrack[tid][qt.key].attempts) || 0;
             });
-            saveState();
+          });
+          return sum;
+        };
+
+        // Migrate previous v3 / v2 / v1 wrong-answer stats seamlessly whenever v4 has 0 recorded attempts
+        if (countTotalAttempts(state.errorStatsByTrack) === 0) {
+          const legacyKeys = ["kevin_weekly_english_w49_v3", "kevin_weekly_english_w49_v2", "kevin_weekly_english_w49_v1"];
+          for (const lKey of legacyKeys) {
+            const legacyRaw = localStorage.getItem(lKey);
+            if (!legacyRaw) continue;
+            try {
+              const legacy = JSON.parse(legacyRaw);
+              if (!legacy || typeof legacy !== "object") continue;
+              let recovered = false;
+              if (legacy.errorStatsByTrack && countTotalAttempts(legacy.errorStatsByTrack) > 0) {
+                Object.keys(legacy.errorStatsByTrack).forEach(tid => {
+                  const base = createEmptyErrorStats();
+                  QUESTION_TYPES.forEach(qt => {
+                    const src = legacy.errorStatsByTrack[tid] && legacy.errorStatsByTrack[tid][qt.key];
+                    if (src) {
+                      base[qt.key] = { attempts: Number(src.attempts) || 0, errors: Number(src.errors) || 0 };
+                    }
+                  });
+                  state.errorStatsByTrack[tid] = base;
+                });
+                recovered = true;
+              } else if (legacy.errorStats && typeof legacy.errorStats === "object") {
+                const base = createEmptyErrorStats();
+                let flatAttempts = 0;
+                QUESTION_TYPES.forEach(qt => {
+                  const src = legacy.errorStats[qt.key];
+                  if (src) {
+                    const a = Number(src.attempts) || 0;
+                    const e = Number(src.errors) || 0;
+                    base[qt.key] = { attempts: a, errors: e };
+                    flatAttempts += a;
+                  }
+                });
+                if (flatAttempts > 0) {
+                  state.errorStatsByTrack["a2-junior"] = base;
+                  recovered = true;
+                }
+              }
+              if (recovered) {
+                saveState();
+                break;
+              }
+            } catch (e2) {}
           }
         }
       } catch (e) {
@@ -815,21 +1208,13 @@
     }
 
     function saveState() {
+      state.updatedAt = Date.now();
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          masteredVocab: state.masteredVocab,
-          bestScores: state.bestScores,
-          errorStatsByTrack: state.errorStatsByTrack,
-          generatedLessonsByTrack: state.generatedLessonsByTrack,
-          generatedNextFor: state.generatedNextFor,
-          removedLessonIds: state.removedLessonIds,
-          monthlyWrongBank: state.monthlyWrongBank,
-          monthlyReviewAnswers: state.monthlyReviewAnswers,
-          monthlyReviewUnlocked: state.monthlyReviewUnlocked
-        }));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(getPersistablePayload()));
       } catch (e) {
         // Ignore storage errors
       }
+      scheduleCloudPush();
     }
 
     function getActiveLesson() {
@@ -2269,6 +2654,9 @@
       const origQ = lesson.course.quiz[origIdx];
       rs.answers[origIdx] = { picked, correct };
       recordTypeStat(origQ.type, correct);
+      if (!correct && origQ.retest) {
+        recordMonthlyWrongQuestion(lesson, `${origIdx}-retest`, origQ.retest);
+      }
 
       const total = rs.wrongIndices.length;
       const answeredCount = Object.keys(rs.answers).length;
@@ -2681,6 +3069,119 @@
           showToast("已清空本月錯題庫。");
         });
       }
+      const btnExportBackup = document.getElementById("btn-export-wrong-backup");
+      if (btnExportBackup) {
+        btnExportBackup.addEventListener("click", () => {
+          const payload = {
+            exportedAt: new Date().toISOString(),
+            errorStatsByTrack: state.errorStatsByTrack,
+            monthlyWrongBank: state.monthlyWrongBank,
+            monthlyReviewAnswers: state.monthlyReviewAnswers,
+            bestScores: state.bestScores
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = `kevin-wrong-records-${getMonthInfo().monthKey}.json`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+          showToast("已下載錯題與學習紀錄備份檔！");
+        });
+      }
+      const inputImportBackup = document.getElementById("input-import-wrong-backup");
+      if (inputImportBackup) {
+        inputImportBackup.addEventListener("change", (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const imported = JSON.parse(String(reader.result || "{}"));
+              if (imported.errorStatsByTrack) state.errorStatsByTrack = imported.errorStatsByTrack;
+              if (imported.monthlyWrongBank) state.monthlyWrongBank = imported.monthlyWrongBank;
+              if (imported.monthlyReviewAnswers) state.monthlyReviewAnswers = imported.monthlyReviewAnswers;
+              if (imported.bestScores) state.bestScores = Object.assign({}, state.bestScores, imported.bestScores);
+              saveState();
+              updateMonthlyStatusUI();
+              renderErrorAnalyticsStrip();
+              renderMonthlyReviewModal();
+              showToast("✅ 已成功匯入錯題與統計紀錄！");
+            } catch (err) {
+              showToast("⚠️ 備份檔格式不正確，無法匯入。");
+            }
+          };
+          reader.readAsText(file);
+          e.target.value = "";
+        });
+      }
+
+
+      // Cloud Sync Modal listeners
+      const openCloudModal = () => {
+        const urlInput = document.getElementById("input-firebase-url");
+        const roomInput = document.getElementById("input-sync-room");
+        if (urlInput) urlInput.value = cloudConfig.firebaseDbUrl || "";
+        if (roomInput) roomInput.value = cloudConfig.roomId || "kevin-family";
+        updateCloudSyncBadgeUI();
+        document.getElementById("modal-cloud-sync").classList.remove("hidden");
+        lucide.createIcons();
+      };
+      const btnCloud = document.getElementById("btn-cloud-sync");
+      if (btnCloud) btnCloud.addEventListener("click", openCloudModal);
+      const closeCloud = document.getElementById("close-cloud-sync");
+      if (closeCloud) closeCloud.addEventListener("click", () => document.getElementById("modal-cloud-sync").classList.add("hidden"));
+      const modalCloud = document.getElementById("modal-cloud-sync");
+      if (modalCloud) {
+        modalCloud.addEventListener("click", (e) => {
+          if (e.target.id === "modal-cloud-sync") e.currentTarget.classList.add("hidden");
+        });
+      }
+      const btnSaveCloud = document.getElementById("btn-save-cloud-sync");
+      if (btnSaveCloud) {
+        btnSaveCloud.addEventListener("click", async () => {
+          const urlVal = normalizeFirebaseUrl(document.getElementById("input-firebase-url").value);
+          const roomVal = normalizeRoomId(document.getElementById("input-sync-room").value);
+          if (!urlVal) {
+            showToast("⚠️ 請貼上有效的 Firebase Realtime Database 網址（https://...firebasedatabase.app）");
+            return;
+          }
+          cloudConfig.firebaseDbUrl = urlVal;
+          cloudConfig.roomId = roomVal;
+          saveCloudConfig();
+          await pullFromCloud(true);
+          await pushToCloud(false);
+        });
+      }
+      const btnPullCloud = document.getElementById("btn-pull-cloud-now");
+      if (btnPullCloud) {
+        btnPullCloud.addEventListener("click", async () => {
+          if (!cloudConfig.firebaseDbUrl) {
+            showToast("請先貼上 Firebase 網址並按「連線並立即同步」");
+            return;
+          }
+          await pullFromCloud(false);
+        });
+      }
+      const btnDiscCloud = document.getElementById("btn-disconnect-cloud");
+      if (btnDiscCloud) {
+        btnDiscCloud.addEventListener("click", () => {
+          cloudConfig.firebaseDbUrl = "";
+          cloudStatus = { connected: false, syncing: false, lastSyncedAt: 0, error: "" };
+          saveCloudConfig();
+          const urlInput = document.getElementById("input-firebase-url");
+          if (urlInput) urlInput.value = "";
+          updateCloudSyncBadgeUI();
+          showToast("已中斷雲端連線，改回單機模式。");
+        });
+      }
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible" && cloudConfig.firebaseDbUrl) {
+          pullFromCloud(true);
+        }
+      });
 
       // Error Report Modal
       document.getElementById("btn-error-report").addEventListener("click", () => {

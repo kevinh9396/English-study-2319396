@@ -85,5 +85,10 @@
     "enabled": true,
     "trigger": "last_day_of_month",
     "description": "系統自動記憶所有專案錯題，並於每個月最後一天自動生成一次本月錯題總複習"
+  },
+  "cloudSync": {
+    "provider": "firebase_rtdb",
+    "firebaseDbUrl": "",
+    "roomId": "kevin-family"
   }
 }

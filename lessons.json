@@ -2644,5 +2644,10 @@
         }
       ]
     }
-  ]
+  ],
+  "cloudSync": {
+    "provider": "firebase_rtdb",
+    "firebaseDbUrl": "",
+    "roomId": "kevin-family"
+  }
 }
