@@ -2904,6 +2904,210 @@
               }
             ]
           }
+        },
+        {
+          "id": "kevin-en-ja-gen-7",
+          "topicIndex": 3,
+          "dayLabel": "第 7 回・中高級英語",
+          "topicName": "聖經故事與教導",
+          "emoji": "🏃",
+          "accent": "indigo",
+          "video": {
+            "videoId": "i4ogCrEoG5s",
+            "url": "https://www.youtube.com/watch?v=i4ogCrEoG5s",
+            "title": "Book of Obadiah Summary: A Complete Animated Overview",
+            "channel": "BibleProject"
+          },
+          "audit": {
+            "duration_mmss": "04:58",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "本影片介紹了舊約聖經中最短的先知書《俄巴底亞書》。影片首先梳理了以東與以色列作為兄弟民族的歷史背景，隨後探討俄巴底亞對以東驕傲與背叛的審判與警告。最後，影片透過宏觀的視角連結其他先知書，指出神的審判與公義最終將指向全人類，並帶來神的國度與修復的盼望。",
+            "key_english_words_heard": [
+              "Obadiah",
+              "Edom",
+              "Israel",
+              "Judah",
+              "Babylon",
+              "Jerusalem",
+              "Day of the Lord",
+              "Jacob",
+              "Esau",
+              "prophet"
+            ],
+            "sample_lines_heard": [
+              "The book of the prophet Obadiah, this is the shortest book in the whole Old Testament.",
+              "The people of Edom were unique because they had a shared ancestry with the Israelites.",
+              "And so, the book of Obadiah has been placed right after Joel and then Amos."
+            ],
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：以東 (Edom) 的驕傲與墮落，在聖經中象徵了什麼？",
+            "funny_point_zh": "影片把以東與以色列幾千年的家族愛恨情仇，畫得像一場永無止盡的八點檔肥皂劇！",
+            "vocab": [
+              {
+                "word": "prophecy",
+                "kk": "/ˈprɑːfəsi/",
+                "zh": "預言",
+                "example": "The ancient prophecy came true after many centuries.",
+                "example_zh": "這個古老的預言在多年後成真了。"
+              },
+              {
+                "word": "betray",
+                "kk": "/bɪˈtreɪ/",
+                "zh": "背叛",
+                "example": "He would never betray his close friends.",
+                "example_zh": "他絕不會背叛他的摯友。"
+              },
+              {
+                "word": "accountable",
+                "kk": "/əˈkaʊntəbl/",
+                "zh": "負有責任的",
+                "example": "Everyone should be held accountable for their actions.",
+                "example_zh": "每個人都應為自己的行為負責。"
+              },
+              {
+                "word": "exaltation",
+                "kk": "/ˌɛɡzɔːlˈteɪʃn/",
+                "zh": "自負、高傲",
+                "example": "His pride and self-exaltation led to his downfall.",
+                "example_zh": "他的傲慢與自負導致了他的垮台。"
+              },
+              {
+                "word": "parable",
+                "kk": "/ˈpærəbl/",
+                "zh": "比喻、寓言",
+                "example": "The teacher used a parable to explain the lesson.",
+                "example_zh": "老師用了一個比喻來解釋這個課程。"
+              },
+              {
+                "word": "remnant",
+                "kk": "/ˈremnənt/",
+                "zh": "殘存的人、餘民",
+                "example": "A faithful remnant survived the difficult winter.",
+                "example_zh": "一群忠信的餘民度過了艱難的冬天。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": {
+                  "en": "As you have done to others, so it will be done to you.",
+                  "zh": "你怎麼對待別人，別人也會怎麼對待你。"
+                },
+                "zh": "用於表達因果報應或對等原則，語氣正式且有文學感。",
+                "explain": "用來強調行為的迴旋性與公平正義，常見於深刻的論述或聖經教導。",
+                "example_en": "As you have sown seeds of kindness, so you will reap joy.",
+                "example_zh": "正如你播下善良的種子，你也將收穫喜悅。"
+              },
+              {
+                "pattern": {
+                  "en": "It is hardly coincidental that ___.",
+                  "zh": "……絕非巧合。"
+                },
+                "zh": "用於指出兩者之間看似巧合實則必然的聯繫。",
+                "explain": "在分析或演說中，用來引出深層的意義或關聯。",
+                "example_en": "It is hardly coincidental that both events happened on the same day.",
+                "example_zh": "這兩起事件在同一天發生，絕非巧合。"
+              }
+            ],
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "The short book of Obadiah has two halves.",
+                "question_zh": "俄巴底亞書這本短書分成幾個部分？",
+                "options": [
+                  "A. 一個部分",
+                  "B. 兩個部分",
+                  "C. 三個部分"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中提到：The short book has two halves（這本短書有兩個半部）。",
+                "review_zh": "複習：這本聖書分為前後兩半部。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "The first part is a series of accusations.",
+                  "question_zh": "第一部分主要是關於什麼？",
+                  "options": [
+                    "A. 一系列指控",
+                    "B. 一首讚美詩",
+                    "C. 一張地圖"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片指出第一部分是 a series of accusations（一系列指控）。",
+                  "review_zh": "複習：第一部分主要是對以東的指控。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Why did Edom participate in the destruction of Jerusalem according to the video?",
+                "options": [
+                  "A. Because of their deep love for Babylon",
+                  "B. Because of their pride and self-exaltation",
+                  "C. Because they were forced by Israel"
+                ],
+                "answer": "B",
+                "explain_zh": "影片指出以東因為自身的驕傲與自負（pride and self-exaltation），不僅袖手旁觀，還參與了毀滅耶路撒冷。",
+                "review_zh": "複習：以東因驕傲而參與了破壞。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What does Edom's downfall symbolize in the broader context?",
+                  "options": [
+                    "A. The end of all ancient history",
+                    "B. An example of human pride and divine justice",
+                    "C. A temporary political alliance"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "影片提到以東的興衰是人類驕傲與神聖審判的一個重要寓言（example of the human condition）。",
+                  "review_zh": "複習：以東的垮台象徵人類的驕傲將受審判。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which two prophetic books were placed right before Obadiah to provide context on the Day of the Lord?",
+                "options": [
+                  "A. Isaiah and Jeremiah",
+                  "B. Joel and Amos",
+                  "C. Daniel and Hosea"
+                ],
+                "answer": "B",
+                "explain_zh": "影片提到約珥書（Joel）與阿摩司書（Amos）被放在俄巴底亞書之前，用來擴展神國度的盼望。",
+                "review_zh": "複習：約珥書與阿摩司書緊鄰俄巴底亞書。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What Hebrew word shares the exact same letters with Edom (Edom / Adam)?",
+                  "options": [
+                    "A. Humanity / Adam",
+                    "B. Kingdom / David",
+                    "C. Salvation / Zion"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片指出以東（Edom）與「人類/亞當」（Adam）在希伯來文中拼法相同，象徵人類普遍的狀況。",
+                  "review_zh": "複習：以東與「亞當/人類」字根相同。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The book of Obadiah is the ___ book in the whole Old Testament.",
+                "answer": "shortest",
+                "explain_zh": "影片開頭即說明：This is the shortest book in the whole Old Testament（這是整部舊約中最短的一卷書）。",
+                "review_zh": "複習：俄巴底亞書是舊約最短的一書。",
+                "retest": {
+                  "type": "fill",
+                  "question": "The day of the Lord is near against all ___.",
+                  "answer": "nations",
+                  "explain_zh": "影片提到：「The day of the Lord is near against all nations（耶和華的日子臨近萬國）。」",
+                  "review_zh": "複習：耶和華的日子是針對萬國的。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
