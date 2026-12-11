@@ -76,7 +76,29 @@
       "en_profile": "中高級英語（約 10 分鐘手機閱讀，影片約 5 分鐘，主題含商業簡報、日常口說、新聞時事、聖經教學）",
       "ja_profile": "極簡零基礎日語（5–8 分鐘手機閱讀，影片 2–4 分鐘語速慢，主題含日本旅遊與動漫，2–3 單字、1–2 極短萬用句、1 句白話提醒、1–2 個 50 音圖形記憶、1–2 題簡單測驗）",
       "date_restricted": false,
-      "trigger": "on_quiz_complete"
+      "trigger": "on_quiz_complete",
+      "en_topics": [
+        "商業簡報與清晰表達",
+        "日常口說與閒聊",
+        "新聞時事英語",
+        "聖經故事與教導",
+        "會議與討論用語",
+        "說服與提案技巧"
+      ],
+      "ja_topics": [
+        "日本旅遊：問路與交通",
+        "日本旅遊：點餐與購物",
+        "動漫常見台詞",
+        "日常打招呼與道謝",
+        "日本旅遊：住宿與入住",
+        "動漫歌曲裡的簡單詞"
+      ],
+      "en_max_duration_min": 10,
+      "ja_max_duration_min": 6,
+      "en_channels": [
+        "TED-Ed",
+        "BBC Learning English"
+      ]
     }
   ],
   "generation_mode": "on_quiz_complete",

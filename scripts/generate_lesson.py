@@ -81,11 +81,22 @@ def search_candidates(client, topic_name: str, track: dict):
     """Gemini 產生英文搜尋關鍵字（免費方案不含 Google Search 工具）→ 讀 YouTube 搜尋結果 → oEmbed 驗證"""
     cefr = track.get("cefr_target", "A2")
     channels = track.get("preferred_channels", []) or []
-    prompt = (
-        f"Write 3 short English YouTube search queries to find funny animated English story videos "
-        f"for CEFR {cefr} learners about the topic '{topic_name}' (under {track.get('max_duration_min', 10)} minutes). "
-        'Return ONLY a JSON array of strings.'
-    )
+    sub = track.get("_kevin_sub")
+    if sub == "en":
+        want = (f"intermediate-to-advanced English videos for adult learners (about 5 minutes, "
+                f"e.g. TED-Ed, BBC Learning English, TED talks) about '{topic_name}'")
+        channels = track.get("en_channels", ["TED-Ed", "BBC Learning English"])
+        fallback = f"{topic_name} English lesson TED-Ed"
+    elif sub == "ja":
+        want = (f"very slow Japanese lessons for absolute beginners (2-4 minutes) about '{topic_name}', "
+                f"taught in English")
+        channels = track.get("ja_channels", [])
+        fallback = f"{topic_name} Japanese for beginners slow"
+    else:
+        want = (f"funny animated English story videos for CEFR {cefr} learners about the topic '{topic_name}' "
+                f"(under {track.get('max_duration_min', 10)} minutes)")
+        fallback = f"{topic_name} animated English story {cefr}"
+    prompt = f"Write 3 short English YouTube search queries to find {want}. Return ONLY a JSON array of strings."
     queries = []
     try:
         resp = client.models.generate_content(
@@ -97,7 +108,7 @@ def search_candidates(client, topic_name: str, track: dict):
     except Exception as e:
         print(f"Query generation failed: {e}", file=sys.stderr)
     if not queries:
-        queries = [f"{topic_name} animated English story {cefr}"]
+        queries = [fallback]
     queries = [f"{ch} {queries[0]}" for ch in channels[:2]] + queries
 
     seen = set()
@@ -142,6 +153,21 @@ def audit_video(client, video: dict, track: dict):
         config=types.GenerateContentConfig(response_mime_type="application/json"),
     )
     audit = parse_json_response(resp.text)
+    sub = track.get("_kevin_sub")
+    if sub == "en":
+        ok = (
+            duration_to_minutes(audit.get("duration_mmss", "99:00")) <= float(track.get("en_max_duration_min", 10))
+            and any(lv in str(audit.get("cefr_level", "")).upper() for lv in ("B1", "B2", "C1"))
+            and bool(audit.get("suitable_for_13yo"))
+        )
+        return ok, audit
+    if sub == "ja":
+        ok = (
+            duration_to_minutes(audit.get("duration_mmss", "99:00")) <= float(track.get("ja_max_duration_min", 6))
+            and str(audit.get("speech_speed", "")).lower() in ("slow", "normal")
+            and bool(audit.get("suitable_for_13yo"))
+        )
+        return ok, audit
     max_min = float(track.get("max_duration_min", 10))
     cefr_target = track.get("cefr_target", "A2").upper()
     ok = (
@@ -188,6 +214,76 @@ JSON 必須包含：
     return course
 
 
+RETEST_RULE = "每題都必須包含 review_zh（一句簡單複習）和 retest（同題型類似題，結構與原題相同，供答錯時再測 1 次）"
+
+
+def generate_kevin_en_course(client, video: dict, topic_name: str, track: dict):
+    prompt = f"""
+你是一位專業的成人英語教練。請根據這支影片與主題「{topic_name}」，只回傳合法 JSON。
+學習者：{track.get("en_profile", "中高級英語學習者")}
+難度：CEFR B1–C1，使用道地、可直接用在簡報與口說的英文。
+
+JSON 必須包含：
+- watch_task_zh: 一句「注意聽」問題（答案在影片裡聽得到）
+- funny_point_zh: 一句影片亮點
+- vocab: 6 個中高級英文單字或片語（取自影片），每項含 word, kk（KK 音標）, zh, example（原創例句 8–16 字）, example_zh
+- grammar_notes: 2 個實用句型，每項含 pattern, zh, explain（中文說明用法）, example_en, example_zh
+- pattern: {{"en": "可套用的句型（用 ___ 表示空格）", "zh": "中文"}}
+- japanese: []（空陣列）
+- dialogue: []（空陣列）
+- quiz: 4 題，{RETEST_RULE}：
+  - 第 1 題: type="listening", listen_en（8–16 字）, question_zh（不可出現英文原句）, options（三個中文選項 A./B./C.）, answer（"A"/"B"/"C"）, explain_zh, review_zh, retest
+  - 第 2-3 題: type="mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest
+  - 第 4 題: type="fill", question（中翻英填空只缺 1 字）, answer（1 個英文單字）, explain_zh, review_zh, retest
+"""
+    resp = client.models.generate_content(
+        model=MODEL_NAME,
+        contents=[types.Part.from_uri(file_uri=video["url"], mime_type="video/mp4"), prompt],
+        config=types.GenerateContentConfig(response_mime_type="application/json"),
+    )
+    course = parse_json_response(resp.text)
+    course["japanese"] = []
+    course["dialogue"] = []
+    assert len(course.get("vocab", [])) >= 4, "vocab must have >= 4 items"
+    assert len(course.get("grammar_notes", [])) >= 1, "grammar_notes required"
+    assert len(course.get("quiz", [])) >= 3, "quiz must have >= 3 questions"
+    return course
+
+
+def generate_kevin_ja_course(client, video: dict, topic_name: str, track: dict):
+    prompt = f"""
+你是一位專教台灣成人的日語老師。請根據這支影片與主題「{topic_name}」，只回傳合法 JSON。
+學習者：{track.get("ja_profile", "極簡零基礎日語")}
+內容要極簡，5–8 分鐘手機讀完。
+
+JSON 必須包含：
+- watch_task_zh: 一句「注意聽」問題
+- funny_point_zh: 一句學了馬上能用的亮點
+- vocab: []（空陣列）
+- japanese: 3 個 2–3 個平假名的超基本詞（盡量取自影片），每項含 kana, romaji（用 - 分音節）, zh, emoji
+- ja_phrases: 2 句極短萬用句，每項含 kana, romaji, zh（附使用情境）
+- ja_tip: 一句白話文法或使用提醒（字串）
+- ja_kana: 2 個五十音圖形記憶，每項含 char, romaji, from_word, mnemonic（中文聯想口訣）
+- grammar_notes: []（空陣列）
+- pattern: {{"en": "", "zh": ""}}
+- dialogue: []（空陣列）
+- quiz: 2 題 type="ja_mcq"，每題含 question, options（A./B./C. 中文選項）, answer, explain_zh, review_zh, retest；{RETEST_RULE}
+"""
+    resp = client.models.generate_content(
+        model=MODEL_NAME,
+        contents=[types.Part.from_uri(file_uri=video["url"], mime_type="video/mp4"), prompt],
+        config=types.GenerateContentConfig(response_mime_type="application/json"),
+    )
+    course = parse_json_response(resp.text)
+    course["vocab"] = []
+    course["grammar_notes"] = []
+    course["dialogue"] = []
+    course["pattern"] = {"en": "", "zh": ""}
+    assert len(course.get("japanese", [])) >= 2, "japanese must have >= 2 items"
+    assert len(course.get("quiz", [])) >= 1, "quiz required"
+    return course
+
+
 def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str, track: dict):
     candidates = search_candidates(client, topic_name, track)
     chosen_video = None
@@ -205,8 +301,14 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
         _, chosen_audit = audit_video(client, chosen_video, track)
     if not chosen_video:
         return None
-    course = generate_course(client, chosen_video, topic_name, track)
-    return {
+    sub = track.get("_kevin_sub")
+    if sub == "en":
+        course = generate_kevin_en_course(client, chosen_video, topic_name, track)
+    elif sub == "ja":
+        course = generate_kevin_ja_course(client, chosen_video, topic_name, track)
+    else:
+        course = generate_course(client, chosen_video, topic_name, track)
+    lesson = {
         "id": f"lesson-{slot_idx + 1}",
         "topicIndex": topic_idx,
         "dayLabel": DAY_LABELS[slot_idx],
@@ -217,6 +319,10 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
         "audit": chosen_audit,
         "course": course,
     }
+    if sub in ("en", "ja"):
+        lesson["mode"] = f"kevin_{sub}"
+        lesson["accent"] = "indigo" if sub == "en" else "amber"
+    return lesson
 
 
 def is_last_day_of_month(dt: datetime.datetime) -> bool:
@@ -268,13 +374,28 @@ def main():
 
         if should_gen:
             next_num = len(prev_lessons) + len(prev_pool) + 1
-            t_idx = next_num % len(topics_12)
-            t_name = topics_12[t_idx]
-            print(f"[{tid}] On-demand generating next unit #{next_num}: {t_name}")
-            new_lesson = build_lesson_for_slot(client, (next_num - 1) % 3, t_idx, t_name, track)
+            gen_track = dict(track)
+            if "en_profile" in track:
+                # Kevin英日語：奇數回中高級英語、偶數回極簡日語，各自用自己的主題清單
+                sub = "en" if next_num % 2 == 1 else "ja"
+                gen_track["_kevin_sub"] = sub
+                topics = track.get(f"{sub}_topics") or topics_12
+                t_idx = (next_num // 2) % len(topics)
+                t_name = topics[t_idx]
+            else:
+                sub = None
+                t_idx = next_num % len(topics_12)
+                t_name = topics_12[t_idx]
+            print(f"[{tid}] On-demand generating next unit #{next_num} ({sub or 'std'}): {t_name}")
+            new_lesson = build_lesson_for_slot(client, (next_num - 1) % 3, t_idx, t_name, gen_track)
             if new_lesson:
                 new_lesson["id"] = f"{tid}-gen-{next_num}"
-                new_lesson["dayLabel"] = f"第 {next_num} 回"
+                if sub == "en":
+                    new_lesson["dayLabel"] = f"第 {next_num} 回・中高級英語"
+                elif sub == "ja":
+                    new_lesson["dayLabel"] = f"第 {next_num} 回・極簡零基礎日語"
+                else:
+                    new_lesson["dayLabel"] = f"第 {next_num} 回"
                 prev_pool.append(new_lesson)
 
         out_tracks.append({
