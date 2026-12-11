@@ -99,7 +99,32 @@
       "en_channels": [
         "TED-Ed",
         "BBC Learning English"
-      ]
+      ],
+      "en_topic_channels": {
+        "商業簡報與清晰表達": [
+          "TED-Ed",
+          "TED"
+        ],
+        "日常口說與閒聊": [
+          "BBC Learning English",
+          "English with Lucy"
+        ],
+        "新聞時事英語": [
+          "BBC Learning English News Review",
+          "VOA Learning English"
+        ],
+        "聖經故事與教導": [
+          "BibleProject"
+        ],
+        "會議與討論用語": [
+          "BBC Learning English",
+          "Business English Pod"
+        ],
+        "說服與提案技巧": [
+          "TED-Ed",
+          "TED"
+        ]
+      }
     }
   ],
   "generation_mode": "on_quiz_complete",

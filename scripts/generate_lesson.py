@@ -102,12 +102,12 @@ def search_candidates(client, topic_name: str, track: dict):
     if sub == "en":
         want = (f"intermediate-to-advanced English videos for adult learners (about 5 minutes, "
                 f"e.g. TED-Ed, BBC Learning English, TED talks) about '{topic_name}'")
-        channels = track.get("en_channels", ["TED-Ed", "BBC Learning English"])
+        channels = (track.get("en_topic_channels", {}) or {}).get(topic_name) or track.get("en_channels", ["TED-Ed", "BBC Learning English"])
         fallback = f"{topic_name} English lesson TED-Ed"
     elif sub == "ja":
         want = (f"very slow Japanese lessons for absolute beginners (2-4 minutes) about '{topic_name}', "
                 f"taught in English")
-        channels = track.get("ja_channels", [])
+        channels = (track.get("ja_topic_channels", {}) or {}).get(topic_name) or track.get("ja_channels", [])
         fallback = f"{topic_name} Japanese for beginners slow"
     else:
         want = (f"funny animated English story videos for CEFR {cefr} learners about the topic '{topic_name}' "
