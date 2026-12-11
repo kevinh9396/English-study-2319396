@@ -1,19 +1,21 @@
-name: Auto Update Weekly Lessons (3x/week)
+name: On-Demand Lesson & Monthly Review Generator
 
 on:
   schedule:
-    # 台灣時間每週日、三、六 早上 07:00（UTC 週六、二、五 23:00）自動更新
-    - cron: '0 23 * * 2,5,6'
+    # 台灣時間每日 07:00（UTC 23:00）僅在「每月最後一天」執行月度錯題總複習排程檢查
+    - cron: '0 23 28-31 * *'
   workflow_dispatch:
     inputs:
-      update_mode:
-        description: '更新模式：single（更新當日主題）或 all（一次更新本週 3 個主題）'
+      target_track:
+        description: '立即補充新教材的區塊（不受日期限制）'
         required: true
         default: 'all'
         type: choice
         options:
-          - single
           - all
+          - a2-junior
+          - b1-next
+          - kevin-en-ja
 
 permissions:
   contents: write
@@ -33,10 +35,11 @@ jobs:
       - name: Install Gemini SDK
         run: pip install --quiet google-genai
 
-      - name: Generate updated lessons.json
+      - name: Generate new lesson pool or monthly review metadata
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          UPDATE_MODE: ${{ github.event.inputs.update_mode || 'single' }}
+          TARGET_TRACK: ${{ github.event.inputs.target_track || 'all' }}
+          EVENT_NAME: ${{ github.event_name }}
         run: python scripts/generate_lesson.py
 
       - name: Commit and push updated lessons.json
@@ -44,5 +47,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add lessons.json
-          git diff --staged --quiet || git commit -m "chore: auto update lessons ($(date +'%Y-%m-%d'))"
+          git diff --staged --quiet || git commit -m "chore: generate new lessons ($(date +'%Y-%m-%d'))"
           git push

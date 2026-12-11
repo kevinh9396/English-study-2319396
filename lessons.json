@@ -1,783 +1,1038 @@
 {
   "passcode": "2026",
-  "isoWeek": 49,
-  "dateLabel": "2026-12-06",
+  "generationMode": "on_quiz_complete",
+  "dateRestricted": false,
+  "monthlyReviewRule": "last_day_of_month",
+  "isoWeek": 50,
+  "dateLabel": "2026-12-11",
   "tracks": [
     {
       "id": "a2-junior",
       "name": "國一基礎 A2 動畫班",
-      "badge": "A2 基礎",
-      "description": "適合台灣國一、基礎起步，每週三支 10 分鐘內 A2 動畫故事與互動測驗。",
+      "badge": "A2 基礎・測驗後自動換新",
+      "description": "台灣國一進階 A2 動畫故事，已清除舊單元並全面換新；完成測驗立刻自動生成新單元並保留錯題。",
       "lessons": [
         {
-          "id": "lesson-1",
-          "topicIndex": 1,
-          "dayLabel": "週日單元",
-          "topicName": "學校生活與社團",
-          "emoji": "🌻",
+          "id": "a2-new-1",
+          "topicIndex": 4,
+          "dayLabel": "第 1 回・冒險與旅行",
+          "topicName": "冒險與旅行（火車驚喜之旅）",
+          "emoji": "🚂",
           "accent": "indigo",
           "video": {
-            "videoId": "9IjlcPaJiu0",
-            "url": "https://www.youtube.com/watch?v=9IjlcPaJiu0",
-            "title": "SLOW ENGLISH | GOOD VS BAD AT THE SCHOOL | How a Bee Exposed Jonys Lie | Easy English Story A2 Level",
-            "channel": "Ana Daily English"
+            "videoId": "lT62zKruFQo",
+            "url": "https://www.youtube.com/watch?v=lT62zKruFQo",
+            "title": "Grandpa’s Train Journey Took a Surprising Turn! 🚂 | Slow English Story (A2)",
+            "channel": "Little English Stories"
           },
           "audit": {
-            "duration_mmss": "08:12",
+            "duration_mmss": "08:09",
             "cefr_level": "A2",
             "speech_speed": "slow",
             "is_animated": true,
             "suitable_for_13yo": true,
             "funny_score_1to5": 4,
-            "summary_zh_tw": "學校舉辦種植向日葵比賽，Lily 每天細心澆水照顧她的花，而 Jony 只顧著玩平板讓幼苗枯萎。為了贏得比賽，Jony 偷偷把媽媽的塑膠假花插進花盆裡企圖蒙混過關。就在全班拍手稱讚時，一隻真蜜蜂飛進教室停在 Lily 的真花上，直接揭穿了 Jony 的謊言。",
+            "summary_zh_tw": "爺爺搭火車旅行時遇到列車提前停靠，他沒有生氣，反而把意外的延誤變成一場溫暖又驚喜的小冒險。故事語速慢且清晰，非常適合國一進階練習旅行與交通詞彙。",
             "key_english_words_heard": [
-              "flower",
-              "water",
-              "plastic",
-              "bee",
-              "truth",
-              "plant",
-              "patience"
+              "journey",
+              "delay",
+              "platform",
+              "passenger",
+              "surprise"
             ],
             "sample_lines_heard": [
-              "This flower is plastic.",
-              "Look, a bee flew in!",
-              "My hands are shaking now."
+              "The train stops early.",
+              "Grandpa smiles at everyone.",
+              "Every delay brings a surprise."
             ]
           },
           "course": {
-            "watch_task_zh": "注意聽：為什麼蜜蜂飛進教室後，只停在 Lily 的向日葵上，卻不靠近 Jony 的花？",
-            "funny_point_zh": "Jony 偷拿媽媽籃子裡的塑膠花去比賽，全班都在拍手時，一隻不速之客突然飛進教室！",
+            "watch_task_zh": "注意聽：火車中途意外停下來時，爺爺做了什麼讓大家開心？",
+            "funny_point_zh": "別人遇到誤點都在嘆氣，只有爺爺在月台上開啟了最棒的野餐派對！",
             "vocab": [
               {
-                "word": "sprout",
-                "kk": "/spraʊt/",
-                "zh": "嫩芽；幼苗",
-                "example": "A tiny sprout grows fast.",
-                "example_zh": "一株小嫩芽長得很快。"
+                "word": "journey",
+                "kk": "[ˋdʒɝnɪ]",
+                "zh": "旅程",
+                "example": "We enjoy the train journey.",
+                "example_zh": "我們很享受這趟火車旅程。"
               },
               {
-                "word": "patience",
-                "kk": "/ˈpeʃəns/",
-                "zh": "耐心",
-                "example": "Real flowers need daily patience.",
-                "example_zh": "真花需要每天的耐心。"
+                "word": "delay",
+                "kk": "[dɪˋle]",
+                "zh": "延誤；耽擱",
+                "example": "The train has a delay.",
+                "example_zh": "這班火車誤點了。"
               },
               {
-                "word": "plastic",
-                "kk": "/ˈplæstɪk/",
-                "zh": "塑膠（的）",
-                "example": "This shiny flower is plastic.",
-                "example_zh": "這朵亮晶晶的花是塑膠做的。"
+                "word": "passenger",
+                "kk": "[ˋpæsəndʒɚ]",
+                "zh": "乘客",
+                "example": "Every passenger waits calmly.",
+                "example_zh": "每位乘客都平靜地等待。"
               },
               {
-                "word": "bloom",
-                "kk": "/blum/",
-                "zh": "開花；綻放",
-                "example": "Goldie blooms in the sun.",
-                "example_zh": "Goldie 在陽光下綻放了。"
+                "word": "platform",
+                "kk": "[ˋplætfɔrm]",
+                "zh": "月台",
+                "example": "We stand on the platform.",
+                "example_zh": "我們站在月台上。"
               },
               {
-                "word": "honest",
-                "kk": "/ˈɑnɪst/",
-                "zh": "誠實的",
-                "example": "Jony is honest with everyone.",
-                "example_zh": "Jony 對每個人都很誠實。"
+                "word": "adventure",
+                "kk": "[ədˋvɛntʃɚ]",
+                "zh": "冒險",
+                "example": "Life is a fun adventure.",
+                "example_zh": "生活是一場有趣的冒險。"
               }
             ],
             "japanese": [
               {
-                "kana": "はな",
-                "romaji": "hana",
-                "zh": "花",
-                "emoji": "🌻"
+                "kana": "でんしゃ",
+                "romaji": "densha",
+                "zh": "電車／火車",
+                "emoji": "🚃"
+              },
+              {
+                "kana": "えき",
+                "romaji": "eki",
+                "zh": "車站",
+                "emoji": "🚉"
+              },
+              {
+                "kana": "たび",
+                "romaji": "tabi",
+                "zh": "旅行",
+                "emoji": "🎒"
+              }
+            ],
+            "pattern": {
+              "en": "We wait for ___ at the station.",
+              "zh": "我們在車站等 ___。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Mia",
+                "en": "Why does the train stop?",
+                "zh": "火車為什麼停下來了？"
+              },
+              {
+                "speaker": "Grandpa",
+                "en": "There is a short delay.",
+                "zh": "有一點點小誤點。"
+              },
+              {
+                "speaker": "Mia",
+                "en": "Let us walk on the platform.",
+                "zh": "我們去月台上走走吧。"
+              },
+              {
+                "speaker": "Grandpa",
+                "en": "Every journey is a fun adventure.",
+                "zh": "每趟旅程都是有趣的冒險。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Every passenger waits on the platform.",
+                "question_zh": "聽音檔，請問這句話的意思是什麼？",
+                "options": [
+                  "A. 每位乘客都在月台上等待。",
+                  "B. 每位乘客都跑去買便當。",
+                  "C. 火車已經離開車站了。"
+                ],
+                "answer": "A",
+                "explain_zh": "passenger 是乘客，platform 是月台。",
+                "review_zh": "記住兩大車站單字：passenger（乘客）與 platform（月台）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "We enjoy the long train journey.",
+                  "question_zh": "再聽一次類似題，這句話的意思是？",
+                  "options": [
+                    "A. 我們很享受這趟長途火車旅程。",
+                    "B. 我們忘記帶火車票了。",
+                    "C. 我們不喜歡搭火車。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "enjoy 是享受，train journey 是火車旅程。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "The train has a short delay.",
+                "question_zh": "聽音檔，請問火車發生了什麼事？",
+                "options": [
+                  "A. 火車提前到站。",
+                  "B. 火車有一點小誤點。",
+                  "C. 火車票賣光了。"
+                ],
+                "answer": "B",
+                "explain_zh": "short delay 指短暫延誤／小誤點。",
+                "review_zh": "delay（延誤）常搭配 train 或 flight 一起出現。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Life is a fun adventure.",
+                  "question_zh": "再聽一次類似題，這句話說生活是什麼？",
+                  "options": [
+                    "A. 一場有趣的冒險。",
+                    "B. 一場無聊的考試。",
+                    "C. 一個安靜的房間。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "adventure 是冒險。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "單字選擇：哪一個英文單字表示「乘客」？",
+                "options": [
+                  "A. platform",
+                  "B. passenger",
+                  "C. delay"
+                ],
+                "answer": "B",
+                "explain_zh": "passenger 是乘客；platform 是月台；delay 是延誤。",
+                "review_zh": "pass（經過）+ -enger → passenger（搭車經過的人＝乘客）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：哪一個單字表示「旅程」？",
+                  "options": [
+                    "A. journey",
+                    "B. platform",
+                    "C. station"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "journey 指一段旅程。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "句型選擇：We wait ___ the train at the station.",
+                "options": [
+                  "A. for",
+                  "B. on",
+                  "C. in"
+                ],
+                "answer": "A",
+                "explain_zh": "wait for 表示「等待某人或某物」。",
+                "review_zh": "固定搭配：wait for + 等待的對象。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：Mia waits ___ Grandpa on the platform.",
+                  "options": [
+                    "A. for",
+                    "B. at",
+                    "C. to"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "一樣使用 wait for。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（填 1 字）：這班火車誤點了。→ The train has a _____.",
+                "answer": "delay",
+                "explain_zh": "delay 意思是延誤／誤點。",
+                "review_zh": "拼法提示：d-e-l-a-y。",
+                "retest": {
+                  "type": "fill",
+                  "question": "類似題填空（填 1 字）：我們站在月台上。→ We stand on the _____.",
+                  "answer": "platform",
+                  "explain_zh": "platform 是月台。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "基礎日語：平假名「えき (eki)」的中文意思是？",
+                "options": [
+                  "A. 電車",
+                  "B. 車站",
+                  "C. 旅行"
+                ],
+                "answer": "B",
+                "explain_zh": "えき (eki) 是車站，でんしゃ 是電車，たび 是旅行。",
+                "review_zh": "去日本常看到的「駅」就是 えき (eki)！",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：日語「でんしゃ (densha)」是指什麼？",
+                  "options": [
+                    "A. 電車／火車",
+                    "B. 便當",
+                    "C. 學校"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "でんしゃ (densha) 就是電車。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-new-2",
+          "topicIndex": 5,
+          "dayLabel": "第 2 回・家人與寵物",
+          "topicName": "寵物照護規則（Good vs Bad Pet Care）",
+          "emoji": "🐶",
+          "accent": "amber",
+          "video": {
+            "videoId": "71Hbo3qh0C8",
+            "url": "https://www.youtube.com/watch?v=71Hbo3qh0C8",
+            "title": "GOOD vs BAD PET CARE! 🐶 Alex Didn't Know These Rules! | Slow English Story (A2)",
+            "channel": "Daily English by The Lewis Family"
+          },
+          "audit": {
+            "duration_mmss": "04:07",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "Alex 非常愛動物，卻不知道照顧寵物的正確方式：太用力抱牠們、餵錯食物又大聲吵鬧，讓小狗小貓紛紛躲開。Tom 和 Sofia 教他用耐心與尊重成為真正的好主人。",
+            "key_english_words_heard": [
+              "gentle",
+              "patience",
+              "respect",
+              "space",
+              "noise"
+            ],
+            "sample_lines_heard": [
+              "Animals need rest and space.",
+              "Be gentle with your pet.",
+              "Kindness makes pets feel safe."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：為什麼一開始所有寵物都躲開 Alex？他後來學到哪兩個好習慣？",
+            "funny_point_zh": "Alex 一邊喊「我超愛你們」一邊把小貓嚇得跳上櫃子，反差超可愛！",
+            "vocab": [
+              {
+                "word": "gentle",
+                "kk": "[ˋdʒɛnt!]",
+                "zh": "溫柔的；輕柔的",
+                "example": "Be gentle with the puppy.",
+                "example_zh": "對小狗要溫柔一點。"
+              },
+              {
+                "word": "patience",
+                "kk": "[ˋpeʃəns]",
+                "zh": "耐心",
+                "example": "Pet care needs real patience.",
+                "example_zh": "照顧寵物需要真正的耐心。"
+              },
+              {
+                "word": "respect",
+                "kk": "[rɪˋspɛkt]",
+                "zh": "尊重",
+                "example": "We respect every small animal.",
+                "example_zh": "我們尊重每一隻小動物。"
+              },
+              {
+                "word": "space",
+                "kk": "[spes]",
+                "zh": "空間",
+                "example": "Cats need quiet personal space.",
+                "example_zh": "貓咪需要安靜的個人空間。"
+              },
+              {
+                "word": "responsible",
+                "kk": "[rɪˋspɑnsəb!]",
+                "zh": "負責任的",
+                "example": "Alex becomes a responsible owner.",
+                "example_zh": "Alex 變成負責任的主人。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "いぬ",
+                "romaji": "inu",
+                "zh": "小狗",
+                "emoji": "🐶"
+              },
+              {
+                "kana": "ねこ",
+                "romaji": "neko",
+                "zh": "小貓",
+                "emoji": "🐱"
+              },
+              {
+                "kana": "やさしい",
+                "romaji": "yasashii",
+                "zh": "溫柔的",
+                "emoji": "💛"
+              }
+            ],
+            "pattern": {
+              "en": "Animals need ___ and ___.",
+              "zh": "動物需要 ___ 和 ___。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Alex",
+                "en": "Why does Coco run away?",
+                "zh": "Coco 為什麼跑走了？"
+              },
+              {
+                "speaker": "Sofia",
+                "en": "You make too much noise.",
+                "zh": "你發出太多聲音了。"
+              },
+              {
+                "speaker": "Alex",
+                "en": "I want to be gentle.",
+                "zh": "我想變得溫柔一點。"
+              },
+              {
+                "speaker": "Sofia",
+                "en": "Great! Pets need patience and space.",
+                "zh": "太好了！寵物需要耐心和空間。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Cats need quiet personal space.",
+                "question_zh": "聽音檔，請問貓咪需要什麼？",
+                "options": [
+                  "A. 安靜的個人空間。",
+                  "B. 很大聲的音樂。",
+                  "C. 滿滿的巧克力。"
+                ],
+                "answer": "A",
+                "explain_zh": "quiet personal space 是安靜的個人空間。",
+                "review_zh": "space 除了太空，也常指「空間」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Be gentle with the little puppy.",
+                  "question_zh": "再聽一次類似題，這句話提醒我們對小狗要怎樣？",
+                  "options": [
+                    "A. 對小狗溫柔一點。",
+                    "B. 對小狗大聲喊叫。",
+                    "C. 把小狗留在外面。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "be gentle with 表示對…溫柔。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Pet care needs real patience.",
+                "question_zh": "聽音檔，照顧寵物需要什麼？",
+                "options": [
+                  "A. 很多玩具。",
+                  "B. 真正的耐心。",
+                  "C. 跑得很快。"
+                ],
+                "answer": "B",
+                "explain_zh": "patience 表示耐心。",
+                "review_zh": "patient（有耐心的）→ patience（耐心）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "We respect every small animal.",
+                  "question_zh": "再聽一次類似題，這句話的意思是？",
+                  "options": [
+                    "A. 我們尊重每一隻小動物。",
+                    "B. 我們每天都去動物園。",
+                    "C. 我們只喜歡大型動物。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "respect 是尊重。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "單字選擇：哪一個英文單字表示「負責任的」？",
+                "options": [
+                  "A. gentle",
+                  "B. responsible",
+                  "C. noise"
+                ],
+                "answer": "B",
+                "explain_zh": "responsible 表示負責任的。",
+                "review_zh": "a responsible owner = 一位負責任的主人。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：哪一個單字表示「耐心」？",
+                  "options": [
+                    "A. patience",
+                    "B. space",
+                    "C. hug"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "patience 是耐心。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "文法句型：Please be gentle ___ the cat.",
+                "options": [
+                  "A. with",
+                  "B. on",
+                  "C. at"
+                ],
+                "answer": "A",
+                "explain_zh": "be gentle with + 對象，表示對某人或寵物溫柔。",
+                "review_zh": "固定搭配：be gentle with。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：Animals need rest ___ space.",
+                  "options": [
+                    "A. and",
+                    "B. but",
+                    "C. or"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "連接兩個並列的需要用 and。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（填 1 字）：我們尊重每一隻動物。→ We _____ every animal.",
+                "answer": "respect",
+                "explain_zh": "respect 表示尊重。",
+                "review_zh": "拼法提示：re-spect。",
+                "retest": {
+                  "type": "fill",
+                  "question": "類似題填空（填 1 字）：對小狗溫柔一點。→ Be _____ with the dog.",
+                  "answer": "gentle",
+                  "explain_zh": "gentle 是溫柔的。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "基礎日語：平假名「ねこ (neko)」的意思是？",
+                "options": [
+                  "A. 小狗",
+                  "B. 小貓",
+                  "C. 小鳥"
+                ],
+                "answer": "B",
+                "explain_zh": "ねこ (neko) 是小貓，いぬ (inu) 是小狗。",
+                "review_zh": "招財貓就是 ねこ (neko)！",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：日語「いぬ (inu)」是指什麼動物？",
+                  "options": [
+                    "A. 小狗",
+                    "B. 小貓",
+                    "C. 兔子"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "いぬ (inu) 是小狗。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-new-3",
+          "topicIndex": 6,
+          "dayLabel": "第 3 回・天氣與救援",
+          "topicName": "暴風雨中的午夜救援（Storm Rescue）",
+          "emoji": "⛈️",
+          "accent": "emerald",
+          "video": {
+            "videoId": "7vcU5OWRlXg",
+            "url": "https://www.youtube.com/watch?v=7vcU5OWRlXg",
+            "title": "Mateo’s Puppy Got SICK at Midnight... THEN They Pushed Through a STORM! 😱🐶 | Slow English A2 Level",
+            "channel": "Learning English With Mateo"
+          },
+          "audit": {
+            "duration_mmss": "04:32",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "午夜時小狗 Boba 突然發高燒，車子卻發不動！Mateo 全家把小狗放進木頭小推車，冒著大雨、泥濘與倒塌的樹枝，同心協力趕往動物醫院。",
+            "key_english_words_heard": [
+              "fever",
+              "midnight",
+              "storm",
+              "rescue",
+              "courage"
+            ],
+            "sample_lines_heard": [
+              "Boba has a high fever.",
+              "We push through the heavy storm.",
+              "Teamwork saves our little puppy."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：車子發不動時，Mateo 全家最後用什麼工具載小狗去醫院？",
+            "funny_point_zh": "雖然過程緊張，但鄰居 Diego 突然拿著手電筒現身幫忙的那一刻超級熱血！",
+            "vocab": [
+              {
+                "word": "fever",
+                "kk": "[ˋfivɚ]",
+                "zh": "發燒",
+                "example": "The puppy has a fever.",
+                "example_zh": "這隻小狗發燒了。"
+              },
+              {
+                "word": "midnight",
+                "kk": "[ˋmɪd͵naɪt]",
+                "zh": "午夜；半夜十二點",
+                "example": "The storm starts at midnight.",
+                "example_zh": "暴風雨在午夜開始。"
+              },
+              {
+                "word": "storm",
+                "kk": "[stɔrm]",
+                "zh": "暴風雨",
+                "example": "Heavy rain falls during the storm.",
+                "example_zh": "暴風雨期間下起大雨。"
+              },
+              {
+                "word": "rescue",
+                "kk": "[ˋrɛskju]",
+                "zh": "救援；營救",
+                "example": "They start a brave rescue.",
+                "example_zh": "他們展開一場勇敢的救援。"
+              },
+              {
+                "word": "courage",
+                "kk": "[ˋkɝɪdʒ]",
+                "zh": "勇氣",
+                "example": "Teamwork gives us real courage.",
+                "example_zh": "團隊合作給我們真正的勇氣。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "あめ",
+                "romaji": "ame",
+                "zh": "雨",
+                "emoji": "🌧️"
+              },
+              {
+                "kana": "かぜ",
+                "romaji": "kaze",
+                "zh": "風",
+                "emoji": "💨"
+              },
+              {
+                "kana": "よる",
+                "romaji": "yoru",
+                "zh": "夜晚",
+                "emoji": "🌙"
+              }
+            ],
+            "pattern": {
+              "en": "We never give up during ___.",
+              "zh": "我們在 ___ 期間絕不放棄。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Mateo",
+                "en": "Oh no! Boba has a fever.",
+                "zh": "糟了！Boba 發燒了。"
+              },
+              {
+                "speaker": "Mom",
+                "en": "The car does not start.",
+                "zh": "車子發不動。"
+              },
+              {
+                "speaker": "Mateo",
+                "en": "Let us walk through the storm.",
+                "zh": "我們徒步穿過暴風雨吧。"
+              },
+              {
+                "speaker": "Mom",
+                "en": "Your courage saves our puppy.",
+                "zh": "你的勇氣救了我們的小狗。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "The storm starts at midnight.",
+                "question_zh": "聽音檔，請問暴風雨在什麼時候開始？",
+                "options": [
+                  "A. 中午十二點。",
+                  "B. 午夜（半夜）。",
+                  "C. 早上七點。"
+                ],
+                "answer": "B",
+                "explain_zh": "midnight 是午夜。",
+                "review_zh": "mid（中間）+ night（夜晚）= midnight（午夜）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Teamwork gives us real courage.",
+                  "question_zh": "再聽一次類似題，團隊合作給我們什麼？",
+                  "options": [
+                    "A. 真正的勇氣。",
+                    "B. 很多功課。",
+                    "C. 一張地圖。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "courage 是勇氣。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "The little puppy has a fever.",
+                "question_zh": "聽音檔，小狗怎麼了？",
+                "options": [
+                  "A. 小狗發燒了。",
+                  "B. 小狗肚子餓了。",
+                  "C. 小狗在公園玩。"
+                ],
+                "answer": "A",
+                "explain_zh": "have a fever 表示發燒。",
+                "review_zh": "固定用法：have a fever（發燒）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "They start a brave rescue.",
+                  "question_zh": "再聽一次類似題，他們展開了什麼？",
+                  "options": [
+                    "A. 一場勇敢的救援。",
+                    "B. 一場音樂會。",
+                    "C. 一場露營。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "rescue 是救援。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "單字選擇：哪一個字代表「暴風雨」？",
+                "options": [
+                  "A. fever",
+                  "B. storm",
+                  "C. courage"
+                ],
+                "answer": "B",
+                "explain_zh": "storm 是暴風雨。",
+                "review_zh": "storm（暴風雨）→ stormy（暴風雨的）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：哪一個字代表「救援」？",
+                  "options": [
+                    "A. rescue",
+                    "B. midnight",
+                    "C. rain"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "rescue 是救援。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "片語選擇：We never give ___ when things get hard.",
+                "options": [
+                  "A. up",
+                  "B. in",
+                  "C. on"
+                ],
+                "answer": "A",
+                "explain_zh": "give up 表示放棄。",
+                "review_zh": "勵志必背：never give up（永不放棄）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：The storm starts ___ midnight.",
+                  "options": [
+                    "A. at",
+                    "B. on",
+                    "C. in"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "at midnight 是固定時間介系詞搭配。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（填 1 字）：團隊合作給我們勇氣。→ Teamwork gives us _____.",
+                "answer": "courage",
+                "explain_zh": "courage 表示勇氣。",
+                "review_zh": "拼法提示：cou-rage。",
+                "retest": {
+                  "type": "fill",
+                  "question": "類似題填空（填 1 字）：小狗發燒了。→ The puppy has a _____.",
+                  "answer": "fever",
+                  "explain_zh": "fever 是發燒。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "基礎日語：平假名「あめ (ame)」在天氣裡是什麼意思？",
+                "options": [
+                  "A. 雨",
+                  "B. 風",
+                  "C. 雪"
+                ],
+                "answer": "A",
+                "explain_zh": "あめ (ame) 是雨，かぜ (kaze) 是風。",
+                "review_zh": "下雨天的「雨」就是 あめ (ame)！",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：日語「よる (yoru)」是指什麼時候？",
+                  "options": [
+                    "A. 夜晚",
+                    "B. 早上",
+                    "C. 中午"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "よる (yoru) 是夜晚。"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "autoPool": [
+        {
+          "id": "a2-pool-4",
+          "topicIndex": 7,
+          "dayLabel": "第 4 回・照顧生病的小狗",
+          "topicName": "學會照顧生病的 Teddy",
+          "emoji": "🩺",
+          "accent": "indigo",
+          "video": {
+            "videoId": "Y2x3krWhhKM",
+            "url": "https://www.youtube.com/watch?v=Y2x3krWhhKM",
+            "title": "Teddy Got Sick! Sophia and Ben Learn to Care for Their Dog | Slow English Listening (A2)",
+            "channel": "Easy English Flow"
+          },
+          "audit": {
+            "duration_mmss": "04:14",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "小狗 Teddy 生病沒有食慾，Sophia 和 Ben 細心觀察症狀、準備溫水並聽從獸醫建議，學會如何真正照顧生病的寵物。",
+            "key_english_words_heard": [
+              "medicine",
+              "blanket",
+              "recover",
+              "vet",
+              "checkup"
+            ],
+            "sample_lines_heard": [
+              "Teddy needs rest and warm water.",
+              "The vet gives helpful advice.",
+              "Soon Teddy feels healthy again."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Sophia 和 Ben 做了哪兩件事讓 Teddy 慢慢恢復健康？",
+            "funny_point_zh": "Teddy 一聽到要吃藥就躲到沙發後面，超像真的小狗！",
+            "vocab": [
+              {
+                "word": "medicine",
+                "kk": "[ˋmɛdəsn]",
+                "zh": "藥；藥物",
+                "example": "Teddy takes the medicine.",
+                "example_zh": "Teddy 乖乖吃藥。"
+              },
+              {
+                "word": "blanket",
+                "kk": "[ˋblæŋkɪt]",
+                "zh": "毛毯",
+                "example": "She brings a soft blanket.",
+                "example_zh": "她拿來一條柔軟的毛毯。"
+              },
+              {
+                "word": "recover",
+                "kk": "[rɪˋkʌvɚ]",
+                "zh": "康復；恢復",
+                "example": "Pets recover faster with rest.",
+                "example_zh": "寵物多休息會更快康復。"
+              },
+              {
+                "word": "advice",
+                "kk": "[ədˋvaɪs]",
+                "zh": "建議",
+                "example": "The vet gives clear advice.",
+                "example_zh": "獸醫給予清楚的建議。"
+              },
+              {
+                "word": "healthy",
+                "kk": "[ˋhɛlθɪ]",
+                "zh": "健康的",
+                "example": "Teddy feels healthy again.",
+                "example_zh": "Teddy 又覺得健康了。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "くすり",
+                "romaji": "kusuri",
+                "zh": "藥",
+                "emoji": "💊"
+              },
+              {
+                "kana": "げんき",
+                "romaji": "genki",
+                "zh": "有精神／健康",
+                "emoji": "✨"
               },
               {
                 "kana": "みず",
                 "romaji": "mizu",
                 "zh": "水",
                 "emoji": "💧"
-              },
-              {
-                "kana": "はち",
-                "romaji": "hachi",
-                "zh": "蜜蜂",
-                "emoji": "🐝"
               }
             ],
             "pattern": {
-              "en": "I take care of my ___.",
-              "zh": "我照顧我的 ___。"
+              "en": "We follow the ___ advice.",
+              "zh": "我們聽從 ___ 的建議。"
             },
             "dialogue": [
               {
-                "speaker": "Lily",
-                "en": "I water my plant daily.",
-                "zh": "我每天幫我的植物澆水。"
+                "speaker": "Ben",
+                "en": "Teddy looks very tired today.",
+                "zh": "Teddy 今天看起來很累。"
               },
               {
-                "speaker": "Jony",
-                "en": "I play my tablet now.",
-                "zh": "我現在要玩平板。"
+                "speaker": "Sophia",
+                "en": "Let us cover him with a blanket.",
+                "zh": "我們幫牠蓋上毛毯吧。"
               },
               {
-                "speaker": "Miss Carter",
-                "en": "Look! A bee flies in!",
-                "zh": "快看！一隻蜜蜂飛進來了！"
+                "speaker": "Ben",
+                "en": "Here is his warm water and medicine.",
+                "zh": "這是牠的溫水和藥。"
               },
               {
-                "speaker": "Jony",
-                "en": "Sorry, my flower is plastic.",
-                "zh": "對不起，我的花是塑膠的。"
+                "speaker": "Sophia",
+                "en": "He will recover very soon.",
+                "zh": "牠很快就會康復的。"
               }
             ],
             "quiz": [
               {
                 "type": "listening",
-                "listen_en": "The bee likes real flowers.",
-                "question_zh": "請點播放聽英文句子，請問這句話的意思是什麼？",
+                "listen_en": "Pets recover faster with rest.",
+                "question_zh": "聽音檔，寵物怎樣會更快康復？",
                 "options": [
-                  "A. 蜜蜂喜歡真的花。",
-                  "B. 蜜蜂害怕黃色的花。",
-                  "C. 蜜蜂喜歡塑膠花。"
+                  "A. 多休息。",
+                  "B. 多跑步。",
+                  "C. 晚睡覺。"
                 ],
                 "answer": "A",
-                "explain_zh": "音檔念的是 \"The bee likes real flowers.\"，real 是「真的」，所以蜜蜂喜歡真的花。",
-                "review_zh": "重點複習：real 是「真的」，flower 是「花」，bee 是「蜜蜂」。聽力題先抓主詞和關鍵形容詞！",
+                "explain_zh": "recover faster with rest 表示多休息會更快康復。",
+                "review_zh": "recover 是「康復／恢復」。",
                 "retest": {
                   "type": "listening",
-                  "listen_en": "A real flower smells nice.",
-                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
+                  "listen_en": "The vet gives clear advice.",
+                  "question_zh": "再聽一次類似題，獸醫給予了什麼？",
                   "options": [
-                    "A. 真的花聞起來很香。",
-                    "B. 塑膠花看起來很亮。",
-                    "C. 蜜蜂飛回花盆裡。"
+                    "A. 清楚的建議。",
+                    "B. 一顆足球。",
+                    "C. 一張車票。"
                   ],
                   "answer": "A",
-                  "explain_zh": "音檔念的是 \"A real flower smells nice.\"，smells nice 是「聞起來很香」。"
+                  "explain_zh": "advice 是建議。"
                 }
               },
               {
                 "type": "listening",
-                "listen_en": "I take care of Goldie.",
-                "question_zh": "請點播放聽英文句子，請問說話的人正在做什麼？",
+                "listen_en": "She brings a soft blanket.",
+                "question_zh": "聽音檔，她拿來了什麼？",
                 "options": [
-                  "A. 她正在買一朵新花。",
-                  "B. 她正在照顧 Goldie。",
-                  "C. 她正在把花藏起來。"
-                ],
-                "answer": "B",
-                "explain_zh": "音檔念的是 \"I take care of Goldie.\"，take care of 是「照顧」的意思。",
-                "review_zh": "重點複習：take care of = 照顧，後面直接接要照顧的人、寵物或植物名稱。",
-                "retest": {
-                  "type": "listening",
-                  "listen_en": "I take care of Pip.",
-                  "question_zh": "【類似題再測】請聽音檔，請問說話的人正在做什麼？",
-                  "options": [
-                    "A. 他正在畫一株小芽。",
-                    "B. 他正在照顧 Pip。",
-                    "C. 他正在玩平板遊戲。"
-                  ],
-                  "answer": "B",
-                  "explain_zh": "音檔念的是 \"I take care of Pip.\"，Pip 是 Jony 後來認真照顧的真幼苗！"
-                }
-              },
-              {
-                "type": "mcq",
-                "question": "哪一個英文單字的意思是「耐心」？",
-                "options": [
-                  "A. sprout",
-                  "B. patience",
-                  "C. plastic"
-                ],
-                "answer": "B",
-                "explain_zh": "patience 是「耐心」，影片裡老師說種出真花需要每天的耐心。",
-                "review_zh": "重點複習：patience（耐心）、sprout（嫩芽）、bloom（綻放）、honest（誠實的）。",
-                "retest": {
-                  "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「誠實的」？",
-                  "options": [
-                    "A. honest",
-                    "B. bloom",
-                    "C. plastic"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "honest 是「誠實的」，影片最後 Jony 鼓起勇氣誠實認錯。"
-                }
-              },
-              {
-                "type": "mcq",
-                "question": "選出正確的句子來表達「我照顧我的植物」。",
-                "options": [
-                  "A. I take care of my plant.",
-                  "B. I take plastic of my plant.",
-                  "C. I water care my plant."
+                  "A. 一條柔軟的毛毯。",
+                  "B. 一把雨傘。",
+                  "C. 一個書包。"
                 ],
                 "answer": "A",
-                "explain_zh": "「照顧」的固定句型是 take care of + 名詞。",
-                "review_zh": "重點複習：固定句型「I take care of my + 名詞.」表示「我照顧我的……」，三個字 take care of 不能漏掉喔！",
+                "explain_zh": "soft blanket 是柔軟的毛毯。",
+                "review_zh": "blanket = 毛毯。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Teddy feels healthy again.",
+                  "question_zh": "再聽一次類似題，Teddy 現在感覺如何？",
+                  "options": [
+                    "A. 又恢復健康了。",
+                    "B. 還是很不舒服。",
+                    "C. 想要去睡覺。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "healthy again 表示又恢復健康。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "單字選擇：哪一個字表示「康復／恢復」？",
+                "options": [
+                  "A. blanket",
+                  "B. recover",
+                  "C. advice"
+                ],
+                "answer": "B",
+                "explain_zh": "recover 是康復。",
+                "review_zh": "re-（再）+ cover → recover（恢復健康）。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】選出正確的句子來表達「我照顧我的花」。",
+                  "question": "類似題：哪一個字表示「藥物」？",
                   "options": [
-                    "A. I take care my flower.",
-                    "B. I care of my flower.",
-                    "C. I take care of my flower."
+                    "A. medicine",
+                    "B. blanket",
+                    "C. healthy"
                   ],
-                  "answer": "C",
-                  "explain_zh": "完整片語是 take care of，所以是 I take care of my flower.。"
+                  "answer": "A",
+                  "explain_zh": "medicine 是藥物。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "句型選擇：Please follow the doctor's ___.",
+                "options": [
+                  "A. advice",
+                  "B. blanket",
+                  "C. fever"
+                ],
+                "answer": "A",
+                "explain_zh": "follow someone's advice 表示聽從某人的建議。",
+                "review_zh": "advice 是不可數名詞，不加 s。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：Teddy ___ the medicine every morning.",
+                  "options": [
+                    "A. takes",
+                    "B. eats",
+                    "C. plays"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "英文吃藥固定用 take medicine。"
                 }
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：真花需要每天的耐心。 → Real flowers need daily ______.",
-                "answer": "patience",
-                "explain_zh": "「耐心」的英文是 patience。",
-                "review_zh": "重點複習：patience（耐心）、bloom（開花）、sprout（嫩芽）。",
+                "question": "中翻英填空（填 1 字）：她拿來一條毛毯。→ She brings a soft _____.",
+                "answer": "blanket",
+                "explain_zh": "blanket 是毛毯。",
+                "review_zh": "拼法提示：blan-ket。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：Jony 對每個人都很誠實。 → Jony is ______ with everyone.",
-                  "answer": "honest",
-                  "explain_zh": "「誠實的」英文是 honest。"
+                  "question": "類似題填空（填 1 字）：獸醫給予清楚的建議。→ The vet gives clear _____.",
+                  "answer": "advice",
+                  "explain_zh": "advice 是建議。"
                 }
               },
               {
                 "type": "ja_mcq",
-                "question": "日語平假名「はな (hana)」的中文意思是什麼？",
+                "question": "基礎日語：平假名「げんき (genki)」的意思是？",
                 "options": [
-                  "A. 水",
-                  "B. 花",
-                  "C. 蜜蜂"
+                  "A. 有精神／健康",
+                  "B. 感冒",
+                  "C. 下雨"
                 ],
-                "answer": "B",
-                "explain_zh": "はな (hana) 是「花」，みず 是「水」，はち 是「蜜蜂」。",
-                "review_zh": "重點複習：はな (hana) = 花 🌻、みず (mizu) = 水 💧、はち (hachi) = 蜜蜂 🐝。",
+                "answer": "A",
+                "explain_zh": "げんき (genki) 是元氣、健康有精神。",
+                "review_zh": "問候「你好嗎？」就是 おげんきですか (ogenki desu ka)！",
                 "retest": {
                   "type": "ja_mcq",
-                  "question": "【類似題再測】日語平假名「みず (mizu)」的中文意思是什麼？",
+                  "question": "類似題：日語「くすり (kusuri)」是指？",
                   "options": [
-                    "A. 水",
-                    "B. 蜜蜂",
-                    "C. 花"
+                    "A. 藥",
+                    "B. 水",
+                    "C. 貓"
                   ],
                   "answer": "A",
-                  "explain_zh": "みず (mizu) 是「水」。"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "id": "lesson-2",
-          "topicIndex": 2,
-          "dayLabel": "週三單元",
-          "topicName": "食物與便當",
-          "emoji": "🍱",
-          "accent": "amber",
-          "video": {
-            "videoId": "4wZMxQhgnv0",
-            "url": "https://www.youtube.com/watch?v=4wZMxQhgnv0",
-            "title": "Henry Opened His Lunch Box… But It Was FULL of Toys! 😱🍱 | Easy English Listening (A2)",
-            "channel": "Everyday Family English"
-          },
-          "audit": {
-            "duration_mmss": "06:14",
-            "cefr_level": "A2",
-            "speech_speed": "slow",
-            "is_animated": true,
-            "suitable_for_13yo": true,
-            "funny_score_1to5": 5,
-            "summary_zh_tw": "Henry 滿懷期待在學校打開便當盒，想吃媽媽做的起司三明治和巧克力蛋糕，結果裡面竟然裝滿了恐龍、機器人和泰迪熊玩具。原來是妹妹 Lily 開了個小玩笑，把真正的便當藏在書包另一個口袋裡。最後 Lily 道歉並答應賠償兩片餅乾，兄妹一起笑著和好。",
-            "key_english_words_heard": [
-              "hungry",
-              "sandwich",
-              "apple",
-              "cookie",
-              "joke",
-              "lunchbox",
-              "toys"
-            ],
-            "sample_lines_heard": [
-              "Where is my sandwich?",
-              "I cannot eat a toy dinosaur!",
-              "Okay, but now you owe me one chocolate cake."
-            ]
-          },
-          "course": {
-            "watch_task_zh": "注意聽：Henry 打開便當盒發現全是玩具，那他真正的起司三明治最後藏在哪裡？",
-            "funny_point_zh": "Henry 肚子超餓打開便當，結果裡面跑出恐龍和機器人，他崩潰大喊「我不能吃玩具恐龍」！",
-            "vocab": [
-              {
-                "word": "pocket",
-                "kk": "/ˈpɑkɪt/",
-                "zh": "口袋",
-                "example": "Check your other bag pocket.",
-                "example_zh": "檢查你書包的另一個口袋。"
-              },
-              {
-                "word": "promise",
-                "kk": "/ˈprɑmɪs/",
-                "zh": "答應；承諾",
-                "example": "I promise to eat lunch.",
-                "example_zh": "我答應會吃午餐。"
-              },
-              {
-                "word": "genius",
-                "kk": "/ˈdʒinjəs/",
-                "zh": "天才",
-                "example": "Lily is a clever genius.",
-                "example_zh": "Lily 是個聰明的小天才。"
-              },
-              {
-                "word": "disappear",
-                "kk": "/ˌdɪsəˈpɪr/",
-                "zh": "消失",
-                "example": "My cheese sandwich disappears fast!",
-                "example_zh": "我的起司三明治很快消失了！"
-              },
-              {
-                "word": "unusual",
-                "kk": "/ʌnˈjuʒuəl/",
-                "zh": "不尋常的；特別的",
-                "example": "Toys make an unusual lunch.",
-                "example_zh": "玩具真是頓不尋常的午餐。"
-              }
-            ],
-            "japanese": [
-              {
-                "kana": "ぱん",
-                "romaji": "pan",
-                "zh": "麵包",
-                "emoji": "🍞"
-              },
-              {
-                "kana": "りんご",
-                "romaji": "ringo",
-                "zh": "蘋果",
-                "emoji": "🍎"
-              },
-              {
-                "kana": "あまい",
-                "romaji": "amai",
-                "zh": "甜的",
-                "emoji": "🍰"
-              }
-            ],
-            "pattern": {
-              "en": "Where is my ___?",
-              "zh": "我的 ___ 在哪裡？"
-            },
-            "dialogue": [
-              {
-                "speaker": "Henry",
-                "en": "Where is my cheese sandwich?",
-                "zh": "我的起司三明治在哪裡？"
-              },
-              {
-                "speaker": "Henry",
-                "en": "Only toys are in here!",
-                "zh": "這裡面只有玩具！"
-              },
-              {
-                "speaker": "Lily",
-                "en": "Check your other bag pocket.",
-                "zh": "檢查你書包的另一個口袋。"
-              },
-              {
-                "speaker": "Henry",
-                "en": "Aha! My lunch is here!",
-                "zh": "啊哈！我的午餐在這裡！"
-              }
-            ],
-            "quiz": [
-              {
-                "type": "listening",
-                "listen_en": "I cannot eat a toy.",
-                "question_zh": "請點播放聽英文句子，請問這句話的意思是什麼？",
-                "options": [
-                  "A. 我喜歡玩恐龍玩具。",
-                  "B. 我不能吃玩具。",
-                  "C. 我想買一個新玩具。"
-                ],
-                "answer": "B",
-                "explain_zh": "音檔念的是 \"I cannot eat a toy.\"，cannot eat 是「不能吃」。",
-                "review_zh": "重點複習：eat 是「吃」，cannot eat 是「不能吃」，cheese sandwich 是「起司三明治」。",
-                "retest": {
-                  "type": "listening",
-                  "listen_en": "I eat my cheese sandwich.",
-                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
-                  "options": [
-                    "A. 我做了起司三明治。",
-                    "B. 我吃我的起司三明治。",
-                    "C. 我找不到起司三明治。"
-                  ],
-                  "answer": "B",
-                  "explain_zh": "音檔念的是 \"I eat my cheese sandwich.\"，eat 是「吃」。"
-                }
-              },
-              {
-                "type": "listening",
-                "listen_en": "Where is my lunch box?",
-                "question_zh": "請點播放聽英文句子，請問說話的人在問什麼？",
-                "options": [
-                  "A. 我的便當盒在哪裡？",
-                  "B. 誰吃了我的蘋果？",
-                  "C. 午餐時間到了嗎？"
-                ],
-                "answer": "A",
-                "explain_zh": "音檔念的是 \"Where is my lunch box?\"，Where is... 是問「……在哪裡？」。",
-                "review_zh": "重點複習：聽到 Where is... 就是問「……在哪裡？」，注意聽最後提到的物品名稱！",
-                "retest": {
-                  "type": "listening",
-                  "listen_en": "Where is my red apple?",
-                  "question_zh": "【類似題再測】請聽音檔，請問說話的人在問什麼？",
-                  "options": [
-                    "A. 我的紅蘋果在哪裡？",
-                    "B. 這顆蘋果甜不甜？",
-                    "C. 誰想吃紅蘋果？"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "音檔念的是 \"Where is my red apple?\"，問的是「我的紅蘋果在哪裡？」。"
-                }
-              },
-              {
-                "type": "mcq",
-                "question": "哪一個英文單字的意思是「消失」？",
-                "options": [
-                  "A. promise",
-                  "B. pocket",
-                  "C. disappear"
-                ],
-                "answer": "C",
-                "explain_zh": "disappear 是「消失」，影片裡 Lily 說要在紙條寫 Warning: this sandwich may disappear。",
-                "review_zh": "重點複習：disappear（消失）、promise（承諾）、pocket（口袋）、unusual（不尋常的）。",
-                "retest": {
-                  "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「不尋常的；特別的」？",
-                  "options": [
-                    "A. unusual",
-                    "B. genius",
-                    "C. pocket"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "unusual 是「不尋常的」，影片裡爸爸笑說玩具便當是很 unusual 的午餐。"
-                }
-              },
-              {
-                "type": "mcq",
-                "question": "想問「我的蘋果在哪裡？」，應該怎麼說？",
-                "options": [
-                  "A. Where is my apple?",
-                  "B. What is my apple?",
-                  "C. Where are my apple?"
-                ],
-                "answer": "A",
-                "explain_zh": "單數名詞 apple 要搭配 is，所以是 Where is my apple?。",
-                "review_zh": "重點複習：問單數物品位置用「Where is my + 單數名詞?」，問「哪裡」用 Where（不是 What 或 Who）。",
-                "retest": {
-                  "type": "mcq",
-                  "question": "【類似題再測】想問「我的餅乾在哪裡？」，應該怎麼說？",
-                  "options": [
-                    "A. Where is my cookie?",
-                    "B. What is my cookie?",
-                    "C. Who is my cookie?"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "問地點用 Where，單數 cookie 搭配 is，所以是 Where is my cookie?。"
-                }
-              },
-              {
-                "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：檢查你書包的另一個口袋。 → Check your other bag ______.",
-                "answer": "pocket",
-                "explain_zh": "「口袋」的英文是 pocket。",
-                "review_zh": "重點複習：pocket（口袋）、promise（答應）、genius（天才）。",
-                "retest": {
-                  "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：我答應會吃午餐。 → I ______ to eat lunch.",
-                  "answer": "promise",
-                  "explain_zh": "「答應；承諾」的英文是 promise。"
-                }
-              },
-              {
-                "type": "ja_mcq",
-                "question": "日語平假名「りんご (ringo)」的中文意思是什麼？",
-                "options": [
-                  "A. 麵包",
-                  "B. 蘋果",
-                  "C. 甜的"
-                ],
-                "answer": "B",
-                "explain_zh": "りんご (ringo) 是「蘋果」，ぱん 是「麵包」，あまい 是「甜的」。",
-                "review_zh": "重點複習：ぱん (pan) = 麵包 🍞、りんご (ringo) = 蘋果 🍎、あまい (amai) = 甜的 🍰。",
-                "retest": {
-                  "type": "ja_mcq",
-                  "question": "【類似題再測】日語平假名「ぱん (pan)」的中文意思是什麼？",
-                  "options": [
-                    "A. 甜的",
-                    "B. 蘋果",
-                    "C. 麵包"
-                  ],
-                  "answer": "C",
-                  "explain_zh": "ぱん (pan) 是「麵包」。"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "id": "lesson-3",
-          "topicIndex": 3,
-          "dayLabel": "週六單元",
-          "topicName": "運動與比賽",
-          "emoji": "🏃",
-          "accent": "emerald",
-          "video": {
-            "videoId": "cXiaQEP6INM",
-            "url": "https://www.youtube.com/watch?v=cXiaQEP6INM",
-            "title": "GOOD VS BAD SPORTSMANSHIP Win or Lose the Right Way English Story A2",
-            "channel": "Simple English Village"
-          },
-          "audit": {
-            "duration_mmss": "03:26",
-            "cefr_level": "A2",
-            "speech_speed": "slow",
-            "is_animated": true,
-            "suitable_for_13yo": true,
-            "funny_score_1to5": 4,
-            "summary_zh_tw": "學校運動會開跑，好勝的 Billy 賽前誇口自己不需要運氣只需要速度，但最後卻只拿到第三名並氣呼呼抱怨比賽不公平。Cilli 不但沒有生氣，還邀請 Billy 當搭檔一起參加趣味競賽。Billy 最後開心大笑，體會到展現運動家精神比輸贏更重要。",
-            "key_english_words_heard": [
-              "race",
-              "fast",
-              "win",
-              "lose",
-              "team",
-              "runner",
-              "partner"
-            ],
-            "sample_lines_heard": [
-              "I don't need luck. I need speed!",
-              "Come on, legs! Run, run, run!",
-              "This is actually fun!"
-            ]
-          },
-          "course": {
-            "watch_task_zh": "注意聽：Billy 在跑步比賽拿到第幾名？最後 Cilli 邀他一起當搭檔時，Billy 說了什麼？",
-            "funny_point_zh": "Billy 賽前超有自信嗆說「我不需要運氣，我只需要速度」，結果跑輸後竟然懷疑比賽作弊！",
-            "vocab": [
-              {
-                "word": "champion",
-                "kk": "/ˈtʃæmpiən/",
-                "zh": "冠軍",
-                "example": "True champions lose with kindness.",
-                "example_zh": "真正的冠軍輸了也能保持友善。"
-              },
-              {
-                "word": "attitude",
-                "kk": "/ˈætəˌtud/",
-                "zh": "態度",
-                "example": "Cilli has a great attitude.",
-                "example_zh": "Cilli 有很棒的態度。"
-              },
-              {
-                "word": "disappointed",
-                "kk": "/ˌdɪsəˈpɔɪntɪd/",
-                "zh": "失望的",
-                "example": "Billy feels disappointed right now.",
-                "example_zh": "Billy 現在覺得很失望。"
-              },
-              {
-                "word": "partner",
-                "kk": "/ˈpɑrtnɚ/",
-                "zh": "搭檔；夥伴",
-                "example": "You are my best partner.",
-                "example_zh": "你是我最棒的搭檔。"
-              },
-              {
-                "word": "proud",
-                "kk": "/praʊd/",
-                "zh": "驕傲的；自豪的",
-                "example": "Mom is proud of Billy.",
-                "example_zh": "媽媽以 Billy 為傲。"
-              }
-            ],
-            "japanese": [
-              {
-                "kana": "はしる",
-                "romaji": "hashiru",
-                "zh": "跑步",
-                "emoji": "🏃"
-              },
-              {
-                "kana": "かつ",
-                "romaji": "katsu",
-                "zh": "贏",
-                "emoji": "🏆"
-              },
-              {
-                "kana": "あし",
-                "romaji": "ashi",
-                "zh": "腳",
-                "emoji": "👟"
-              }
-            ],
-            "pattern": {
-              "en": "Let's ___ together!",
-              "zh": "我們一起 ___ 吧！"
-            },
-            "dialogue": [
-              {
-                "speaker": "Billy",
-                "en": "I run very fast today!",
-                "zh": "我今天跑得非常快！"
-              },
-              {
-                "speaker": "Cilli",
-                "en": "Let's have fun together!",
-                "zh": "我們一起玩得開心吧！"
-              },
-              {
-                "speaker": "Billy",
-                "en": "Oh no, I lose today.",
-                "zh": "喔不，我今天輸了。"
-              },
-              {
-                "speaker": "Cilli",
-                "en": "We make a great team!",
-                "zh": "我們是很棒的一隊！"
-              }
-            ],
-            "quiz": [
-              {
-                "type": "listening",
-                "listen_en": "Let's run together now!",
-                "question_zh": "請點播放聽英文句子，請問這句話的意思是什麼？",
-                "options": [
-                  "A. 我們現在一起跑吧！",
-                  "B. 你自己先跑吧！",
-                  "C. 我們現在休息吧！"
-                ],
-                "answer": "A",
-                "explain_zh": "音檔念的是 \"Let's run together now!\"，Let's... together 是「我們一起……吧！」。",
-                "review_zh": "重點複習：Let's ___ together! 表示「我們一起……吧！」，play a game 是「玩遊戲」。",
-                "retest": {
-                  "type": "listening",
-                  "listen_en": "Let's play a game together!",
-                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
-                  "options": [
-                    "A. 我們一起玩遊戲吧！",
-                    "B. 我今天不想玩遊戲。",
-                    "C. 比賽現在結束了。"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "音檔念的是 \"Let's play a game together!\"，邀請大家一起玩遊戲。"
-                }
-              },
-              {
-                "type": "listening",
-                "listen_en": "I want to win today.",
-                "question_zh": "請點播放聽英文句子，請問說話的人想要做什麼？",
-                "options": [
-                  "A. 他今天想回家睡覺。",
-                  "B. 他今天想要贏得比賽。",
-                  "C. 他今天想當裁判。"
-                ],
-                "answer": "B",
-                "explain_zh": "音檔念的是 \"I want to win today.\"，win 是「贏」。",
-                "review_zh": "重點複習：win（贏）、runs（跑）、very fast（非常快）。注意聽動詞動作！",
-                "retest": {
-                  "type": "listening",
-                  "listen_en": "Billy runs very fast today.",
-                  "question_zh": "【類似題再測】請聽音檔，請問這句話在說什麼？",
-                  "options": [
-                    "A. Billy 今天不想跑步。",
-                    "B. Billy 今天跑得非常快。",
-                    "C. Billy 今天拿到第一名。"
-                  ],
-                  "answer": "B",
-                  "explain_zh": "音檔念的是 \"Billy runs very fast today.\"，runs very fast 是「跑得非常快」。"
-                }
-              },
-              {
-                "type": "mcq",
-                "question": "哪一個英文單字的意思是「搭檔；夥伴」？",
-                "options": [
-                  "A. partner",
-                  "B. attitude",
-                  "C. proud"
-                ],
-                "answer": "A",
-                "explain_zh": "partner 是「搭檔；夥伴」，影片裡 Cilli 邀請 Billy 當她的二人三腳搭檔。",
-                "review_zh": "重點複習：partner（搭檔）、champion（冠軍）、attitude（態度）、disappointed（失望的）。",
-                "retest": {
-                  "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「態度」？",
-                  "options": [
-                    "A. proud",
-                    "B. champion",
-                    "C. attitude"
-                  ],
-                  "answer": "C",
-                  "explain_zh": "attitude 是「態度」，影片裡媽媽稱讚 Cilli 有很棒的比賽態度。"
-                }
-              },
-              {
-                "type": "mcq",
-                "question": "想邀請同學「我們一起玩吧！」，該怎麼說？",
-                "options": [
-                  "A. Let's play together!",
-                  "B. Let's playing together!",
-                  "C. Let play together!"
-                ],
-                "answer": "A",
-                "explain_zh": "Let's 後面要接原形動詞，所以是 Let's play together!。",
-                "review_zh": "重點複習：Let's 後面一定要接「原形動詞」（不能加 -s 或 -ing），例如 Let's run together!。",
-                "retest": {
-                  "type": "mcq",
-                  "question": "【類似題再測】想邀請朋友「我們一起跑吧！」，該怎麼說？",
-                  "options": [
-                    "A. Let's runs together!",
-                    "B. Let's run together!",
-                    "C. Let's running together!"
-                  ],
-                  "answer": "B",
-                  "explain_zh": "Let's 後面接原形動詞 run，所以是 Let's run together!。"
-                }
-              },
-              {
-                "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：媽媽以 Billy 為傲。 → Mom is ______ of Billy.",
-                "answer": "proud",
-                "explain_zh": "「以……為傲」是 be proud of。",
-                "review_zh": "重點複習：proud（自豪的）、partner（搭檔）、champion（冠軍）。",
-                "retest": {
-                  "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：你是我最棒的搭檔。 → You are my best ______.",
-                  "answer": "partner",
-                  "explain_zh": "「搭檔」的英文是 partner。"
-                }
-              },
-              {
-                "type": "ja_mcq",
-                "question": "日語平假名「はしる (hashiru)」的中文意思是什麼？",
-                "options": [
-                  "A. 腳",
-                  "B. 贏",
-                  "C. 跑步"
-                ],
-                "answer": "C",
-                "explain_zh": "はしる (hashiru) 是「跑步」，かつ 是「贏」，あし 是「腳」。",
-                "review_zh": "重點複習：はしる (hashiru) = 跑步 🏃、かつ (katsu) = 贏 🏆、あし (ashi) = 腳 👟。",
-                "retest": {
-                  "type": "ja_mcq",
-                  "question": "【類似題再測】日語平假名「かつ (katsu)」的中文意思是什麼？",
-                  "options": [
-                    "A. 贏",
-                    "B. 跑步",
-                    "C. 腳"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "かつ (katsu) 是「贏」。"
+                  "explain_zh": "くすり (kusuri) 是藥。"
                 }
               }
             ]
@@ -788,625 +1043,1600 @@
     {
       "id": "b1-next",
       "name": "《Refugee》英文小說導讀",
-      "badge": "B1 進階・週日/三更新",
-      "description": "每週日、週三更新（純英文進階、無日語），每單元含 8 個 B1 單字、6 句對話與 8 題測驗（含 4 題聽力）。",
+      "badge": "B1+ 進階・測驗後自動換新",
+      "description": "《Refugee》新章節導讀（已換新為 Mahmoud 篇與三線交會結局篇，純英文單字＋聽力強化），完成測驗自動生成新單元。",
       "lessons": [
         {
-          "id": "refugee-1",
-          "topicIndex": 1,
-          "dayLabel": "週日單元",
-          "topicName": "Josef｜1938 納粹德國逃亡",
-          "emoji": "🚢",
-          "accent": "indigo",
+          "id": "refugee-new-1",
+          "topicIndex": 3,
+          "dayLabel": "第 1 回・Mahmoud 篇",
+          "topicName": "Mahmoud — 2015 敘利亞阿勒坡的隱形求生",
+          "emoji": "🌊",
+          "accent": "emerald",
           "video": {
-            "videoId": "89sO3y75hF8",
-            "url": "https://www.youtube.com/watch?v=89sO3y75hF8",
-            "title": "Refugee by Alan Gratz (Official Scholastic Book Trailer)",
-            "channel": "Scholastic"
+            "videoId": "BrTmv6Obsps",
+            "url": "https://www.youtube.com/watch?v=BrTmv6Obsps",
+            "title": "Refugee by Alan Gratz | Book Summary",
+            "channel": "Imagine with Isani"
           },
           "audit": {
-            "duration_mmss": "01:13",
-            "cefr_level": "B1",
+            "duration_mmss": "08:31",
+            "cefr_level": "B1+",
             "speech_speed": "normal",
             "is_animated": false,
             "suitable_for_13yo": true,
             "funny_score_1to5": 3,
-            "summary_zh_tw": "這是 Scholastic 出版社官方預告片，簡潔呈現《Refugee》三條跨越時代的逃難主線。第一條故事線聚焦 1938 年納粹德國的 12 歲猶太男孩 Josef，一家人為躲避集中營迫害，搭上聖路易斯號客輪（MS St. Louis）逃往古巴。影片能幫助學生快速進入小說緊張又充滿勇氣的歷史氛圍。",
+            "summary_zh_tw": "本單元聚焦《Refugee》第三位主角 Mahmoud（2015 年敘利亞阿勒坡）。在戰火摧毀家園後，他原本學會「保持隱形」以保命，卻在橫渡愛琴海與穿越歐洲邊境的危機中，明白唯有挺身而出「被看見」，才能拯救家人與妹妹 Hana。",
             "key_english_words_heard": [
-              "refugee",
-              "escape",
-              "danger",
-              "board",
-              "hope",
-              "harbor",
-              "persecution"
+              "invisible",
+              "devastated",
+              "smuggler",
+              "border",
+              "solidarity",
+              "dignity",
+              "perilous",
+              "compassion"
             ],
             "sample_lines_heard": [
-              "Josef is a Jewish boy living in 1930s Nazi Germany.",
-              "All three kids go on harrowing journeys in search of refuge.",
-              "There is always the hope of tomorrow."
+              "Staying invisible kept him alive in Aleppo.",
+              "They crossed a perilous sea in a rubber dinghy.",
+              "Mahmoud chose to be seen for his family."
             ]
           },
           "course": {
-            "watch_task_zh": "注意聽：這支官方預告片介紹了哪三個不同年代與國家的孩子？他們共同尋找的是什麼？",
-            "funny_point_zh": "導讀看點：三位主角相隔將近一百年，但在小說結局竟然藏著令人震撼的命運交會！",
+            "watch_task_zh": "注意聽：為什麼 Mahmoud 在阿勒坡一直想保持「隱形（invisible）」，後來卻決定要讓全世界看見他們？",
+            "funny_point_zh": "沒有笑點，但 Mahmoud 把妹妹 Hana 交給陌生救生艇的那一幕是全書最震撼人心的轉折。",
             "vocab": [
               {
-                "word": "refugee",
-                "kk": "/ˌrɛfjʊˈdʒi/",
-                "zh": "難民；逃難者",
-                "example": "A refugee flees conflict in search of safety.",
-                "example_zh": "難民逃離衝突以尋找安全之地。"
+                "word": "invisible",
+                "kk": "[ɪnˋvɪzəb!]",
+                "zh": "看不見的；隱形的",
+                "example": "Mahmoud tried to stay invisible in Aleppo.",
+                "example_zh": "Mahmoud 在阿勒坡試著保持低調隱形。"
               },
               {
-                "word": "persecution",
-                "kk": "/ˌpɝsɪˈkjuʃən/",
-                "zh": "迫害",
-                "example": "Jewish families flee to escape brutal persecution.",
-                "example_zh": "猶太家庭為了躲避殘酷迫害而逃離。"
+                "word": "devastated",
+                "kk": "[ˋdɛvə͵stetɪd]",
+                "zh": "被摧毀的；悲痛欲絕的",
+                "example": "The missile strike devastated their apartment.",
+                "example_zh": "飛彈襲擊摧毀了他們的公寓。"
               },
               {
-                "word": "traumatized",
-                "kk": "/ˈtrɔməˌtaɪzd/",
-                "zh": "受到嚴重創傷的",
-                "example": "Josef's father returns from Dachau deeply traumatized.",
-                "example_zh": "Josef 的父親從達豪集中營回來後深受創傷。"
+                "word": "perilous",
+                "kk": "[ˋpɛrələs]",
+                "zh": "極度危險的",
+                "example": "They survived a perilous sea crossing.",
+                "example_zh": "他們熬過了一趟極度危險的海上橫渡。"
               },
               {
-                "word": "sanctuary",
-                "kk": "/ˈsæŋktʃuˌɛri/",
-                "zh": "庇護所；避難之地",
-                "example": "They hope Cuba will become their sanctuary.",
-                "example_zh": "他們希望古巴能成為他們的避難之地。"
+                "word": "smuggler",
+                "kk": "[ˋsmʌglɚ]",
+                "zh": "偷渡販子；走私者",
+                "example": "The smuggler demanded all their savings.",
+                "example_zh": "偷渡販子索取了他們所有的積蓄。"
               },
               {
-                "word": "voyage",
-                "kk": "/ˈvɔɪɪdʒ/",
-                "zh": "航海；遠航",
-                "example": "The long ocean voyage tests everyone's courage.",
-                "example_zh": "漫長的跨海航行考驗著每個人的勇氣。"
+                "word": "border",
+                "kk": "[ˋbɔrdɚ]",
+                "zh": "邊界；國境",
+                "example": "Soldiers guarded the closed border tightly.",
+                "example_zh": "士兵嚴密看守著關閉的邊界。"
               },
               {
-                "word": "authority",
-                "kk": "/əˈθɔrəti/",
-                "zh": "當局；權威",
-                "example": "Cuban authorities refuse to let passengers land.",
-                "example_zh": "古巴當局拒絕讓乘客登岸。"
+                "word": "compassion",
+                "kk": "[kəmˋpæʃən]",
+                "zh": "同情心；慈悲",
+                "example": "Strangers showed unexpected compassion to refugees.",
+                "example_zh": "陌生人對難民展現了意想不到的同情心。"
+              },
+              {
+                "word": "solidarity",
+                "kk": "[͵sɑləˋdærətɪ]",
+                "zh": "團結一致",
+                "example": "The crowd marched together in solidarity.",
+                "example_zh": "群眾團結一致地並肩前行。"
               },
               {
                 "word": "dignity",
-                "kk": "/ˈdɪɡnəti/",
+                "kk": "[ˋdɪgnətɪ]",
                 "zh": "尊嚴",
-                "example": "Josef tries to keep his family's dignity alive.",
-                "example_zh": "Josef 努力守護家人的尊嚴。"
-              },
-              {
-                "word": "sacrifice",
-                "kk": "/ˈsækrəˌfaɪs/",
-                "zh": "犧牲",
-                "example": "He makes a brave sacrifice to save Ruthie.",
-                "example_zh": "他為了救妹妹 Ruthie 做出了勇敢的犧牲。"
+                "example": "Every human deserves safety and dignity.",
+                "example_zh": "每個人都值得擁有安全與尊嚴。"
               }
             ],
             "japanese": [],
             "pattern": {
-              "en": "In order to ___, they have to ___.",
-              "zh": "為了 ___，他們必須 ___。"
+              "en": "Only when ___ did he realize ___.",
+              "zh": "直到 ___，他才領悟到 ___。"
             },
             "dialogue": [
               {
-                "speaker": "Josef",
-                "en": "We must board the ship today.",
-                "zh": "我們今天必須登上這艘船。"
+                "speaker": "Mahmoud",
+                "en": "In Aleppo, staying invisible kept us safe.",
+                "zh": "在阿勒坡，保持低調隱形讓我們平安。"
               },
               {
-                "speaker": "Ruthie",
-                "en": "Why do we leave our home?",
-                "zh": "為什麼我們要離開家？"
+                "speaker": "Mother",
+                "en": "Our apartment was devastated in seconds.",
+                "zh": "我們的公寓在幾秒內就被摧毀了。"
               },
               {
-                "speaker": "Josef",
-                "en": "In order to escape great danger.",
-                "zh": "為了逃離極大的危險。"
+                "speaker": "Mahmoud",
+                "en": "The sea crossing was so perilous.",
+                "zh": "這趟海上橫渡實在太危險了。"
               },
               {
-                "speaker": "Ruthie",
-                "en": "Will Cuba open its harbor to us?",
-                "zh": "古巴會為我們開放港口嗎？"
+                "speaker": "Father",
+                "en": "We cannot trust that smuggler again.",
+                "zh": "我們不能再相信那個偷渡販子了。"
               },
               {
-                "speaker": "Josef",
-                "en": "I promise to protect you always.",
-                "zh": "我答應永遠保護你。"
+                "speaker": "Mahmoud",
+                "en": "If we stay invisible here, no one helps.",
+                "zh": "如果我們在這裡繼續隱形，就沒有人會幫忙。"
               },
               {
-                "speaker": "Ruthie",
-                "en": "Then we will never lose hope.",
-                "zh": "那我們就永遠不會失去希望。"
+                "speaker": "Mother",
+                "en": "Let us walk toward the border with dignity.",
+                "zh": "讓我們帶著尊嚴走向邊界吧。"
               }
             ],
             "quiz": [
               {
                 "type": "listening",
-                "listen_en": "They board a ship to Cuba.",
-                "question_zh": "【聽力 1】請聽音檔，請問這家人正在做什麼？",
+                "listen_en": "They survived a perilous sea crossing.",
+                "question_zh": "聽音檔，請問這句話描述了什麼？",
                 "options": [
-                  "A. 他們登上一艘開往古巴的船。",
-                  "B. 他們在古巴買了一間新房子。",
-                  "C. 他們決定搭火車回柏林。"
+                  "A. 他們熬過了一趟極度危險的海上橫渡。",
+                  "B. 他們在海邊舉辦了一場派對。",
+                  "C. 他們決定搭飛機回家。"
                 ],
                 "answer": "A",
-                "explain_zh": "音檔念的是 \"They board a ship to Cuba.\"，board a ship 是「登船」。",
-                "review_zh": "重點複習：board 當動詞是「登船／登機」，ship 是「大船」，escape 是「逃離」。",
+                "explain_zh": "perilous 表示極度危險的，survived 是倖存／熬過。",
+                "review_zh": "perilous（極危險的）是 B2 高頻文學字，比 dangerous 更強烈。",
                 "retest": {
                   "type": "listening",
-                  "listen_en": "Josef tries to protect his family.",
-                  "question_zh": "【類似題再測】請聽音檔，請問 Josef 想做什麼？",
+                  "listen_en": "Every human deserves safety and dignity.",
+                  "question_zh": "再聽一次類似題，這句話說每個人都值得擁有什麼？",
                   "options": [
-                    "A. Josef 想保護他的家人。",
-                    "B. Josef 想留在學校讀書。",
-                    "C. Josef 想當船上的船長。"
+                    "A. 安全與尊嚴。",
+                    "B. 金錢與名聲。",
+                    "C. 沉默與孤單。"
                   ],
                   "answer": "A",
-                  "explain_zh": "音檔念的是 \"Josef tries to protect his family.\"，protect 是「保護」。"
+                  "explain_zh": "safety 是安全，dignity 是尊嚴。"
                 }
               },
               {
                 "type": "listening",
-                "listen_en": "Never lose hope for tomorrow.",
-                "question_zh": "【聽力 2】請聽音檔，請問這句話傳達什麼信念？",
+                "listen_en": "Mahmoud tried to stay invisible in Aleppo.",
+                "question_zh": "聽音檔，Mahmoud 在阿勒坡試著怎麼做？",
                 "options": [
-                  "A. 永遠不要忘記帶護照。",
-                  "B. 永遠不要失去對明天的希望。",
-                  "C. 明天早上船就會靠岸。"
+                  "A. 試著當班長。",
+                  "B. 試著保持低調隱形。",
+                  "C. 試著寫一本書。"
                 ],
                 "answer": "B",
-                "explain_zh": "音檔念的是 \"Never lose hope for tomorrow.\"，lose hope 是「失去希望」。",
-                "review_zh": "重點複習：hope 是「希望」，lose hope 是「失去希望」，danger 是「危險」。",
+                "explain_zh": "stay invisible 指保持不被注意／隱形。",
+                "review_zh": "in-（否定）+ visible（可見的）= invisible（隱形的）。",
                 "retest": {
                   "type": "listening",
-                  "listen_en": "They escape from great danger.",
-                  "question_zh": "【類似題再測】請聽音檔，請問這句話的意思是什麼？",
+                  "listen_en": "Strangers showed unexpected compassion.",
+                  "question_zh": "再聽一次類似題，陌生人展現了什麼？",
                   "options": [
-                    "A. 他們找到了一座安全島。",
-                    "B. 他們逃離了極大的危險。",
-                    "C. 他們在船上慶祝生日。"
+                    "A. 意想不到的同情心。",
+                    "B. 巨大的憤怒。",
+                    "C. 嚴格的規定。"
                   ],
-                  "answer": "B",
-                  "explain_zh": "音檔念的是 \"They escape from great danger.\"，escape from 是「逃離……」。"
+                  "answer": "A",
+                  "explain_zh": "compassion 是同情心／慈悲。"
                 }
               },
               {
                 "type": "listening",
-                "listen_en": "The ship arrives at the harbor.",
-                "question_zh": "【聽力 3】請聽音檔，請問這艘船目前到了哪裡？",
+                "listen_en": "The crowd marched together in solidarity.",
+                "question_zh": "聽音檔，群眾是如何前行的？",
                 "options": [
-                  "A. 船抵達了港口。",
-                  "B. 船在海上遇到暴風雨。",
-                  "C. 船返回了德國。"
+                  "A. 各自逃散。",
+                  "B. 團結一致地並肩前行。",
+                  "C. 停在原地不動。"
                 ],
-                "answer": "A",
-                "explain_zh": "音檔念的是 \"The ship arrives at the harbor.\"，harbor 是「港口」。",
-                "review_zh": "重點複習：arrive at 是「抵達」，harbor 是「港口；海港」。",
+                "answer": "B",
+                "explain_zh": "in solidarity 表示團結一致地。",
+                "review_zh": "solid（堅固的）→ solidarity（團結一致）。",
                 "retest": {
                   "type": "listening",
-                  "listen_en": "We wait outside Havana harbor.",
-                  "question_zh": "【類似題再測】請聽音檔，請問他們正在哪裡等待？",
+                  "listen_en": "Soldiers guarded the closed border.",
+                  "question_zh": "再聽一次類似題，士兵看守著什麼？",
                   "options": [
-                    "A. 哈瓦那港口外面。",
-                    "B. 柏林火車站前面。",
-                    "C. 船長室裡面。"
+                    "A. 關閉的邊界。",
+                    "B. 學校的大門。",
+                    "C. 港口的商店。"
                   ],
                   "answer": "A",
-                  "explain_zh": "音檔念的是 \"We wait outside Havana harbor.\"，outside 是「在……外面」。"
+                  "explain_zh": "closed border 指關閉的國境邊界。"
                 }
               },
               {
                 "type": "listening",
-                "listen_en": "A refugee searches for safety.",
-                "question_zh": "【聽力 4】請聽音檔，請問難民正在尋找什麼？",
+                "listen_en": "The missile strike devastated their apartment.",
+                "question_zh": "聽音檔，飛彈襲擊造成了什麼後果？",
                 "options": [
-                  "A. 尋找安全之地。",
-                  "B. 尋找新的工作機會。",
-                  "C. 尋找遺失的行李。"
+                  "A. 摧毀了他們的公寓。",
+                  "B. 只是打破一扇窗戶。",
+                  "C. 沒有造成任何損害。"
                 ],
                 "answer": "A",
-                "explain_zh": "音檔念的是 \"A refugee searches for safety.\"，search for safety 是「尋找安全」。",
-                "review_zh": "重點複習：refugee（難民）、search for（尋找）、safety（安全）。",
+                "explain_zh": "devastated 表示徹底摧毀。",
+                "review_zh": "devastate（摧毀）常出現在新聞與歷史小說中。",
                 "retest": {
                   "type": "listening",
-                  "listen_en": "They flee from religious persecution.",
-                  "question_zh": "【類似題再測】請聽音檔，請問他們逃離的原因是什麼？",
+                  "listen_en": "The smuggler demanded all their savings.",
+                  "question_zh": "再聽一次類似題，偷渡販子要求什麼？",
                   "options": [
-                    "A. 逃離宗教迫害。",
-                    "B. 逃離嚴寒的冬天。",
-                    "C. 逃離學校考試。"
+                    "A. 他們所有的積蓄。",
+                    "B. 他們的護照照片。",
+                    "C. 他們的食物。"
                   ],
                   "answer": "A",
-                  "explain_zh": "音檔念的是 \"They flee from religious persecution.\"，persecution 是「迫害」。"
+                  "explain_zh": "savings 指存款／積蓄。"
                 }
               },
               {
                 "type": "mcq",
-                "question": "【閱讀理解】在《Refugee》開頭，1938 年住在德國的 Josef 一家為什麼被迫搭船逃往古巴？",
+                "question": "閱讀理解：哪一個字最能表達「對受苦者的同理與慈悲」？",
                 "options": [
-                  "A. 為了躲避納粹政權對猶太人的迫害與集中營威脅",
-                  "B. 為了去古巴度假與學習音樂",
-                  "C. 因為家鄉發生嚴重大地震"
+                  "A. smuggler",
+                  "B. compassion",
+                  "C. border"
                 ],
-                "answer": "A",
-                "explain_zh": "Josef 是納粹統治下德國的猶太男孩，父親曾被送往達豪集中營，一家人為求生搭船逃往古巴。",
-                "review_zh": "重點複習：Josef 的故事線背景是 1938–1939 年納粹德國（Nazi Germany），一家人搭上 MS St. Louis 客輪逃難。",
+                "answer": "B",
+                "explain_zh": "compassion 是同情心／慈悲。",
+                "review_zh": "com-（一起）+ passion（感受）→ compassion（感同身受的同情）。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「庇護所；避難之地」？",
+                  "question": "類似題：哪一個字表示「極度危險的」？",
                   "options": [
-                    "A. voyage",
-                    "B. sanctuary",
-                    "C. authority"
+                    "A. perilous",
+                    "B. invisible",
+                    "C. dignity"
                   ],
-                  "answer": "B",
-                  "explain_zh": "sanctuary 是「庇護所；避難之地」，voyage 是「遠航」，authority 是「當局」。"
+                  "answer": "A",
+                  "explain_zh": "perilous 表示極度危險的。"
                 }
               },
               {
                 "type": "mcq",
-                "question": "選出正確的句型來表達「為了逃離危險，他們必須離開家」。",
+                "question": "文法句型：Only when he spoke up ___ people notice them.",
                 "options": [
-                  "A. In order to escape danger, they have to leave home.",
-                  "B. In order escape danger, they have leave home.",
-                  "C. In order to escaping danger, they have to leave home."
+                  "A. did",
+                  "B. was",
+                  "C. had"
                 ],
                 "answer": "A",
-                "explain_zh": "In order to 後面必須接原形動詞（escape），have to 後面也接原形動詞（leave）。",
-                "review_zh": "重點複習：句型「In order to + 原形動詞, ...」表示「為了……」，to 後面不能加 -ing！",
+                "explain_zh": "Only when 放句首時，主句需倒裝：did + 主詞 + 原形動詞 notice。",
+                "review_zh": "倒裝句口訣：Only + 副詞子句置句首 → 主句助動詞提前！",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】選出正確的句子來表達「為了保護家人，他必須保持冷靜」。",
+                  "question": "類似題：Only then ___ Mahmoud realize the truth.",
                   "options": [
-                    "A. In order to protecting his family, he has to stay calm.",
-                    "B. In order to protect his family, he has to stay calm.",
-                    "C. In order protect his family, he has to stay calm."
+                    "A. did",
+                    "B. does",
+                    "C. is"
                   ],
-                  "answer": "B",
-                  "explain_zh": "In order to 後接原形動詞 protect。"
+                  "answer": "A",
+                  "explain_zh": "過去式倒裝用 did + 主詞 + 原形動詞。"
                 }
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：他們希望古巴成為他們的避難之地。 → They hope Cuba becomes their ______.",
-                "answer": "sanctuary",
-                "explain_zh": "「庇護所；避難之地」的英文是 sanctuary。",
-                "review_zh": "重點複習：sanctuary（避難之地）、voyage（遠航）、dignity（尊嚴）、sacrifice（犧牲）。",
-                "retest": {
-                  "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：漫長的遠航考驗著大家的勇氣。 → The long ocean ______ tests everyone's courage.",
-                  "answer": "voyage",
-                  "explain_zh": "「遠航；航海」的英文是 voyage。"
-                }
-              },
-              {
-                "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：Josef 努力守護家人的尊嚴。 → Josef tries to keep his family's ______.",
+                "question": "中翻英填空（填 1 字）：每個人都值得擁有尊嚴。→ Every human deserves _____.",
                 "answer": "dignity",
-                "explain_zh": "「尊嚴」的英文是 dignity。",
-                "review_zh": "重點複習：dignity（尊嚴）、sacrifice（犧牲）、traumatized（受創傷的）。",
+                "explain_zh": "dignity 表示尊嚴。",
+                "review_zh": "拼法提示：d-i-g-n-i-t-y。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：他為了救妹妹做出勇敢的犧牲。 → He makes a brave ______ to save Ruthie.",
-                  "answer": "sacrifice",
-                  "explain_zh": "「犧牲」的英文是 sacrifice。"
+                  "question": "類似題填空（填 1 字）：他們走向關閉的邊界。→ They walked toward the closed _____.",
+                  "answer": "border",
+                  "explain_zh": "border 表示邊界。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（填 1 字）：他在阿勒坡試著保持隱形。→ He tried to stay _____ in Aleppo.",
+                "answer": "invisible",
+                "explain_zh": "invisible 表示隱形的／不被看見的。",
+                "review_zh": "拼法提示：in-visible。",
+                "retest": {
+                  "type": "fill",
+                  "question": "類似題填空（填 1 字）：群眾團結一致地前行。→ The crowd marched in _____.",
+                  "answer": "solidarity",
+                  "explain_zh": "solidarity 表示團結一致。"
                 }
               }
             ]
           }
         },
         {
-          "id": "refugee-2",
-          "topicIndex": 2,
-          "dayLabel": "週三單元",
-          "topicName": "Isabel｜1994 古巴木筏橫渡",
-          "emoji": "🎺",
-          "accent": "amber",
+          "id": "refugee-new-2",
+          "topicIndex": 4,
+          "dayLabel": "第 2 回・三線交會篇",
+          "topicName": "命運交織與歷史迴響（Josef × Isabel × Mahmoud）",
+          "emoji": "🧭",
+          "accent": "indigo",
           "video": {
-            "videoId": "ibgXSb_fJHE",
-            "url": "https://www.youtube.com/watch?v=ibgXSb_fJHE",
-            "title": "Refugee Video Summary (GradeSaver)",
-            "channel": "GradeSaver"
+            "videoId": "vaHh2z51ZSk",
+            "url": "https://www.youtube.com/watch?v=vaHh2z51ZSk",
+            "title": "Plot Summary Of Refugee By Alan Gratz - Refugee By Alan Gratz",
+            "channel": "ASM - Literature and Poetry"
           },
           "audit": {
-            "duration_mmss": "08:48",
-            "cefr_level": "B1",
+            "duration_mmss": "12:15",
+            "cefr_level": "B2",
             "speech_speed": "normal",
-            "is_animated": true,
+            "is_animated": false,
             "suitable_for_13yo": true,
             "funny_score_1to5": 3,
-            "summary_zh_tw": "這支導讀動畫清楚整理了《Refugee》三大主角的背景與關鍵轉折。1994 年的古巴女孩 Isabel 原本深愛吹小號，但國家陷入嚴重貧困與街頭暴動，她忍痛賣掉最心愛的小號換取汽油，與家人及鄰居搭上自製簡陋船筏橫渡大海前往美國邁阿密。",
+            "summary_zh_tw": "本單元深入串聯三位主角跨越 76 年的命運交會：Josef 的妹妹 Ruthie 如何成為最後收留 Mahmoud 一家的關鍵人物，揭示作者對同理心、犧牲與世代延續的深刻主題。",
             "key_english_words_heard": [
-              "freedom",
-              "raft",
-              "storm",
-              "trade",
-              "courage",
-              "riot",
-              "desperate",
-              "shore"
+              "intertwined",
+              "sacrifice",
+              "resilience",
+              "asylum",
+              "legacy",
+              "empathy",
+              "tyranny",
+              "haven"
             ],
             "sample_lines_heard": [
-              "Isabel is an 11-year-old Cuban girl living in 1994.",
-              "She must leave her passion for playing the trumpet behind.",
-              "Desperate to become free, her family flees to Miami."
+              "Three parallel timelines become unexpectedly intertwined.",
+              "Ruthie never forgot her brother's sacrifice.",
+              "History repeats unless empathy breaks the cycle."
             ]
           },
           "course": {
-            "watch_task_zh": "注意聽：1994 年古巴女孩 Isabel 原本最熱愛演奏什麼樂器？她為了幫助家人偷渡到美國做出了什麼犧牲？",
-            "funny_point_zh": "閱讀看點：在狂風暴雨的海上，Isabel 腦中一直聽見古巴音樂的節奏「clave」，這股節奏如何陪她撐過險境？",
+            "watch_task_zh": "注意聽：跨越 1939、1994 與 2015 三條時間線，最後是哪一個驚人的連結把 Josef 和 Mahmoud 的命運串在一起？",
+            "funny_point_zh": "這集聚焦全書最催淚的伏筆回收：Ruthie 在德國收留 Mahmoud 一家的瞬間！",
             "vocab": [
               {
-                "word": "regime",
-                "kk": "/rəˈʒim/",
-                "zh": "政權；統治制度",
-                "example": "Many Cubans suffer under the strict regime.",
-                "example_zh": "許多古巴人在嚴苛的政權下受苦。"
-              },
-              {
-                "word": "upheaval",
-                "kk": "/ʌpˈhivəl/",
-                "zh": "動盪；劇變",
-                "example": "Economic upheaval pushes families to leave Havana.",
-                "example_zh": "經濟動盪迫使許多家庭離開哈瓦那。"
-              },
-              {
-                "word": "desperate",
-                "kk": "/ˈdɛsprɪt/",
-                "zh": "絕望的；孤注一擲的",
-                "example": "Desperate families build boats from scrap metal.",
-                "example_zh": "孤注一擲的家庭拿廢鐵打造小船。"
-              },
-              {
-                "word": "treacherous",
-                "kk": "/ˈtrɛtʃərəs/",
-                "zh": "險惡的；暗藏危機的",
-                "example": "The treacherous sea nearly sinks their small raft.",
-                "example_zh": "險惡的大海差點吞沒他們的小木筏。"
+                "word": "intertwined",
+                "kk": "[͵ɪntɚˋtwaɪnd]",
+                "zh": "交織在一起的",
+                "example": "Their three journeys are deeply intertwined.",
+                "example_zh": "他們三段旅程緊密交織在一起。"
               },
               {
                 "word": "sacrifice",
-                "kk": "/ˈsækrəˌfaɪs/",
-                "zh": "犧牲；割愛",
-                "example": "Isabel sacrifices her beloved trumpet for fuel.",
-                "example_zh": "Isabel 忍痛割愛最心愛的小號換取汽油。"
+                "kk": "[ˋsækrə͵faɪs]",
+                "zh": "犧牲",
+                "example": "Josef made the ultimate sacrifice for Ruthie.",
+                "example_zh": "Josef 為了 Ruthie 做出了最偉大的犧牲。"
               },
               {
                 "word": "resilience",
-                "kk": "/rɪˈzɪljəns/",
+                "kk": "[rɪˋzɪljəns]",
                 "zh": "韌性；復原力",
-                "example": "Music gives Isabel resilience during the storm.",
-                "example_zh": "音樂在暴風雨中帶給 Isabel 堅強的韌性。"
+                "example": "All three children show remarkable resilience.",
+                "example_zh": "三個孩子都展現了驚人的韌性。"
               },
               {
-                "word": "distract",
-                "kk": "/dɪˈstrækt/",
-                "zh": "分散注意力",
-                "example": "Lito jumps overboard to distract the Coast Guard.",
-                "example_zh": "外公 Lito 跳下海以分散海岸警衛隊的注意力。"
+                "word": "asylum",
+                "kk": "[əˋsaɪləm]",
+                "zh": "政治庇護；避難所",
+                "example": "Mahmoud's family finally received asylum in Germany.",
+                "example_zh": "Mahmoud 一家最終在德國獲得庇護。"
               },
               {
-                "word": "horizon",
-                "kk": "/həˈraɪzən/",
-                "zh": "地平線；海平線",
-                "example": "They spot the Miami skyline on the horizon.",
-                "example_zh": "他們在海平線上看見了邁阿密的天際線。"
+                "word": "empathy",
+                "kk": "[ˋɛmpəθɪ]",
+                "zh": "同理心",
+                "example": "This novel inspires global empathy for refugees.",
+                "example_zh": "這本小說喚起全球對難民的同理心。"
+              },
+              {
+                "word": "tyranny",
+                "kk": "[ˋtɪrənɪ]",
+                "zh": "暴政；專制統治",
+                "example": "Each family fled from war or tyranny.",
+                "example_zh": "每個家庭都在逃離戰爭或暴政。"
+              },
+              {
+                "word": "legacy",
+                "kk": "[ˋlɛgəsɪ]",
+                "zh": "遺澤；傳承",
+                "example": "Kindness became Josef's lasting legacy.",
+                "example_zh": "善良成為 Josef 永恆的傳承。"
+              },
+              {
+                "word": "haven",
+                "kk": "[ˋhevən]",
+                "zh": "避風港；安全處所",
+                "example": "They searched desperately for a safe haven.",
+                "example_zh": "他們拼命尋找一個安全的避風港。"
               }
             ],
             "japanese": [],
             "pattern": {
-              "en": "Even though ___, we will not give up.",
-              "zh": "即使 ___，我們也不會放棄。"
+              "en": "Although separated by ___, they share ___.",
+              "zh": "雖然相隔 ___，他們卻共同擁有 ___。"
             },
             "dialogue": [
               {
-                "speaker": "Isabel",
-                "en": "A riot breaks out downtown today!",
-                "zh": "市中心今天爆發暴動了！"
+                "speaker": "Reader A",
+                "en": "I did not expect their timelines to be intertwined.",
+                "zh": "我沒想到他們的時間線竟然交織在一起。"
               },
               {
-                "speaker": "Lito",
-                "en": "We are desperate to leave Cuba.",
-                "zh": "我們迫切需要離開古巴。"
+                "speaker": "Reader B",
+                "en": "Ruthie kept Josef's legacy alive in Germany.",
+                "zh": "Ruthie 在德國延續了 Josef 的精神傳承。"
               },
               {
-                "speaker": "Isabel",
-                "en": "I trade my trumpet for boat fuel.",
-                "zh": "我用我的小號換了船用汽油。"
+                "speaker": "Reader A",
+                "en": "Every family risked everything to escape tyranny.",
+                "zh": "每個家庭都冒著一切風險逃離暴政。"
               },
               {
-                "speaker": "Lito",
-                "en": "You show great courage today, Isabel.",
-                "zh": "你今天展現了極大的勇氣，Isabel。"
+                "speaker": "Reader B",
+                "en": "Lito's sacrifice saved Isabel and her baby brother.",
+                "zh": "Lito 的犧牲救了 Isabel 和她剛出生的弟弟。"
               },
               {
-                "speaker": "Isabel",
-                "en": "Even though a storm hits, keep rowing!",
-                "zh": "即使暴風雨來襲，也要繼續划！"
+                "speaker": "Reader A",
+                "en": "Their resilience teaches us real empathy.",
+                "zh": "他們的韌性教會我們真正的同理心。"
               },
               {
-                "speaker": "Lito",
-                "en": "Look ahead! The Florida shore is near!",
-                "zh": "看前面！佛羅里達海岸就在眼前了！"
+                "speaker": "Reader B",
+                "en": "Everyone deserves a peaceful haven and asylum.",
+                "zh": "每個人都值得擁有和平的避風港與庇護。"
               }
             ],
             "quiz": [
               {
                 "type": "listening",
-                "listen_en": "Isabel trades her trumpet for gas.",
-                "question_zh": "【聽力 1】請聽音檔，請問 Isabel 做了什麼交換？",
+                "listen_en": "Their three journeys are deeply intertwined.",
+                "question_zh": "聽音檔，這句話描述了三段旅程的什麼關係？",
                 "options": [
-                  "A. 她用小號換取汽油。",
-                  "B. 她用汽油換了一把新小號。",
-                  "C. 她把小號送給了海岸警衛隊。"
+                  "A. 緊密交織在一起。",
+                  "B. 完全沒有任何關聯。",
+                  "C. 發生在同一個城市。"
                 ],
                 "answer": "A",
-                "explain_zh": "音檔念的是 \"Isabel trades her trumpet for gas.\"，trade A for B 是「用 A 換 B」。",
-                "review_zh": "重點複習：trade A for B = 用 A 換 B；trumpet 是「小號」，gas / fuel 是「汽油」。",
+                "explain_zh": "deeply intertwined 表示緊密交織。",
+                "review_zh": "inter-（互相）+ twine（纏繞）= intertwined（交織）。",
                 "retest": {
                   "type": "listening",
-                  "listen_en": "They sail toward Miami for freedom.",
-                  "question_zh": "【類似題再測】請聽音檔，請問他們航向邁阿密的目的是什麼？",
+                  "listen_en": "Kindness became Josef's lasting legacy.",
+                  "question_zh": "再聽一次類似題，什麼成為 Josef 永恆的傳承？",
                   "options": [
-                    "A. 為了尋找自由。",
-                    "B. 為了參加音樂比賽。",
-                    "C. 為了捕魚維生。"
+                    "A. 善良。",
+                    "B. 財富。",
+                    "C. 沉默。"
                   ],
                   "answer": "A",
-                  "explain_zh": "音檔念的是 \"They sail toward Miami for freedom.\"，freedom 是「自由」。"
+                  "explain_zh": "lasting legacy 是永恆的傳承。"
                 }
               },
               {
                 "type": "listening",
-                "listen_en": "A strong storm hits the raft.",
-                "question_zh": "【聽力 2】請聽音檔，請問海上發生了什麼突發狀況？",
+                "listen_en": "All three children show remarkable resilience.",
+                "question_zh": "聽音檔，三個孩子展現了什麼特質？",
                 "options": [
-                  "A. 一群海豚游到木筏旁邊。",
-                  "B. 一場猛烈的暴風雨襲擊了木筏。",
-                  "C. 木筏平安停靠在沙灘上。"
-                ],
-                "answer": "B",
-                "explain_zh": "音檔念的是 \"A strong storm hits the raft.\"，storm 是「暴風雨」，raft 是「木筏」。",
-                "review_zh": "重點複習：storm（暴風雨）、raft（木筏）、courage（勇氣）。",
-                "retest": {
-                  "type": "listening",
-                  "listen_en": "Isabel has courage in the storm.",
-                  "question_zh": "【類似題再測】請聽音檔，請問這句話形容 Isabel 的什麼特質？",
-                  "options": [
-                    "A. 她在暴風雨中非常害怕。",
-                    "B. 她在暴風雨中擁有勇氣。",
-                    "C. 她在暴風雨中睡著了。"
-                  ],
-                  "answer": "B",
-                  "explain_zh": "音檔念的是 \"Isabel has courage in the storm.\"，courage 是「勇氣」。"
-                }
-              },
-              {
-                "type": "listening",
-                "listen_en": "A sudden riot starts in Havana.",
-                "question_zh": "【聽力 3】請聽音檔，請問哈瓦那市區發生了什麼事？",
-                "options": [
-                  "A. 舉辦了盛大的音樂節。",
-                  "B. 突然爆發了一場暴動。",
-                  "C. 下了一場大雪。"
-                ],
-                "answer": "B",
-                "explain_zh": "音檔念的是 \"A sudden riot starts in Havana.\"，riot 是「暴動；動亂」。",
-                "review_zh": "重點複習：riot（暴動）、desperate（絕望的；迫切的）、shore（海岸）。",
-                "retest": {
-                  "type": "listening",
-                  "listen_en": "People are desperate for food.",
-                  "question_zh": "【類似題再測】請聽音檔，請問人們現在處於什麼狀態？",
-                  "options": [
-                    "A. 極度渴望食物。",
-                    "B. 正在慶祝豐收。",
-                    "C. 準備開餐廳。"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "音檔念的是 \"People are desperate for food.\"，be desperate for 是「極度渴望……」。"
-                }
-              },
-              {
-                "type": "listening",
-                "listen_en": "They finally reach the Florida shore.",
-                "question_zh": "【聽力 4】請聽音檔，請問這家人最後抵達了哪裡？",
-                "options": [
-                  "A. 他們終於抵達了佛羅里達海岸。",
-                  "B. 他們回到了古巴港口。",
-                  "C. 他們抵達了歐洲邊境。"
+                  "A. 驚人的韌性。",
+                  "B. 放棄的念頭。",
+                  "C. 音樂天分。"
                 ],
                 "answer": "A",
-                "explain_zh": "音檔念的是 \"They finally reach the Florida shore.\"，shore 是「海岸；岸邊」。",
-                "review_zh": "重點複習：reach（抵達）、shore（海岸；岸邊）、freedom（自由）。",
+                "explain_zh": "remarkable resilience 指非凡／驚人的韌性。",
+                "review_zh": "resilience 是 B2 必考高分名詞「韌性」。",
                 "retest": {
                   "type": "listening",
-                  "listen_en": "Everyone rows hard toward the shore.",
-                  "question_zh": "【類似題再測】請聽音檔，請問大家正在做什麼？",
+                  "listen_en": "Each family fled from war or tyranny.",
+                  "question_zh": "再聽一次類似題，每個家庭在逃離什麼？",
                   "options": [
-                    "A. 每個人都拚命朝岸邊划船。",
-                    "B. 每個人都在船上唱歌。",
-                    "C. 每個人都跳下海游泳。"
+                    "A. 戰爭或暴政。",
+                    "B. 寒冷的冬天。",
+                    "C. 學校考試。"
                   ],
                   "answer": "A",
-                  "explain_zh": "音檔念的是 \"Everyone rows hard toward the shore.\"，row 是「划船」。"
+                  "explain_zh": "tyranny 是暴政。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Mahmoud's family finally received asylum in Germany.",
+                "question_zh": "聽音檔，Mahmoud 一家最後在德國獲得了什麼？",
+                "options": [
+                  "A. 政治庇護。",
+                  "B. 一艘新船。",
+                  "C. 一張機票。"
+                ],
+                "answer": "A",
+                "explain_zh": "receive asylum 表示獲得庇護。",
+                "review_zh": "asylum 在難民議題中專指「庇護」。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "They searched desperately for a safe haven.",
+                  "question_zh": "再聽一次類似題，他們拼命尋找什麼？",
+                  "options": [
+                    "A. 安全的避風港。",
+                    "B. 遺失的鑰匙。",
+                    "C. 舊朋友的信。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "safe haven 是安全避風港。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "This novel inspires global empathy for refugees.",
+                "question_zh": "聽音檔，這本小說喚起了全球對難民的什麼情感？",
+                "options": [
+                  "A. 同理心。",
+                  "B. 懷疑。",
+                  "C. 競爭心。"
+                ],
+                "answer": "A",
+                "explain_zh": "empathy 表示同理心。",
+                "review_zh": "empathy（同理心）比 sympathy（同情）更強調設身處地。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Josef made the ultimate sacrifice for Ruthie.",
+                  "question_zh": "再聽一次類似題，Josef 為了妹妹做了什麼？",
+                  "options": [
+                    "A. 最偉大的犧牲。",
+                    "B. 一首鋼琴曲。",
+                    "C. 一張地圖。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "ultimate sacrifice 指最終極／最偉大的犧牲。"
                 }
               },
               {
                 "type": "mcq",
-                "question": "【閱讀理解】1994 年 Isabel 一家為什麼決定搭乘簡陋船筏離開古巴？",
+                "question": "詞彙理解：哪一個字指「跨越苦難後依然堅強站起來的韌性」？",
                 "options": [
-                  "A. 古巴爆發嚴重物資匱乏與街頭動亂，一家人渴望自由與安全",
-                  "B. 學校放暑假安排海外校外教學",
-                  "C. 父親被調派到歐洲工作"
+                  "A. tyranny",
+                  "B. resilience",
+                  "C. haven"
                 ],
-                "answer": "A",
-                "explain_zh": "1994 年古巴陷入嚴重的經濟危機與抗議暴動，Isabel 一家決定偷渡到美國邁阿密尋找自由。",
-                "review_zh": "重點複習：Isabel 的故事線是 1994 年古巴（Cuba），為了逃離動盪與貧困，航向美國邁阿密（Miami）。",
+                "answer": "B",
+                "explain_zh": "resilience 指韌性／復原力。",
+                "review_zh": "resilient（有韌性的）→ resilience（韌性）。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】哪一個英文單字的意思是「韌性；復原力」？",
+                  "question": "類似題：哪一個字指「安全的避風港」？",
                   "options": [
-                    "A. regime",
-                    "B. resilience",
-                    "C. horizon"
+                    "A. haven",
+                    "B. legacy",
+                    "C. tyranny"
                   ],
-                  "answer": "B",
-                  "explain_zh": "resilience 是「韌性；復原力」，regime 是「政權」，horizon 是「地平線」。"
+                  "answer": "A",
+                  "explain_zh": "haven（注意不是 heaven）指避風港。"
                 }
               },
               {
                 "type": "mcq",
-                "question": "選出正確的句子來表達「即使大海很危險，我們也不會放棄」。",
+                "question": "句型文法：Although ___ by decades, their stories connect at the end.",
                 "options": [
-                  "A. Even though the sea is dangerous, we will not give up.",
-                  "B. Even though the sea is dangerous, but we will not give up.",
-                  "C. Even the sea is dangerous, we will not give up."
+                  "A. separated",
+                  "B. separating",
+                  "C. separate"
                 ],
                 "answer": "A",
-                "explain_zh": "英文裡 Even though（即使）和 but（但是）不可以同時出現在同一個句子裡！",
-                "review_zh": "重點複習：使用「Even though + 子句, 主要子句」時，絕對不能再多加一個 but！",
+                "explain_zh": "故事是「被」數十年分隔，分詞構句用過去分詞 separated。",
+                "review_zh": "被動分詞構句：Although + V-p.p.。",
                 "retest": {
                   "type": "mcq",
-                  "question": "【類似題再測】選出文法正確的句子：",
+                  "question": "類似題：Josef made a brave ___ to protect his sister.",
                   "options": [
-                    "A. Even though it rains, but we keep going.",
-                    "B. Even though it rains, we keep going.",
-                    "C. Even though raining, we keep going."
+                    "A. sacrifice",
+                    "B. intertwined",
+                    "C. resilient"
                   ],
-                  "answer": "B",
-                  "explain_zh": "Even though 後接完整子句 it rains，且後面不加 but。"
+                  "answer": "A",
+                  "explain_zh": "make a sacrifice 是固定搭配「做出犧牲」。"
                 }
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：險惡的大海差點吞沒他們的小船。 → The ______ sea nearly sinks their raft.",
-                "answer": "treacherous",
-                "explain_zh": "「險惡的；暗藏危機的」英文是 treacherous。",
-                "review_zh": "重點複習：treacherous（險惡的）、upheaval（動盪）、resilience（韌性）、horizon（海平線）。",
+                "question": "中翻英填空（填 1 字）：這本小說喚起全球的同理心。→ This novel inspires global _____.",
+                "answer": "empathy",
+                "explain_zh": "empathy 是同理心。",
+                "review_zh": "拼法提示：em-pa-thy。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：他們在海平線上看見邁阿密。 → They spot Miami on the ______.",
-                  "answer": "horizon",
-                  "explain_zh": "「海平線；地平線」的英文是 horizon。"
+                  "question": "類似題填空（填 1 字）：他們尋找安全的避風港。→ They searched for a safe _____.",
+                  "answer": "haven",
+                  "explain_zh": "haven 是避風港。"
                 }
               },
               {
                 "type": "fill",
-                "question": "中翻英填空（只缺 1 個字）：音樂在暴風雨中帶給 Isabel 韌性。 → Music gives Isabel ______ in the storm.",
-                "answer": "resilience",
-                "explain_zh": "「韌性；復原力」的英文是 resilience。",
-                "review_zh": "重點複習：resilience（韌性）、distract（分散注意力）、regime（政權）。",
+                "question": "中翻英填空（填 1 字）：善良成為他永恆的傳承。→ Kindness became his lasting _____.",
+                "answer": "legacy",
+                "explain_zh": "legacy 是遺澤／傳承。",
+                "review_zh": "拼法提示：le-ga-cy。",
                 "retest": {
                   "type": "fill",
-                  "question": "【類似題再測】中翻英填空（只缺 1 個字）：外公跳下海分散警衛隊的注意力。 → Lito jumps overboard to ______ the Coast Guard.",
-                  "answer": "distract",
-                  "explain_zh": "「分散注意力」的英文動詞是 distract。"
+                  "question": "類似題填空（填 1 字）：他們在德國獲得庇護。→ They received _____ in Germany.",
+                  "answer": "asylum",
+                  "explain_zh": "asylum 是政治庇護。"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "autoPool": []
+    },
+    {
+      "id": "kevin-en-ja",
+      "name": "Kevin英日語",
+      "badge": "英日交替・測驗後自動換新",
+      "description": "全新一輪 10 分鐘中高級英語（TED-Ed 簡報／口說）× 5 分鐘極簡零基礎日語（火影動漫／日本旅遊），完成測驗立即換新。",
+      "lessons": [
+        {
+          "id": "kevin-new-1-en",
+          "mode": "kevin_en",
+          "topicIndex": 5,
+          "dayLabel": "第 1 回・中高級英語",
+          "topicName": "商業簡報與清晰溝通：打造演講主軸 (TED-Ed)",
+          "emoji": "🎯",
+          "accent": "indigo",
+          "video": {
+            "videoId": "btWlBHE0pe4",
+            "url": "https://www.youtube.com/watch?v=btWlBHE0pe4",
+            "title": "How to communicate clearly",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "07:11",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "TED-Ed 公開演說系列精華：如何用一條清晰的「核心貫穿線（throughline）」把簡報重點串起來，避免聽眾在過多資訊中迷路，讓商業簡報與日常表達更有說服力。",
+            "key_english_words_heard": [
+              "throughline",
+              "takeaway",
+              "boil down to",
+              "connective thread",
+              "resonate",
+              "concise"
+            ],
+            "sample_lines_heard": [
+              "A throughline acts as a roadmap for your audience.",
+              "Boil your idea down to one clear sentence."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：講者如何定義「throughline（貫穿主軸）」？它對簡報聽眾有什麼幫助？",
+            "funny_point_zh": "把沒有主軸的簡報比喻成「把整堆拼圖直接倒在聽眾頭上」，既真實又好笑！",
+            "vocab": [
+              {
+                "word": "throughline",
+                "kk": "[ˋθru͵laɪn]",
+                "zh": "貫穿全場的核心主軸",
+                "example": "Every strong presentation needs a clear throughline.",
+                "example_zh": "每一場有力的簡報都需要清楚的核心主軸。"
+              },
+              {
+                "word": "boil down to",
+                "kk": "[bɔɪl daʊn tu]",
+                "zh": "歸結為；簡而言之就是",
+                "example": "Our proposal boils down to saving time and cost.",
+                "example_zh": "我們的提案歸結起來就是省時又省錢。"
+              },
+              {
+                "word": "key takeaway",
+                "kk": "[ki ˋtekə͵we]",
+                "zh": "核心重點；帶得走的收穫",
+                "example": "Let me highlight one key takeaway from this chart.",
+                "example_zh": "讓我強調這張圖表的一個核心重點。"
+              },
+              {
+                "word": "concise",
+                "kk": "[kənˋsaɪs]",
+                "zh": "簡潔精鍊的",
+                "example": "Keep your opening statement concise and memorable.",
+                "example_zh": "讓你的開場白保持簡潔且令人印象深刻。"
+              },
+              {
+                "word": "resonate with",
+                "kk": "[ˋrɛzə͵net wɪð]",
+                "zh": "與…產生共鳴",
+                "example": "Real stories resonate deeply with any audience.",
+                "example_zh": "真實的故事能與任何聽眾產生深刻共鳴。"
+              },
+              {
+                "word": "roadmap",
+                "kk": "[ˋrod͵mæp]",
+                "zh": "路線圖；清晰的架構指引",
+                "example": "Share a quick roadmap before diving into details.",
+                "example_zh": "在深入細節前，先分享簡短的簡報架構。"
+              }
+            ],
+            "japanese": [],
+            "grammar_notes": [
+              {
+                "pattern": "What it boils down to is that + 完整子句",
+                "zh": "歸根究柢就是…（簡報收尾神句型）",
+                "explain": "用 What 名詞子句開場，把複雜討論瞬間濃縮成一句核心結論。",
+                "example_en": "What it boils down to is that clarity beats complexity.",
+                "example_zh": "歸根究柢就是：清晰勝過複雜。"
+              },
+              {
+                "pattern": "Act as + 名詞（充當…的角色）",
+                "zh": "用來做生動比喻，讓抽象概念更好懂",
+                "explain": "商業簡報常用 A acts as B 來比喻架構功能，比 is 更具動態感。",
+                "example_en": "Your main idea acts as a compass for the entire talk.",
+                "example_zh": "你的核心想法就像整場演說的指南針。"
+              }
+            ],
+            "pattern": {
+              "en": "What it boils down to is that ___.",
+              "zh": "歸根究柢就是 ___。"
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Our proposal boils down to saving time and cost.",
+                "question_zh": "聽音檔，請問這句簡報結語的意思是？",
+                "options": [
+                  "A. 我們的提案歸結起來就是省時又省錢。",
+                  "B. 我們的提案需要更多時間與預算。",
+                  "C. 我們決定取消這份提案。"
+                ],
+                "answer": "A",
+                "explain_zh": "boil down to 表示「歸結為、簡而言之就是」。",
+                "review_zh": "boil down（熬煮濃縮）→ 引申為把重點濃縮成一句話。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Keep your opening statement concise and memorable.",
+                  "question_zh": "再聽一次類似題，講者建議開場白要怎樣？",
+                  "options": [
+                    "A. 簡潔且令人印象深刻。",
+                    "B. 越長越好。",
+                    "C. 充滿專業術語。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "concise 是簡潔的，memorable 是令人難忘的。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "片語選擇：哪一個用法最適合表示「與聽眾產生共鳴」？",
+                "options": [
+                  "A. boil down to the audience",
+                  "B. resonate with the audience",
+                  "C. roadmap the audience"
+                ],
+                "answer": "B",
+                "explain_zh": "resonate with + 對象，表示與某人產生共鳴。",
+                "review_zh": "記住固定介系詞：resonate with。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：簡報最後提醒大家「最重要的收穫」，英文常說？",
+                  "options": [
+                    "A. key takeaway",
+                    "B. throughline delay",
+                    "C. loud compass"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "key takeaway 是商業簡報最高頻用語。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "句型解析：___ it boils down to is that clarity matters most.",
+                "options": [
+                  "A. What",
+                  "B. That",
+                  "C. Which"
+                ],
+                "answer": "A",
+                "explain_zh": "What 引導名詞子句當主詞，表示「它所歸結出的重點」。",
+                "review_zh": "What + S + V + is that... 是極好用的強調開頭。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：A clear throughline acts ___ a roadmap.",
+                  "options": [
+                    "A. as",
+                    "B. for",
+                    "C. with"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "act as 表示「充當／扮演…的角色」。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（填 1 字）：讓你的重點保持簡潔。→ Keep your message _____.",
+                "answer": "concise",
+                "explain_zh": "concise 表示簡潔精鍊的。",
+                "review_zh": "拼法提示：con-cise。",
+                "retest": {
+                  "type": "fill",
+                  "question": "類似題填空（填 1 字）：分享簡短的架構路線圖。→ Share a quick _____.",
+                  "answer": "roadmap",
+                  "explain_zh": "roadmap 指路線圖／架構指引。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "kevin-new-2-ja",
+          "mode": "kevin_ja",
+          "topicIndex": 2,
+          "dayLabel": "第 2 回・極簡零基礎日語",
+          "topicName": "動漫名曲學日語：《火影忍者》Blue Bird（青鳥）",
+          "emoji": "🐦",
+          "accent": "amber",
+          "video": {
+            "videoId": "PHPlV4T9iU4",
+            "url": "https://www.youtube.com/watch?v=PHPlV4T9iU4",
+            "title": "Learn Japanese with Anime Songs: BLUE BIRD (Naruto Shippuden Opening 3) with RisakoJasmine",
+            "channel": "Japanese Songs with Risako"
+          },
+          "audit": {
+            "duration_mmss": "02:49",
+            "cefr_level": "N5",
+            "speech_speed": "slow",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "用超經典的《火影忍者》片頭曲《Blue Bird》副歌學最簡單的 3 個畫面感單字：天空（そら）、白雲（くも）、藍色（あおい），語速放慢又好記！",
+            "key_english_words_heard": [
+              "sora",
+              "aoi",
+              "kumo"
+            ],
+            "sample_lines_heard": [
+              "Aoi aoi ano sora.",
+              "Shiroi kumo."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：老師唱「あおい あおい あの そら」時，哪一個詞是「天空」？",
+            "funny_point_zh": "學會這 3 個字，以後聽到火影忍者名曲馬上就能跟著唱懂副歌！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "そら",
+                "romaji": "so-ra",
+                "zh": "天空",
+                "emoji": "🌤️"
+              },
+              {
+                "kana": "あおい",
+                "romaji": "a-o-i",
+                "zh": "藍色的",
+                "emoji": "💙"
+              },
+              {
+                "kana": "くも",
+                "romaji": "ku-mo",
+                "zh": "雲",
+                "emoji": "☁️"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "あおい そら！",
+                "romaji": "A-o-i so-ra!",
+                "zh": "好藍的天空！（去日本旅遊看風景超常用）"
+              },
+              {
+                "kana": "しろい くも。",
+                "romaji": "Shi-ro-i ku-mo.",
+                "zh": "白色的雲。"
+              }
+            ],
+            "ja_tip": "日文顏色形容詞直接放名詞前面就好：あおい（藍色的）+ そら（天空）＝ 藍天，不用加任何「的」！",
+            "ja_kana": [
+              {
+                "char": "そ",
+                "romaji": "so",
+                "from_word": "そら (so-ra)",
+                "mnemonic": "像閃電 Z 下面彎一個勾，想像在天空「嗖 (so)」地飛過去！"
+              },
+              {
+                "char": "く",
+                "romaji": "ku",
+                "from_word": "くも (ku-mo)",
+                "mnemonic": "像一隻小鳥張開嘴巴「咕 (ku)」一聲飛進雲裡！"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "動漫歌詞：日語「あおい そら (aoi sora)」是什麼意思？",
+                "options": [
+                  "A. 藍色的天空",
+                  "B. 白色的雲",
+                  "C. 好吃的拉麵"
+                ],
+                "answer": "A",
+                "explain_zh": "あおい 是藍色的，そら 是天空！",
+                "review_zh": "あおい (aoi) 藍 + そら (sora) 天空 = 藍天。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：日語「くも (kumo)」是指天上的什麼？",
+                  "options": [
+                    "A. 雲",
+                    "B. 太陽",
+                    "C. 星星"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "くも (kumo) 是雲。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "今日 50 音：平假名「く」的羅馬拼音是？",
+                "options": [
+                  "A. ku",
+                  "B. so",
+                  "C. a"
+                ],
+                "answer": "A",
+                "explain_zh": "「く」像小鳥張嘴，唸作 ku，出現在 くも (kumo) 裡！",
+                "review_zh": "く = ku（雲 くも 的第一個字）。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：平假名「そ」的羅馬拼音是？",
+                  "options": [
+                    "A. so",
+                    "B. ku",
+                    "C. ra"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「そ」唸作 so，出現在 そら (sora) 裡。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "kevin-new-3-en",
+          "mode": "kevin_en",
+          "topicIndex": 3,
+          "dayLabel": "第 3 回・中高級英語",
+          "topicName": "商業簡報實戰：設計自信有說服力的發表 (TED-Ed)",
+          "emoji": "🎤",
+          "accent": "emerald",
+          "video": {
+            "videoId": "1sOgYNgq88E",
+            "url": "https://www.youtube.com/watch?v=1sOgYNgq88E",
+            "title": "What’s the best way to give a presentation?",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "08:07",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "TED-Ed 公開演說第四集：逐字背稿 vs 照稿唸 vs 關鍵字提詞，哪一種方式最能讓你自然、有自信地打動聽眾？教你找到最適合自己的簡報節奏。",
+            "key_english_words_heard": [
+              "deliver",
+              "memorize",
+              "bullet points",
+              "rapport",
+              "rehearse",
+              "spontaneous"
+            ],
+            "sample_lines_heard": [
+              "Build genuine rapport with your audience.",
+              "Rehearse out loud until it feels natural."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：為什麼影片提醒「逐字背稿」有時反而會讓演講聽起來不自然？",
+            "funny_point_zh": "示範講者一旦忘記一個字就整個人當機的動畫畫面，每個上台過的人都秒懂！",
+            "vocab": [
+              {
+                "word": "rapport",
+                "kk": "[ræˋpɔr]",
+                "zh": "融洽關係；與聽眾的連結感",
+                "example": "Eye contact builds instant rapport with listeners.",
+                "example_zh": "眼神交流能與聽眾建立立即的連結感。"
+              },
+              {
+                "word": "rehearse",
+                "kk": "[rɪˋhɝs]",
+                "zh": "排練；彩排",
+                "example": "Rehearse your transitions out loud before presenting.",
+                "example_zh": "上台簡報前先把轉場語唸出來排練。"
+              },
+              {
+                "word": "deliver a talk",
+                "kk": "[dɪˋlɪvɚ ə tɔk]",
+                "zh": "發表一場演說",
+                "example": "She delivered a compelling talk without notes.",
+                "example_zh": "她不看稿發表了一場極具說服力的演說。"
+              },
+              {
+                "word": "spontaneous",
+                "kk": "[spɑnˋtenɪəs]",
+                "zh": "自然流露的；即興的",
+                "example": "Bullet points keep your tone warm and spontaneous.",
+                "example_zh": "重點條列能讓你的語氣保持自然流露。"
+              },
+              {
+                "word": "cue card",
+                "kk": "[kju kɑrd]",
+                "zh": "提詞卡",
+                "example": "Write only keywords on each cue card.",
+                "example_zh": "每張提詞卡上只寫關鍵字就好。"
+              },
+              {
+                "word": "wing it",
+                "kk": "[wɪŋ ɪt]",
+                "zh": "臨場即興發揮（口語片語）",
+                "example": "Never try to wing it in a board meeting.",
+                "example_zh": "千萬別在董事會簡報時想靠臨場即興混過去。"
+              }
+            ],
+            "japanese": [],
+            "grammar_notes": [
+              {
+                "pattern": "Rather than + V-ing, focus on + V-ing",
+                "zh": "與其…，不如專注在…（高質感建議句型）",
+                "explain": "在商業簡報與討論中，用 Rather than 開頭能優雅對比兩種做法。",
+                "example_en": "Rather than memorizing every word, focus on connecting with people.",
+                "example_zh": "與其死背每一個字，不如專注在與人建立連結。"
+              },
+              {
+                "pattern": "The more..., the more...（越…就越…）",
+                "zh": "用來強化因果關係，讓結論更有節奏感",
+                "explain": "前後兩個比較級呼應，非常適合做口說與簡報金句。",
+                "example_en": "The more you rehearse out loud, the more confident you sound.",
+                "example_zh": "你越常出聲排練，聽起來就越有自信。"
+              }
+            ],
+            "pattern": {
+              "en": "Rather than ___, focus on ___.",
+              "zh": "與其 ___，不如專注在 ___。"
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Eye contact builds instant rapport with listeners.",
+                "question_zh": "聽音檔，眼神交流能幫講者做到什麼？",
+                "options": [
+                  "A. 與聽眾建立立即的融洽連結。",
+                  "B. 讓簡報時間變短。",
+                  "C. 避免忘記投影片順序。"
+                ],
+                "answer": "A",
+                "explain_zh": "rapport（注意字尾 t 不發音）指融洽的互動連結。",
+                "review_zh": "build rapport with = 與…建立良好關係。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Never try to wing it in a board meeting.",
+                  "question_zh": "再聽一次類似題，這句話提醒我們在董事會不要怎樣？",
+                  "options": [
+                    "A. 不要想靠臨場即興混過去。",
+                    "B. 不要帶筆電。",
+                    "C. 不要回答問題。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "wing it 是道地口語「沒準備就臨場硬上／即興發揮」。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "道地片語：「沒事先準備、臨場即興硬上」最道地的英文說法是？",
+                "options": [
+                  "A. deliver it",
+                  "B. wing it",
+                  "C. rehearse it"
+                ],
+                "answer": "B",
+                "explain_zh": "wing it 是職場與日常超常用的道地片語。",
+                "review_zh": "記法：像小鳥拍拍翅膀（wing）就飛上去硬撐！",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：哪一個形容詞表示「自然流露的、不僵硬的」？",
+                  "options": [
+                    "A. spontaneous",
+                    "B. memorized",
+                    "C. scripted"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "spontaneous 表示自然流露／即興的。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "文法句型：Rather than ___ every line, use brief cue cards.",
+                "options": [
+                  "A. memorizing",
+                  "B. memorized",
+                  "C. to memorize"
+                ],
+                "answer": "A",
+                "explain_zh": "Rather than 作為介系詞片語後接動名詞 V-ing（memorizing）。",
+                "review_zh": "句型：Rather than + V-ing, 祈使句／主句。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：The more you rehearse, ___ natural you sound.",
+                  "options": [
+                    "A. the more",
+                    "B. more",
+                    "C. most"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "固定雙比較級結構：The more..., the more...。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（填 1 字）：簡報前先把轉場語出聲排練。→ _____ your transitions out loud.",
+                "answer": "Rehearse",
+                "explain_zh": "rehearse 表示排練／彩排。",
+                "review_zh": "拼法提示：re-hearse（中間有 hear，聽自己唸！）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "類似題填空（填 1 字）：眼神交流能與聽眾建立融洽連結。→ Eye contact builds _____.",
+                  "answer": "rapport",
+                  "explain_zh": "rapport 是融洽連結感。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "kevin-new-4-ja",
+          "mode": "kevin_ja",
+          "topicIndex": 6,
+          "dayLabel": "第 4 回・極簡零基礎日語",
+          "topicName": "日本旅遊必備：超短點餐與結帳萬用句",
+          "emoji": "🍜",
+          "accent": "amber",
+          "video": {
+            "videoId": "lwkjxXo9BSA",
+            "url": "https://www.youtube.com/watch?v=lwkjxXo9BSA",
+            "title": "5 MUST-KNOW phrases when Traveling to Japan 🇯🇵",
+            "channel": "NihongoDekita with Sayaka"
+          },
+          "audit": {
+            "duration_mmss": "00:48",
+            "cefr_level": "N5",
+            "speech_speed": "slow",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "不到一分鐘就能學會的日本旅遊超實用短句！老師發音清楚自然，直接示範在日本餐廳、便利商店最常用到的點餐與謝謝用語，完全零壓力。",
+            "key_english_words_heard": [
+              "kudasai",
+              "oishii",
+              "okaikei"
+            ],
+            "sample_lines_heard": [
+              "Kore kudasai.",
+              "Oishii!"
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：老師點東西時，在「これ（這個）」後面加上哪三個音？",
+            "funny_point_zh": "短短 48 秒就能直接拿去日本餐廳用，CP 值爆表！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "これ",
+                "romaji": "ko-re",
+                "zh": "這個（指菜單超好用）",
+                "emoji": "👉"
+              },
+              {
+                "kana": "おいしい",
+                "romaji": "o-i-shi-i",
+                "zh": "好吃！",
+                "emoji": "😋"
+              },
+              {
+                "kana": "みず",
+                "romaji": "mi-zu",
+                "zh": "水",
+                "emoji": "💧"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "これ ください。",
+                "romaji": "Ko-re ku-da-sa-i.",
+                "zh": "請給我這個。（指著菜單講這句就搞定！）"
+              },
+              {
+                "kana": "おいしい です！",
+                "romaji": "O-i-shi-i de-su!",
+                "zh": "好好吃！（跟老闆說這句對方會超開心）"
+              }
+            ],
+            "ja_tip": "去日本餐廳不會唸菜名完全沒關係，手指菜單說「これ ください (kore kudasai)」，100% 都能順利點到餐！",
+            "ja_kana": [
+              {
+                "char": "こ",
+                "romaji": "ko",
+                "from_word": "これ (ko-re)",
+                "mnemonic": "上下兩條短短的橫線，像一張張開的「口 (ko)」在吃東西！"
+              },
+              {
+                "char": "お",
+                "romaji": "o",
+                "from_word": "おいしい (o-i-shi-i)",
+                "mnemonic": "圓圓的肚子上面多一點，想像吃太飽摸著肚子喊「喔 (o) 好飽！」"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "旅遊情境：指著拉麵圖片想說「請給我這個」，要說哪一句？",
+                "options": [
+                  "A. これ ください (kore kudasai)",
+                  "B. みず (mizu)",
+                  "C. おいしい (oishii)"
+                ],
+                "answer": "A",
+                "explain_zh": "これ（這個）+ ください（請給我）＝ 請給我這個！",
+                "review_zh": "萬用公式：指著東西 + これ ください！",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：吃完拉麵想稱讚「好吃！」，要說哪一個？",
+                  "options": [
+                    "A. おいしい (oishii)",
+                    "B. みず (mizu)",
+                    "C. これ (kore)"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "おいしい (oishii) 就是好吃！"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "今日 50 音：平假名「こ」的羅馬拼音是？",
+                "options": [
+                  "A. ko",
+                  "B. o",
+                  "C. mi"
+                ],
+                "answer": "A",
+                "explain_zh": "「こ」像張開的口，唸作 ko！",
+                "review_zh": "口 (ko) → こ (ko)，出現在 これ (kore) 裡。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：平假名「お」的羅馬拼音是？",
+                  "options": [
+                    "A. o",
+                    "B. ko",
+                    "C. re"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「お」唸作 o，出現在 おいしい (oishii) 裡。"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "autoPool": [
+        {
+          "id": "kevin-pool-5-en",
+          "mode": "kevin_en",
+          "topicIndex": 5,
+          "dayLabel": "第 5 回・中高級英語",
+          "topicName": "魅力口說：如何說話讓大家都想聽 (TED)",
+          "emoji": "🎙️",
+          "accent": "indigo",
+          "video": {
+            "videoId": "eIho2S0ZahI",
+            "url": "https://www.youtube.com/watch?v=eIho2S0ZahI",
+            "title": "How to Speak So That People Want to Listen | Julian Treasure | TED",
+            "channel": "TED"
+          },
+          "audit": {
+            "duration_mmss": "09:59",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "聲音專家 Julian Treasure 分享讓說話更有吸引力的四大基石（HAIL：誠實、真誠、正直、愛心）與聲音工具箱（語調、節奏、音量），超適合提升日常與簡報魅力。",
+            "key_english_words_heard": [
+              "authenticity",
+              "integrity",
+              "prosody",
+              "pace",
+              "timbre",
+              "empathy"
+            ],
+            "sample_lines_heard": [
+              "Speak with honesty, authenticity, integrity, and love.",
+              "Silence can be powerful when you pause."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：講者提出的 HAIL 四個字母分別代表哪四個讓聽眾願意傾聽的原則？",
+            "funny_point_zh": "講者帶全場觀眾一起做發聲熱身「馬嘴顫音」的畫面超有趣！",
+            "vocab": [
+              {
+                "word": "authenticity",
+                "kk": "[͵ɔθɛnˋtɪsətɪ]",
+                "zh": "真誠；真實做自己",
+                "example": "People trust speakers who show true authenticity.",
+                "example_zh": "人們信任展現真實自我的講者。"
+              },
+              {
+                "word": "integrity",
+                "kk": "[ɪnˋtɛgrətɪ]",
+                "zh": "正直；言行一致",
+                "example": "Integrity means keeping your word every time.",
+                "example_zh": "言行一致代表每次都信守承諾。"
+              },
+              {
+                "word": "pace",
+                "kk": "[pes]",
+                "zh": "語速；節奏",
+                "example": "Slow down your pace to emphasize key points.",
+                "example_zh": "放慢語速來強調重點。"
+              },
+              {
+                "word": "pitch",
+                "kk": "[pɪtʃ]",
+                "zh": "音高；音調",
+                "example": "Vary your pitch so you never sound monotone.",
+                "example_zh": "變化音調才不會聽起來單調平淡。"
+              },
+              {
+                "word": "gossip",
+                "kk": "[ˋgɑsɪp]",
+                "zh": "八卦；背後說人閒話",
+                "example": "Avoid gossip if you want people to trust you.",
+                "example_zh": "如果想贏得信任，就要避免說人閒話。"
+              },
+              {
+                "word": "pause for effect",
+                "kk": "[pɔz fɔr ɪˋfɛkt]",
+                "zh": "刻意停頓以製造張力",
+                "example": "Great speakers pause for effect before a key line.",
+                "example_zh": "優秀講者在說出金句前會刻意停頓。"
+              }
+            ],
+            "japanese": [],
+            "grammar_notes": [
+              {
+                "pattern": "It is not just what you say, but how you say it.",
+                "zh": "重點不只是你說了什麼，而是你怎麼說（經典對比句）",
+                "explain": "not just A, but B 結構極具說服力，適合日常與簡報破題。",
+                "example_en": "It is not just what you present, but how warmly you deliver it.",
+                "example_zh": "重點不只是你簡報的內容，而是你傳達時的溫度。"
+              }
+            ],
+            "pattern": {
+              "en": "It is not just ___, but ___.",
+              "zh": "不只是 ___，更是 ___。"
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Slow down your pace to emphasize key points.",
+                "question_zh": "聽音檔，講者建議放慢什麼來強調重點？",
+                "options": [
+                  "A. 語速／節奏。",
+                  "B. 走路速度。",
+                  "C. 投影片動畫。"
+                ],
+                "answer": "A",
+                "explain_zh": "pace 指語速或節奏。",
+                "review_zh": "pace = 節奏／步調。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Integrity means keeping your word every time.",
+                  "question_zh": "再聽一次類似題，Integrity 的意思是？",
+                  "options": [
+                    "A. 每次都信守承諾（言行一致）。",
+                    "B. 講話很大聲。",
+                    "C. 寫很長的報告。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "keep one's word 是信守承諾。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "片語選擇：講者在說出重要金句前「刻意停頓」叫做？",
+                "options": [
+                  "A. pause for effect",
+                  "B. wing it",
+                  "C. gossip"
+                ],
+                "answer": "A",
+                "explain_zh": "pause for effect 是演說常用片語。",
+                "review_zh": "for effect = 為了製造效果。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "類似題：哪一個字表示「真誠做自己」？",
+                  "options": [
+                    "A. authenticity",
+                    "B. pitch",
+                    "C. gossip"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "authenticity 是真誠性。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空（填 1 字）：放慢你的語速來強調重點。→ Slow down your _____.",
+                "answer": "pace",
+                "explain_zh": "pace 是語速／節奏。",
+                "review_zh": "拼法提示：p-a-c-e。",
+                "retest": {
+                  "type": "fill",
+                  "question": "類似題填空（填 1 字）：變化音調才不會單調。→ Vary your _____.",
+                  "answer": "pitch",
+                  "explain_zh": "pitch 是音高／音調。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "kevin-pool-6-ja",
+          "mode": "kevin_ja",
+          "topicIndex": 6,
+          "dayLabel": "第 6 回・極簡零基礎日語",
+          "topicName": "日本生活必備：早安・你好・謝謝超短問候",
+          "emoji": "👋",
+          "accent": "amber",
+          "video": {
+            "videoId": "JjLWh_dPx-I",
+            "url": "https://www.youtube.com/watch?v=JjLWh_dPx-I",
+            "title": "[LEARN JAPANESE] 25 BASIC JAPANESE GREETINGS 👋",
+            "channel": "Nihongo Daily"
+          },
+          "audit": {
+            "duration_mmss": "02:26",
+            "cefr_level": "N5",
+            "speech_speed": "slow",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "兩分半鐘輕鬆學會日本最常用的見面問候與道別語，從早上到晚上都能自然開口！",
+            "key_english_words_heard": [
+              "ohayou",
+              "konnichiwa",
+              "sumimasen"
+            ],
+            "sample_lines_heard": [
+              "Ohayou!",
+              "Sumimasen."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：早上打招呼的「おはよう」和借過道歉的「すみません」各怎麼唸？",
+            "funny_point_zh": "去日本飯店吃早餐跟櫃檯說「おはよう」，立刻超有在地感！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "おはよう",
+                "romaji": "o-ha-yo-u",
+                "zh": "早安",
+                "emoji": "☀️"
+              },
+              {
+                "kana": "すみません",
+                "romaji": "su-mi-ma-se-n",
+                "zh": "不好意思／借過",
+                "emoji": "🙏"
+              },
+              {
+                "kana": "じゃね",
+                "romaji": "ja-ne",
+                "zh": "掰掰／再見（輕鬆版）",
+                "emoji": "👋"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "すみません！",
+                "romaji": "Su-mi-ma-se-n!",
+                "zh": "不好意思！（叫店員、借過、問路全靠這句！）"
+              },
+              {
+                "kana": "ありがとう！",
+                "romaji": "A-ri-ga-to-u!",
+                "zh": "謝謝！"
+              }
+            ],
+            "ja_tip": "「すみません (sumimasen)」是日本旅遊第一神句：叫服務生、不小心撞到人、想借過，講這句全部搞定！",
+            "ja_kana": [
+              {
+                "char": "あ",
+                "romaji": "a",
+                "from_word": "ありがとう (a-ri-ga-to-u)",
+                "mnemonic": "像一個大大的「安」字變形，收到禮物開心說「啊 (a) 謝謝！」"
+              },
+              {
+                "char": "す",
+                "romaji": "su",
+                "from_word": "すみません (su-mi-ma-se-n)",
+                "mnemonic": "像吸管捲起一圈吸麵條「嘶 (su)」的聲音！"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "旅遊情境：在日本餐廳想叫店員過來，最萬用的一句話是？",
+                "options": [
+                  "A. すみません (sumimasen)",
+                  "B. じゃね (jane)",
+                  "C. おはよう (ohayou)"
+                ],
+                "answer": "A",
+                "explain_zh": "すみません 可用於叫店員、借過、不好意思！",
+                "review_zh": "萬用呼叫神句：すみません (sumimasen)。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：早上遇到朋友說「早安」是哪一個？",
+                  "options": [
+                    "A. おはよう (ohayou)",
+                    "B. じゃね (jane)",
+                    "C. すみません (sumimasen)"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "おはよう (ohayou) 是早安！"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "今日 50 音：平假名「す」的羅馬拼音是？",
+                "options": [
+                  "A. su",
+                  "B. a",
+                  "C. ko"
+                ],
+                "answer": "A",
+                "explain_zh": "「す」唸作 su，出現在 すみません 裡！",
+                "review_zh": "す = su（像吸麵條的聲音）。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "類似題：平假名「あ」的羅馬拼音是？",
+                  "options": [
+                    "A. a",
+                    "B. su",
+                    "C. o"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「あ」唸作 a，是 50 音第一個字！"
                 }
               }
             ]

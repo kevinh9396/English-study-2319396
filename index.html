@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="googlebot" content="noindex, nofollow" />
-  <title>Kevin 的每週三主題英日語動畫教室｜ISO 第 49 週</title>
+  <title>Kevin 的英日語自學動畫教室｜測驗後自動生成 × 月底錯題總複習</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
@@ -70,12 +70,18 @@
           <i data-lucide="clapperboard" class="w-5 h-5"></i>
         </div>
         <div class="truncate">
-          <div class="font-extrabold text-slate-900 text-sm sm:text-base tracking-tight truncate">每週三主題・動畫英日語教室</div>
-          <div class="text-xs text-slate-500 hidden sm:block">台灣國一 A2 動畫故事 × 互動單字日語 × 錯題分析再測</div>
+          <div class="font-extrabold text-slate-900 text-sm sm:text-base tracking-tight truncate">英日語自學動畫教室</div>
+          <div class="text-xs text-slate-500 hidden sm:block">不受日期限制・完成測驗自動生成新單元 × 每月底錯題總複習</div>
         </div>
       </div>
 
       <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-monthly-review" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-amber-800 bg-amber-50 hover:bg-amber-100 border border-amber-200/80 transition">
+          <i data-lucide="calendar-check-2" class="w-4 h-4 text-amber-600"></i>
+          <span class="hidden md:inline">月底錯題總複習</span>
+          <span class="md:hidden">總複習</span>
+          <span id="monthly-wrong-badge" class="px-1.5 py-0.5 rounded-full bg-amber-600 text-white text-[10px] font-black leading-none">0</span>
+        </button>
         <button id="btn-error-report" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-rose-700 bg-rose-50 hover:bg-rose-100 transition">
           <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
           <span class="hidden sm:inline">錯題比例統計</span>
@@ -98,6 +104,24 @@
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
     <div id="json-load-error" class="hidden rounded-2xl bg-rose-50 border border-rose-300 text-rose-900 p-4 text-sm font-bold"></div>
 
+    <!-- End-of-Month Auto-Generated Wrong-Answer Review Banner -->
+    <div id="monthly-eom-banner" class="hidden rounded-2xl bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 border-2 border-amber-300 p-4 sm:p-5 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div class="flex items-start gap-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-sm text-xl">🏆</div>
+          <div>
+            <div class="text-xs font-extrabold text-amber-700 uppercase tracking-wider">每月最後一天自動生成</div>
+            <div id="monthly-eom-title" class="text-base sm:text-lg font-black text-slate-900">本月錯題總複習已就緒！</div>
+            <p id="monthly-eom-desc" class="text-xs sm:text-sm text-slate-600 mt-0.5">系統已彙整本月所有區塊答錯的題目，點擊右側開始總複習。</p>
+          </div>
+        </div>
+        <button id="btn-open-eom-banner" type="button" class="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-600 text-white text-sm font-extrabold hover:bg-amber-700 shadow-sm transition">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>開始本月錯題總複習</span>
+        </button>
+      </div>
+    </div>
+
     <!-- Level / Track Switcher -->
     <div id="track-switcher-bar" class="flex flex-wrap items-center gap-2"></div>
 
@@ -109,20 +133,23 @@
             <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
             <span id="week-banner-badge">2026-12-06｜ISO 第 49 週（49 % 12 = 1）</span>
           </div>
-          <h1 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">本週三個教學主題</h1>
-          <p class="text-sm text-slate-500 mt-1">精選 10 分鐘內 A2 動畫故事，先看影片抓看點，再學 5 個單字、3 個超基本日語與 6 題互動測驗（自動記錄錯題並提供一次類似題再測）。</p>
+          <h1 id="track-hero-title" class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">測驗通關即自動生成新單元</h1>
+          <p id="track-hero-desc" class="text-sm text-slate-500 mt-1">不受星期與日期限制！完成任一單元的測驗後，系統會立刻為該區塊自動生成下一回新教材，並永久記住錯題於每月最後一天生成總複習。</p>
         </div>
 
         <!-- Weekly Progress Summary -->
         <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70 min-w-[220px]">
           <div class="flex items-center justify-between text-xs font-semibold text-slate-600 mb-1.5">
-            <span>本週學習總進度</span>
+            <span>本區塊完成進度</span>
             <span id="weekly-progress-label" class="text-indigo-600 font-bold">0 / 3 單元</span>
           </div>
           <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
             <div id="weekly-progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-emerald-500 rounded-full transition-all duration-300" style="width: 0%"></div>
           </div>
           <div id="weekly-vocab-summary" class="text-[11px] text-slate-500 mt-1.5">已學會 0 / 15 個單字</div>
+          <button id="btn-sweep-answered" type="button" class="hidden mt-2 w-full inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 hover:bg-indigo-100 text-[11px] font-extrabold transition">
+            <span>🧹 移除已作答並換新（保留錯題）</span>
+          </button>
         </div>
       </div>
 
@@ -145,13 +172,13 @@
         <button data-section="video" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-indigo-600 text-white shadow-sm">
           <span>🎬 1. 動畫與任務</span>
         </button>
-        <button data-section="vocab" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+        <button id="nav-vocab-btn" data-section="vocab" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
           <span id="nav-vocab-label">📖 2. 核心單字 (5)</span>
         </button>
         <button id="nav-japanese-btn" data-section="japanese" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
           <span>🇯🇵 3. 基礎日語 (3)</span>
         </button>
-        <button data-section="dialogue" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+        <button id="nav-dialogue-btn" data-section="dialogue" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
           <span>💬 4. 句型與對話</span>
         </button>
         <button data-section="quiz" type="button" class="section-nav-btn tab-pill shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
@@ -250,13 +277,37 @@
         <div id="vocab-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
       </section>
 
-      <!-- Section 3: 3 Basic Japanese Words -->
-      <section id="sec-japanese" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-4">
+      <!-- Section 3: Japanese Words + Minimalist Travel Phrases + Tip + 50音 Spotlight -->
+      <section id="sec-japanese" class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-5">
         <div>
-          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">🇯🇵 輕鬆學日語（3 個超基本平假名）</h2>
-          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">精選與本週主題相關、2–3 個平假名的超入門單字，搭配慢速發音輕鬆記！</p>
+          <h2 id="ja-section-title" class="text-lg sm:text-xl font-extrabold text-slate-900">🇯🇵 輕鬆學日語（超基本單字）</h2>
+          <p id="ja-section-sub" class="text-xs sm:text-sm text-slate-500 mt-0.5">附上假名標註與羅馬拼音，點擊 [🔊 聽發音] 輕鬆跟念！</p>
         </div>
         <div id="japanese-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+
+        <!-- Travel / Life Short Phrases (Kevin JA mode) -->
+        <div id="ja-phrases-wrap" class="hidden space-y-3 pt-2 border-t border-slate-100">
+          <h3 class="text-base font-extrabold text-slate-900">✈️ 旅遊／日常極短萬用句</h3>
+          <div id="ja-phrases-list" class="space-y-2.5"></div>
+        </div>
+
+        <!-- 1-Sentence Plain Tip (Kevin JA mode) -->
+        <div id="ja-tip-box" class="hidden rounded-2xl bg-amber-50/90 border border-amber-200 p-4 text-sm text-amber-950 font-medium leading-relaxed"></div>
+
+        <!-- Today's 50音 Kana Spotlight with Visual Mnemonic (Kevin JA mode) -->
+        <div id="ja-kana-wrap" class="hidden space-y-3 pt-2 border-t border-slate-100">
+          <h3 class="text-base font-extrabold text-slate-900">🔤 今日 50 音小單元（圖形聯想記憶）</h3>
+          <div id="ja-kana-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+        </div>
+      </section>
+
+      <!-- Section 3.5: Upper-Intermediate Grammar Notes (Kevin EN mode) -->
+      <section id="sec-grammar" class="hidden bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-4">
+        <div>
+          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">📐 重點句型與文法解析</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">拆解影片中的高頻中高級結構，點擊 [🔊 聽發音] 練習語氣與節奏。</p>
+        </div>
+        <div id="grammar-list" class="space-y-3.5"></div>
       </section>
 
       <!-- Section 4: Sentence Pattern & 4-Line Dialogue -->
@@ -338,6 +389,12 @@
           <div id="quiz-complete-emoji" class="text-3xl"></div>
           <div id="quiz-complete-title" class="text-lg font-black"></div>
           <p id="quiz-complete-desc" class="text-sm"></p>
+          <div id="next-gen-trigger-wrap" class="pt-2 hidden">
+            <button id="btn-goto-generated-lesson" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 text-white text-sm font-extrabold hover:bg-emerald-700 shadow-sm transition">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              <span id="btn-goto-generated-label">✨ 前往剛自動生成的新單元</span>
+            </button>
+          </div>
           <div id="retest-trigger-wrap" class="pt-2 hidden">
             <button id="btn-start-retest" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-extrabold shadow-sm transition">
               <i data-lucide="sparkles" class="w-4 h-4"></i>
@@ -373,13 +430,57 @@
     </div>
   </main>
 
+  <!-- Modal: Monthly Wrong-Answer Review (每月底錯題總複習) -->
+  <div id="modal-monthly-review" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between gap-2 bg-gradient-to-r from-amber-50 to-orange-50">
+        <div>
+          <div class="flex items-center gap-2">
+            <h3 id="monthly-modal-title" class="font-black text-slate-900 text-base sm:text-lg">📅 本月錯題總複習</h3>
+            <span id="monthly-modal-status-pill" class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-amber-100 text-amber-800">待月底自動生成</span>
+          </div>
+          <p id="monthly-modal-subtitle" class="text-xs text-slate-600 mt-0.5">系統自動記住所有區塊答錯的題目，並於每月最後一天自動生成一次總複習測驗。</p>
+        </div>
+        <button id="close-monthly-review" type="button" class="w-8 h-8 rounded-lg hover:bg-white/80 flex items-center justify-center text-slate-500 shrink-0">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4">
+        <div class="rounded-xl bg-slate-50 border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div class="space-y-1">
+            <div id="monthly-countdown-text" class="text-sm font-extrabold text-slate-900"></div>
+            <div id="monthly-progress-text" class="text-xs text-slate-500"></div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-simulate-eom" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-600 text-white text-xs font-extrabold hover:bg-amber-700 shadow-sm transition">
+              <i data-lucide="play" class="w-3.5 h-3.5"></i>
+              <span>立即生成／開始總複習</span>
+            </button>
+            <button id="btn-reset-monthly-answers" type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-600 hover:bg-slate-100 transition">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+              <span>重做總複習</span>
+            </button>
+            <button id="btn-clear-monthly-bank" type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-rose-50 border border-rose-200 text-xs font-bold text-rose-700 hover:bg-rose-100 transition">
+              <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+              <span>清空本月錯題</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="monthly-track-tabs" class="flex flex-wrap items-center gap-2"></div>
+        <div id="monthly-review-list" class="space-y-4"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- Modal: Error Analytics Full Report -->
   <div id="modal-errors" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
       <div class="p-5 border-b border-slate-100 flex items-center justify-between">
         <div>
           <h3 class="text-lg font-extrabold text-slate-900">📊 測驗錯誤題型與比例報表（分專案統計）</h3>
-          <p class="text-xs text-slate-500 mt-0.5">兩個專案各自獨立紀錄錯誤題型與比例，互不混淆。</p>
+          <p class="text-xs text-slate-500 mt-0.5">各教學區塊各自獨立紀錄錯誤題型與比例，互不混淆。</p>
         </div>
         <button id="close-errors" type="button" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
           <i data-lucide="x" class="w-5 h-5"></i>
@@ -515,6 +616,10 @@
       ACTIVE_TRACK_ID = track.id;
       WEEKLY_LESSONS = Array.isArray(track.lessons) ? track.lessons : [];
       state.activeLessonId = WEEKLY_LESSONS.length > 0 ? WEEKLY_LESSONS[0].id : "";
+      const heroTitle = document.getElementById("track-hero-title");
+      const heroDesc = document.getElementById("track-hero-desc");
+      if (heroTitle) heroTitle.textContent = `${track.name}（測驗完成自動生成新單元）`;
+      if (heroDesc) heroDesc.textContent = track.description || "不受日期限制！完成任一單元測驗立即自動生成新教材，錯題自動記憶並於每月最後一天生成總複習。";
       renderTrackSwitcher();
       const ws = document.getElementById("lesson-workspace");
       const emptyPanel = document.getElementById("empty-track-panel");
@@ -567,12 +672,26 @@
         } else {
           throw new Error("lessons.json 格式不正確");
         }
+        // Merge persisted auto-generated lessons & filter out removed completed lessons
+        TRACKS.forEach(t => {
+          const extras = state.generatedLessonsByTrack[t.id];
+          if (Array.isArray(extras) && extras.length > 0) {
+            const existingIds = new Set((t.lessons || []).map(l => l.id));
+            extras.forEach(ex => {
+              if (!existingIds.has(ex.id)) {
+                t.lessons.push(ex);
+                existingIds.add(ex.id);
+              }
+            });
+          }
+          if (Array.isArray(t.lessons)) {
+            const kept = t.lessons.filter(l => !state.removedLessonIds[l.id]);
+            if (kept.length > 0) t.lessons = kept;
+          }
+        });
         ACTIVE_ISO_WEEK = Number(data.isoWeek) || 49;
-        ACTIVE_DATE_LABEL = data.dateLabel || "2026-12-06";
-        const badge = document.getElementById("week-banner-badge");
-        if (badge) {
-          badge.textContent = `${ACTIVE_DATE_LABEL}｜ISO 第 ${ACTIVE_ISO_WEEK} 週（${ACTIVE_ISO_WEEK} % 12 = ${ACTIVE_ISO_WEEK % 12}）`;
-        }
+        ACTIVE_DATE_LABEL = data.dateLabel || "2026-12-11";
+        updateMonthlyStatusUI();
         const simInput = document.getElementById("sim-week-input");
         if (simInput) simInput.value = ACTIVE_ISO_WEEK;
         applyGateVisibility();
@@ -591,7 +710,7 @@
     // =========================================================
     // 4. App State & Persistence (with Error Stats + 1-Time Retest)
     // =========================================================
-    const STORAGE_KEY = "kevin_weekly_english_w49_v3";
+    const STORAGE_KEY = "kevin_weekly_english_w49_v4";
 
     function createEmptyErrorStats() {
       return {
@@ -611,7 +730,14 @@
       quizAnswers: {},   // { "lesson-1": { 0: { picked: "A", correct: true }, ... } }
       retestState: {},   // { "lesson-1": { started: false, finished: false, wrongIndices: [], answers: {} } }
       bestScores: {},    // { "lesson-1": 6 }
-      errorStatsByTrack: {} // { "a2-junior": { listening: ..., ... }, "b1-next": { ... } }
+      errorStatsByTrack: {}, // { "a2-junior": { listening: ..., ... }, "b1-next": { ... } }
+      generatedLessonsByTrack: {}, // { "a2-junior": [ ...auto-generated lessons... ] }
+      generatedNextFor: {},        // { "lesson-1": "a2-auto-4" }
+      removedLessonIds: {},        // { "lesson-1": true } — completed lessons removed after auto-gen
+      monthlyWrongBank: {},        // { "2026-12": [ ... ] }
+      monthlyReviewAnswers: {},    // { "2026-12": { uid: { picked, correct } } }
+      monthlyReviewUnlocked: {},   // { "2026-12": true }
+      monthlyFilterTrackId: "all"
     };
 
     function getTrackErrorStats(trackId) {
@@ -642,6 +768,12 @@
           if (parsed && typeof parsed === "object") {
             state.masteredVocab = parsed.masteredVocab || {};
             state.bestScores = parsed.bestScores || {};
+            state.generatedLessonsByTrack = parsed.generatedLessonsByTrack || {};
+            state.generatedNextFor = parsed.generatedNextFor || {};
+            state.removedLessonIds = parsed.removedLessonIds || {};
+            state.monthlyWrongBank = parsed.monthlyWrongBank || {};
+            state.monthlyReviewAnswers = parsed.monthlyReviewAnswers || {};
+            state.monthlyReviewUnlocked = parsed.monthlyReviewUnlocked || {};
             if (parsed.errorStatsByTrack && typeof parsed.errorStatsByTrack === "object") {
               Object.keys(parsed.errorStatsByTrack).forEach(tid => {
                 const base = createEmptyErrorStats();
@@ -659,6 +791,24 @@
             }
           }
         }
+        // Migrate previous v3 wrong-answer stats seamlessly if v4 has none yet
+        const legacyRaw = localStorage.getItem("kevin_weekly_english_w49_v3");
+        if (legacyRaw && Object.keys(state.errorStatsByTrack).length === 0) {
+          const legacy = JSON.parse(legacyRaw);
+          if (legacy && legacy.errorStatsByTrack && typeof legacy.errorStatsByTrack === "object") {
+            Object.keys(legacy.errorStatsByTrack).forEach(tid => {
+              const base = createEmptyErrorStats();
+              QUESTION_TYPES.forEach(qt => {
+                const src = legacy.errorStatsByTrack[tid] && legacy.errorStatsByTrack[tid][qt.key];
+                if (src) {
+                  base[qt.key] = { attempts: Number(src.attempts) || 0, errors: Number(src.errors) || 0 };
+                }
+              });
+              state.errorStatsByTrack[tid] = base;
+            });
+            saveState();
+          }
+        }
       } catch (e) {
         // Ignore storage errors in sandboxed iframes
       }
@@ -669,7 +819,13 @@
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
           masteredVocab: state.masteredVocab,
           bestScores: state.bestScores,
-          errorStatsByTrack: state.errorStatsByTrack
+          errorStatsByTrack: state.errorStatsByTrack,
+          generatedLessonsByTrack: state.generatedLessonsByTrack,
+          generatedNextFor: state.generatedNextFor,
+          removedLessonIds: state.removedLessonIds,
+          monthlyWrongBank: state.monthlyWrongBank,
+          monthlyReviewAnswers: state.monthlyReviewAnswers,
+          monthlyReviewUnlocked: state.monthlyReviewUnlocked
         }));
       } catch (e) {
         // Ignore storage errors
@@ -861,7 +1017,7 @@
     // =========================================================
     function renderTopSelector() {
       const grid = document.getElementById("topic-selector-grid");
-      grid.className = WEEKLY_LESSONS.length === 2 ? "grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-5" : "grid grid-cols-1 md:grid-cols-3 gap-3.5 pt-5";
+      grid.className = (WEEKLY_LESSONS.length === 2 || WEEKLY_LESSONS.length === 4) ? "grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-5" : "grid grid-cols-1 md:grid-cols-3 gap-3.5 pt-5";
       grid.innerHTML = "";
 
       let completedUnits = 0;
@@ -894,7 +1050,10 @@
                 <div class="font-extrabold text-slate-900 text-base">${lesson.topicName}</div>
               </div>
             </div>
-            ${isDone ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-bold shrink-0">已完成 ✓</span>` : ""}
+            <div class="flex flex-col items-end gap-1 shrink-0">
+              ${lesson.isAutoGenerated ? `<span class="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 text-[10px] font-extrabold">✨ 自動生成</span>` : ""}
+              ${isDone ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-bold">已完成 ✓</span>` : ""}
+            </div>
           </div>
           <div class="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100 w-full">
             <span>⏱ ${lesson.audit.duration_mmss}｜${lesson.video.channel}</span>
@@ -915,6 +1074,14 @@
       document.getElementById("weekly-progress-label").textContent = `${completedUnits} / ${totalLessons} 單元`;
       document.getElementById("weekly-progress-bar").style.width = `${pct}%`;
       document.getElementById("weekly-vocab-summary").textContent = `已學會 ${totalMasteredVocab} / ${totalVocab} 個單字`;
+      const sweepBtn = document.getElementById("btn-sweep-answered");
+      if (sweepBtn) {
+        const hasAnyAnswered = WEEKLY_LESSONS.some(l => {
+          const ans = state.quizAnswers[l.id];
+          return (ans && Object.keys(ans).length >= l.course.quiz.length) || (state.bestScores[l.id] || 0) > 0;
+        });
+        sweepBtn.classList.toggle("hidden", !hasAnyAnswered);
+      }
     }
 
     function renderVideoSection(lesson) {
@@ -943,6 +1110,16 @@
     }
 
     function renderVocabSection(lesson) {
+      const sec = document.getElementById("sec-vocab");
+      const navBtn = document.getElementById("nav-vocab-btn");
+      const vItems = (lesson.course && Array.isArray(lesson.course.vocab)) ? lesson.course.vocab : [];
+      if (vItems.length === 0) {
+        if (sec) sec.classList.add("hidden");
+        if (navBtn) navBtn.classList.add("hidden");
+        return;
+      }
+      if (sec) sec.classList.remove("hidden");
+      if (navBtn) navBtn.classList.remove("hidden");
       const grid = document.getElementById("vocab-grid");
       grid.innerHTML = "";
       let masteredCount = 0;
@@ -983,11 +1160,11 @@
           <div class="flex flex-wrap items-center gap-2 pt-2">
             <button type="button" class="btn-speak-word inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">
               <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
-              <span>念單字</span>
+              <span>🔊 聽發音</span>
             </button>
             <button type="button" class="btn-speak-ex inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 text-xs font-bold transition">
               <i data-lucide="play" class="w-3.5 h-3.5 text-indigo-600"></i>
-              <span>念例句</span>
+              <span>🔊 聽例句</span>
             </button>
             <a href="${wordTTS}" target="_blank" rel="noopener noreferrer" title="開啟 Google 原始單字發音" class="ml-auto inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-600 hover:underline">
               <span>Google 發音</span>
@@ -1032,22 +1209,31 @@
       }
       if (sec) sec.classList.remove("hidden");
       if (navBtn) navBtn.classList.remove("hidden");
+
+      const isKevinJa = lesson.mode === "kevin_ja";
+      const titleEl = document.getElementById("ja-section-title");
+      if (titleEl) {
+        titleEl.textContent = isKevinJa
+          ? `🇯🇵 今日極簡單字（${items.length} 個）`
+          : `🇯🇵 輕鬆學日語（${items.length} 個超基本平假名）`;
+      }
+
       const grid = document.getElementById("japanese-grid");
       grid.innerHTML = "";
 
-      lesson.course.japanese.forEach((item) => {
+      items.forEach((item) => {
         const ttsUrl = buildJaSlowTTS(item.kana);
+        const showKanji = item.display && item.display !== item.kana;
         const card = document.createElement("div");
-        card.className = "rounded-2xl bg-rose-50/50 border border-rose-200/70 p-4 flex flex-col items-center text-center gap-2";
+        card.className = "rounded-2xl bg-rose-50/50 border border-rose-200/70 p-4 flex flex-col items-center text-center gap-1.5";
         card.innerHTML = `
-          <div class="text-4xl">${item.emoji}</div>
-          <div class="text-2xl font-black text-slate-900 tracking-wide">${item.kana}</div>
+          <div class="text-4xl">${item.emoji || "🇯🇵"}</div>
+          ${showKanji ? `<div class="text-2xl font-black text-slate-900">${item.display}</div><div class="text-sm font-bold text-rose-700">${item.kana}</div>` : `<div class="text-2xl font-black text-slate-900 tracking-wide">${item.kana}</div>`}
           <div class="text-xs font-mono font-semibold text-rose-600">${item.romaji}</div>
           <div class="text-sm font-bold text-slate-700">${item.zh}</div>
-          <div class="flex items-center gap-2 mt-2">
+          <div class="flex flex-wrap items-center justify-center gap-2 mt-2">
             <button type="button" class="btn-speak-ja inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold transition">
-              <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
-              <span>慢速發音</span>
+              <span>🔊 聽發音</span>
             </button>
             <a href="${ttsUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white border border-rose-200 text-rose-700 hover:bg-rose-50 text-xs font-semibold transition">
               <span>Google 音檔</span>
@@ -1060,9 +1246,131 @@
         });
         grid.appendChild(card);
       });
+
+      // Travel / Life Short Phrases
+      const pWrap = document.getElementById("ja-phrases-wrap");
+      const pList = document.getElementById("ja-phrases-list");
+      const phrases = (lesson.course && Array.isArray(lesson.course.ja_phrases)) ? lesson.course.ja_phrases : [];
+      if (pWrap && pList && phrases.length > 0) {
+        pWrap.classList.remove("hidden");
+        pList.innerHTML = "";
+        phrases.forEach((p) => {
+          const pUrl = buildJaSlowTTS(p.kana);
+          const row = document.createElement("div");
+          row.className = "rounded-xl bg-slate-50 border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3";
+          row.innerHTML = `
+            <div class="space-y-0.5">
+              <div class="text-lg font-black text-slate-900">${p.display || p.kana}</div>
+              ${p.display && p.display !== p.kana ? `<div class="text-xs font-bold text-rose-700">${p.kana}</div>` : ""}
+              <div class="text-xs font-mono text-indigo-600">${p.romaji}</div>
+              <div class="text-sm font-semibold text-slate-700 pt-0.5">${p.zh}</div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" class="btn-speak-phrase px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold transition">🔊 聽發音</button>
+              <a href="${pUrl}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 text-xs font-semibold transition">Google ↗</a>
+            </div>
+          `;
+          row.querySelector(".btn-speak-phrase").addEventListener("click", (e) => {
+            speakText(p.kana, "ja-JP", 0.72, e.currentTarget);
+          });
+          pList.appendChild(row);
+        });
+      } else if (pWrap) {
+        pWrap.classList.add("hidden");
+      }
+
+      // 1-Sentence Plain Tip
+      const tipBox = document.getElementById("ja-tip-box");
+      if (tipBox) {
+        if (lesson.course && lesson.course.ja_tip_zh) {
+          tipBox.textContent = "💡 " + lesson.course.ja_tip_zh;
+          tipBox.classList.remove("hidden");
+        } else {
+          tipBox.classList.add("hidden");
+        }
+      }
+
+      // 50音 Kana Spotlight
+      const kWrap = document.getElementById("ja-kana-wrap");
+      const kGrid = document.getElementById("ja-kana-grid");
+      const kanas = (lesson.course && Array.isArray(lesson.course.kana_spotlight)) ? lesson.course.kana_spotlight : [];
+      if (kWrap && kGrid && kanas.length > 0) {
+        kWrap.classList.remove("hidden");
+        kGrid.innerHTML = "";
+        kanas.forEach((k) => {
+          const kUrl = buildJaSlowTTS(k.kana);
+          const card = document.createElement("div");
+          card.className = "rounded-2xl bg-indigo-50/50 border border-indigo-200/80 p-4 flex items-start gap-4";
+          card.innerHTML = `
+            <div class="w-16 h-16 rounded-2xl bg-white border border-indigo-200 flex flex-col items-center justify-center shrink-0 shadow-sm">
+              <span class="text-3xl font-black text-indigo-700 leading-none">${k.kana}</span>
+              <span class="text-[11px] font-mono font-bold text-slate-500 mt-1">${k.romaji}</span>
+            </div>
+            <div class="flex-1 space-y-1.5">
+              <div class="text-xs font-bold text-indigo-700">出自單字：${k.from_word}</div>
+              <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">${k.mnemonic}</p>
+              <div class="flex items-center gap-2 pt-1">
+                <button type="button" class="btn-speak-kana px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">🔊 聽發音</button>
+                <a href="${kUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-indigo-600 hover:underline">Google 音檔 ↗</a>
+              </div>
+            </div>
+          `;
+          card.querySelector(".btn-speak-kana").addEventListener("click", (e) => {
+            speakText(k.kana, "ja-JP", 0.72, e.currentTarget);
+          });
+          kGrid.appendChild(card);
+        });
+      } else if (kWrap) {
+        kWrap.classList.add("hidden");
+      }
+    }
+
+    function renderGrammarSection(lesson) {
+      const sec = document.getElementById("sec-grammar");
+      const list = document.getElementById("grammar-list");
+      const notes = (lesson.course && Array.isArray(lesson.course.grammar_notes)) ? lesson.course.grammar_notes : [];
+      if (!sec || !list || notes.length === 0) {
+        if (sec) sec.classList.add("hidden");
+        return;
+      }
+      sec.classList.remove("hidden");
+      list.innerHTML = "";
+      notes.forEach((g) => {
+        const gUrl = buildEnNormalTTS(g.en);
+        const card = document.createElement("div");
+        card.className = "rounded-2xl bg-indigo-50/40 border border-indigo-200/80 p-4 space-y-2";
+        card.innerHTML = `
+          <div class="text-sm sm:text-base font-black text-indigo-900">${g.title}</div>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${g.explain_zh}</p>
+          <div class="rounded-xl bg-white border border-indigo-100 p-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div>
+              <div class="text-sm font-bold text-slate-900">${g.en}</div>
+              <div class="text-xs text-slate-500 mt-0.5">${g.zh}</div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" class="btn-speak-gram px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition">🔊 聽發音</button>
+              <a href="${gUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-indigo-600 hover:underline">Google ↗</a>
+            </div>
+          </div>
+        `;
+        card.querySelector(".btn-speak-gram").addEventListener("click", (e) => {
+          speakText(g.en, "en-US", 0.9, e.currentTarget);
+        });
+        list.appendChild(card);
+      });
     }
 
     function renderDialogueSection(lesson) {
+      const sec = document.getElementById("sec-dialogue");
+      const navBtn = document.getElementById("nav-dialogue-btn");
+      const dLines = (lesson.course && Array.isArray(lesson.course.dialogue)) ? lesson.course.dialogue : [];
+      if (dLines.length === 0) {
+        if (sec) sec.classList.add("hidden");
+        if (navBtn) navBtn.classList.add("hidden");
+        return;
+      }
+      if (sec) sec.classList.remove("hidden");
+      if (navBtn) navBtn.classList.remove("hidden");
       const dt = document.getElementById("dialogue-section-title"); if (dt) dt.textContent = `💬 實用句型 & ${lesson.course.dialogue.length} 句短對話`;
       document.getElementById("pattern-en").textContent = lesson.course.pattern.en;
       document.getElementById("pattern-zh").textContent = lesson.course.pattern.zh;
@@ -1289,6 +1597,416 @@
       renderRetestPanel(lesson);
     }
 
+
+    // =========================================================
+    // 6.5 On-Quiz-Complete Auto-Generator & Monthly Wrong Vault
+    // =========================================================
+    function getMonthInfo(dateObj = new Date()) {
+      const y = dateObj.getFullYear();
+      const m0 = dateObj.getMonth();
+      const m = m0 + 1;
+      const lastDayNum = new Date(y, m0 + 1, 0).getDate();
+      const todayNum = dateObj.getDate();
+      const isLastDay = todayNum === lastDayNum;
+      const daysLeft = lastDayNum - todayNum;
+      const monthKey = `${y}-${String(m).padStart(2, "0")}`;
+      const dateStr = `${y}-${String(m).padStart(2, "0")}-${String(todayNum).padStart(2, "0")}`;
+      return { y, m, todayNum, lastDayNum, isLastDay, daysLeft, monthKey, dateStr };
+    }
+
+    function getCurrentMonthWrongList() {
+      const info = getMonthInfo();
+      if (!Array.isArray(state.monthlyWrongBank[info.monthKey])) {
+        state.monthlyWrongBank[info.monthKey] = [];
+      }
+      return state.monthlyWrongBank[info.monthKey];
+    }
+
+    function recordMonthlyWrongQuestion(lesson, qIdx, qObj) {
+      const info = getMonthInfo();
+      const track = TRACKS.find(t => t.id === ACTIVE_TRACK_ID) || { id: ACTIVE_TRACK_ID, name: "預設區塊" };
+      const list = getCurrentMonthWrongList();
+      const uid = `${track.id}::${lesson.id}::${qIdx}`;
+      const existing = list.find(item => item.uid === uid);
+      if (existing) {
+        existing.wrongCount = (existing.wrongCount || 1) + 1;
+        existing.lastWrongAt = info.dateStr;
+      } else {
+        list.push({
+          uid,
+          trackId: track.id,
+          trackName: track.name,
+          lessonId: lesson.id,
+          lessonTitle: `${lesson.dayLabel}・${lesson.topicName}`,
+          type: qObj.type,
+          q: JSON.parse(JSON.stringify(qObj)),
+          wrongCount: 1,
+          lastWrongAt: info.dateStr
+        });
+      }
+      saveState();
+      updateMonthlyStatusUI();
+    }
+
+    function updateMonthlyStatusUI() {
+      const info = getMonthInfo();
+      const list = getCurrentMonthWrongList();
+      const count = list.length;
+
+      const headerBadge = document.getElementById("monthly-wrong-badge");
+      if (headerBadge) headerBadge.textContent = String(count);
+
+      const weekBadge = document.getElementById("week-banner-badge");
+      if (weekBadge) {
+        weekBadge.textContent = `⚡ 無日期限制・完成測驗即生成新單元｜本月錯題 ${count} 題（${info.m}/${info.lastDayNum} 自動總複習）`;
+      }
+
+      if (info.isLastDay && count > 0) {
+        state.monthlyReviewUnlocked[info.monthKey] = true;
+        saveState();
+      }
+
+      const eomBanner = document.getElementById("monthly-eom-banner");
+      if (eomBanner) {
+        if ((info.isLastDay || state.monthlyReviewUnlocked[info.monthKey]) && count > 0) {
+          eomBanner.classList.remove("hidden");
+          const tEl = document.getElementById("monthly-eom-title");
+          const dEl = document.getElementById("monthly-eom-desc");
+          if (tEl) tEl.textContent = `${info.y} 年 ${info.m} 月錯題總複習已自動生成（共 ${count} 題）！`;
+          if (dEl) dEl.textContent = info.isLastDay
+            ? `今天是 ${info.m}/${info.lastDayNum}（本月最後一天），系統已彙整所有區塊的錯題，快來一次清零吧！`
+            : `已為你開啟 ${info.y} 年 ${info.m} 月錯題總複習（共 ${count} 題），隨時可作答檢驗吸收度。`;
+        } else {
+          eomBanner.classList.add("hidden");
+        }
+      }
+    }
+
+    function autoGenerateNextLessonForTrack(trackId, completedLesson) {
+      if (state.generatedNextFor[completedLesson.id]) {
+        return WEEKLY_LESSONS.find(l => l.id === state.generatedNextFor[completedLesson.id]) || null;
+      }
+      const track = TRACKS.find(t => t.id === trackId);
+      if (!track) return null;
+
+      const existingIds = new Set(track.lessons.map(l => l.id));
+      const nextRoundNum = track.lessons.length + 1;
+      let newLesson = null;
+
+      if (Array.isArray(track.autoPool)) {
+        const candidate = track.autoPool.find(item => !existingIds.has(item.id));
+        if (candidate) {
+          newLesson = JSON.parse(JSON.stringify(candidate));
+          newLesson.isAutoGenerated = true;
+        }
+      }
+
+      if (!newLesson && track.lessons.length > 0) {
+        const baseTemplate = track.lessons[(nextRoundNum - 1) % track.lessons.length];
+        const cloned = JSON.parse(JSON.stringify(baseTemplate));
+        const newId = `${track.id}-auto-r${nextRoundNum}`;
+        const topicNum = (Number(baseTemplate.topicIndex) || nextRoundNum) + 1;
+        const isKevinJa = cloned.mode === "kevin_ja";
+        const isKevinEn = cloned.mode === "kevin_en";
+
+        cloned.id = newId;
+        cloned.topicIndex = topicNum;
+        cloned.isAutoGenerated = true;
+        cloned.dayLabel = isKevinJa
+          ? `第 ${nextRoundNum} 回・極簡零基礎日語`
+          : (isKevinEn ? `第 ${nextRoundNum} 回・中高級英語` : `第 ${nextRoundNum} 回・進階變化`);
+        cloned.topicName = `${baseTemplate.topicName}（變化挑戰回）`;
+
+        if (cloned.course && Array.isArray(cloned.course.quiz)) {
+          cloned.course.quiz = cloned.course.quiz.map((q) => {
+            if (q.retest) {
+              return {
+                type: q.retest.type || q.type,
+                listen_en: q.retest.listen_en || q.listen_en,
+                question_zh: q.retest.question_zh || q.question_zh,
+                question: q.retest.question || q.question,
+                options: q.retest.options || q.options,
+                answer: q.retest.answer || q.answer,
+                explain_zh: q.retest.explain_zh || q.explain_zh,
+                review_zh: q.review_zh || q.explain_zh,
+                retest: {
+                  type: q.type,
+                  listen_en: q.listen_en,
+                  question_zh: q.question_zh,
+                  question: q.question,
+                  options: q.options,
+                  answer: q.answer,
+                  explain_zh: q.explain_zh
+                }
+              };
+            }
+            return q;
+          });
+        }
+        newLesson = cloned;
+      }
+
+      if (newLesson) {
+        track.lessons.push(newLesson);
+        if (!Array.isArray(state.generatedLessonsByTrack[track.id])) {
+          state.generatedLessonsByTrack[track.id] = [];
+        }
+        state.generatedLessonsByTrack[track.id].push(newLesson);
+        state.generatedNextFor[completedLesson.id] = newLesson.id;
+        WEEKLY_LESSONS = track.lessons;
+        saveState();
+        showToast(`✨ 完成測驗！已自動生成新單元「${newLesson.dayLabel}」`);
+      }
+      return newLesson;
+    }
+
+    function renderMonthlyReviewModal() {
+      const info = getMonthInfo();
+      const allList = getCurrentMonthWrongList();
+      const filterTid = state.monthlyFilterTrackId || "all";
+      const ansMap = state.monthlyReviewAnswers[info.monthKey] || {};
+      const isUnlocked = info.isLastDay || !!state.monthlyReviewUnlocked[info.monthKey];
+
+      const titleEl = document.getElementById("monthly-modal-title");
+      if (titleEl) titleEl.textContent = `📅 ${info.y} 年 ${info.m} 月錯題總複習（分區塊編排）`;
+
+      const pillEl = document.getElementById("monthly-modal-status-pill");
+      if (pillEl) {
+        if (info.isLastDay) {
+          pillEl.textContent = "🎉 今日為月底・已自動生成";
+          pillEl.className = "px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-emerald-100 text-emerald-800";
+        } else if (isUnlocked) {
+          pillEl.textContent = "✨ 已提前開啟總複習";
+          pillEl.className = "px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-indigo-100 text-indigo-800";
+        } else {
+          pillEl.textContent = `距離 ${info.m}/${info.lastDayNum} 自動生成還有 ${info.daysLeft} 天`;
+          pillEl.className = "px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-amber-100 text-amber-800";
+        }
+      }
+
+      const cdEl = document.getElementById("monthly-countdown-text");
+      if (cdEl) {
+        cdEl.textContent = info.isLastDay
+          ? `🏆 今天就是 ${info.m}/${info.lastDayNum}（本月最後一天），系統已依不同區塊自動編排本月錯題總複習！`
+          : `本月已自動記住 ${allList.length} 題錯題（將於 ${info.y}/${info.m}/${info.lastDayNum} 依不同區塊自動生成總複習）`;
+      }
+
+      const answeredCorrect = allList.filter(it => ansMap[it.uid] && ansMap[it.uid].correct).length;
+      const progEl = document.getElementById("monthly-progress-text");
+      if (progEl) {
+        progEl.textContent = allList.length > 0
+          ? `全部區塊總複習答對進度：${answeredCorrect} / ${allList.length} 題（即使舊單元已移除，錯題仍完整保留）`
+          : "目前本月還沒有任何錯題紀錄，繼續保持！只要在任何區塊答錯題目，系統就會依區塊自動收錄在這裡。";
+      }
+
+      const tabsEl = document.getElementById("monthly-track-tabs");
+      if (tabsEl) {
+        tabsEl.innerHTML = "";
+        const tabDefs = [{ id: "all", name: "全部區塊（分區編排）", count: allList.length }].concat(
+          TRACKS.map(t => ({ id: t.id, name: t.name, count: allList.filter(x => x.trackId === t.id).length }))
+        );
+        tabDefs.forEach(td => {
+          const active = td.id === filterTid;
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold border transition ${
+            active ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50"
+          }`;
+          b.innerHTML = `<span>${td.name}</span><span class="px-1.5 py-0.5 rounded-full text-[10px] ${active ? "bg-amber-500 text-white" : "bg-slate-100 text-slate-600"}">${td.count}</span>`;
+          b.addEventListener("click", () => {
+            state.monthlyFilterTrackId = td.id;
+            renderMonthlyReviewModal();
+          });
+          tabsEl.appendChild(b);
+        });
+      }
+
+      const listEl = document.getElementById("monthly-review-list");
+      if (!listEl) return;
+      listEl.innerHTML = "";
+
+      const filteredAll = filterTid === "all" ? allList : allList.filter(item => item.trackId === filterTid);
+      if (filteredAll.length === 0) {
+        listEl.innerHTML = `
+          <div class="rounded-2xl border-2 border-dashed border-slate-200 p-8 text-center space-y-2">
+            <div class="text-3xl">🌟</div>
+            <div class="font-extrabold text-slate-800">目前此區塊沒有待複習的錯題</div>
+            <p class="text-xs text-slate-500">無論在「國一基礎 A2」、「《Refugee》」還是「Kevin英日語」答錯任何題目，系統都會依不同區塊分別收錄，並於每月最後一天自動生成分區總複習。</p>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      if (!isUnlocked) {
+        const notice = document.createElement("div");
+        notice.className = "rounded-xl bg-amber-50 border border-amber-200 p-3.5 text-xs text-amber-900 font-medium";
+        notice.innerHTML = `📌 <b>分區塊錯題記憶庫</b>：以下共 ${filteredAll.length} 題已依所屬教學區塊分類記住，將於 <b>${info.m}/${info.lastDayNum}</b> 自動轉為分區互動總複習卷。若想現在先練習，請點上方「<b>立即生成／開始總複習</b>」！`;
+        listEl.appendChild(notice);
+      }
+
+      // Build ordered block groups so Monthly Review is ALWAYS organized by teaching block
+      const blockStyles = [
+        { icon: "📘", headerBg: "bg-indigo-50 border-indigo-200 text-indigo-950", badge: "bg-indigo-600 text-white" },
+        { icon: "📙", headerBg: "bg-amber-50 border-amber-200 text-amber-950", badge: "bg-amber-600 text-white" },
+        { icon: "📗", headerBg: "bg-emerald-50 border-emerald-200 text-emerald-950", badge: "bg-emerald-600 text-white" }
+      ];
+
+      const groups = [];
+      const targetTracks = filterTid === "all" ? TRACKS : TRACKS.filter(t => t.id === filterTid);
+      targetTracks.forEach((t, tIdx) => {
+        const items = allList.filter(x => x.trackId === t.id);
+        if (items.length > 0) {
+          groups.push({ trackId: t.id, trackName: t.name, items, style: blockStyles[tIdx % blockStyles.length] });
+        }
+      });
+      // Fallback for any legacy track ID not in current TRACKS
+      const knownIds = new Set(TRACKS.map(t => t.id));
+      const orphanItems = filteredAll.filter(x => !knownIds.has(x.trackId));
+      if (orphanItems.length > 0) {
+        groups.push({ trackId: "other", trackName: "其他區塊錯題", items: orphanItems, style: blockStyles[0] });
+      }
+
+      let globalListenCounter = 0;
+
+      groups.forEach((grp, gIdx) => {
+        const grpCorrect = grp.items.filter(it => ansMap[it.uid] && ansMap[it.uid].correct).length;
+        const sectionWrap = document.createElement("div");
+        sectionWrap.className = "rounded-2xl border border-slate-200 overflow-hidden bg-slate-50/40";
+
+        const sectionHeader = document.createElement("div");
+        sectionHeader.className = `px-4 py-3 border-b flex flex-wrap items-center justify-between gap-2 ${grp.style.headerBg}`;
+        sectionHeader.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="text-lg">${grp.style.icon}</span>
+            <span class="font-black text-sm sm:text-base">區塊 ${gIdx + 1}：${grp.trackName}</span>
+          </div>
+          <div class="flex items-center gap-2 text-xs font-extrabold">
+            <span class="px-2.5 py-0.5 rounded-full ${grp.style.badge}">本區錯題 ${grp.items.length} 題</span>
+            ${isUnlocked ? `<span class="px-2.5 py-0.5 rounded-full bg-white/90 text-slate-700 border border-slate-200">答對 ${grpCorrect} / ${grp.items.length}</span>` : ""}
+          </div>
+        `;
+        sectionWrap.appendChild(sectionHeader);
+
+        const cardsWrap = document.createElement("div");
+        cardsWrap.className = "p-3.5 space-y-3";
+
+        grp.items.forEach((item, idx) => {
+          const q = item.q;
+          const ans = ansMap[item.uid];
+          const listenKey = `mr-${globalListenCounter++}`;
+          const card = document.createElement("div");
+          card.className = "rounded-xl border border-slate-200 bg-white p-4 space-y-3 shadow-sm";
+
+          const header = `
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[11px] font-bold">第 ${idx + 1} 題</span>
+                <span class="text-xs text-slate-500 font-semibold">${item.lessonTitle}</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 text-[11px] font-extrabold">本月答錯 ${item.wrongCount || 1} 次</span>
+            </div>
+          `;
+
+          if (!isUnlocked) {
+            card.innerHTML = header + `
+              <div class="text-sm font-bold text-slate-800">${q.type === "listening" ? "🎧 聽力題：" + (q.question_zh || "聽音檔選答案") : (q.question || q.question_zh || "")}</div>
+              <div class="text-xs text-amber-800 bg-amber-50/70 rounded-lg px-3 py-2">💡 重點提示：${q.review_zh || q.explain_zh || ""}</div>
+            `;
+            cardsWrap.appendChild(card);
+            return;
+          }
+
+          let bodyHtml = header;
+          if (q.type === "listening" && q.listen_en) {
+            bodyHtml += `
+              <div class="flex flex-wrap items-center gap-2">
+                <button type="button" data-mr-listen="${listenKey}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold hover:bg-indigo-700 transition">
+                  🔊 聽發音（慢速）
+                </button>
+                <span class="text-sm font-bold text-slate-800">${q.question_zh || "請聽音檔選出正確意思："}</span>
+              </div>
+            `;
+          } else {
+            bodyHtml += `<div class="text-sm font-bold text-slate-900">${q.question || q.question_zh || ""}</div>`;
+          }
+
+          if (q.type === "fill") {
+            bodyHtml += `
+              <div class="flex items-center gap-2">
+                <input type="text" data-mr-input="${item.uid}" value="${ans ? ans.picked : ""}" ${ans ? "disabled" : ""} placeholder="輸入英文單字..." class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-indigo-400">
+                <button type="button" data-mr-submit-fill="${item.uid}" ${ans ? "disabled" : ""} class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-extrabold hover:bg-indigo-700 disabled:opacity-50 transition">送出</button>
+              </div>
+            `;
+          } else if (Array.isArray(q.options)) {
+            bodyHtml += `<div class="grid grid-cols-1 gap-2">`;
+            q.options.forEach(opt => {
+              const letter = opt.trim().charAt(0).toUpperCase();
+              let cls = "text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm font-bold transition ";
+              if (!ans) {
+                cls += "border-slate-200 bg-slate-50/70 hover:border-indigo-400 hover:bg-indigo-50 text-slate-800";
+              } else if (letter === q.answer) {
+                cls += "border-emerald-400 bg-emerald-50 text-emerald-900";
+              } else if (letter === ans.picked && !ans.correct) {
+                cls += "border-rose-400 bg-rose-50 text-rose-900";
+              } else {
+                cls += "border-slate-100 bg-slate-50 text-slate-400";
+              }
+              bodyHtml += `<button type="button" data-mr-opt="${item.uid}" data-letter="${letter}" ${ans ? "disabled" : ""} class="${cls}">${opt}</button>`;
+            });
+            bodyHtml += `</div>`;
+          }
+
+          if (ans) {
+            bodyHtml += `
+              <div class="rounded-xl p-3 text-xs font-medium ${ans.correct ? "bg-emerald-50 text-emerald-900 border border-emerald-200" : "bg-rose-50 text-rose-900 border border-rose-200"}">
+                <div class="font-extrabold mb-0.5">${ans.correct ? "✅ 複習答對了！成功克服這題！" : `❌ 再記一下！正確答案是：${q.answer}`}</div>
+                <div>${q.explain_zh || ""} ${q.review_zh ? "｜💡 " + q.review_zh : ""}</div>
+              </div>
+            `;
+          }
+
+          card.innerHTML = bodyHtml;
+
+          const listenBtn = card.querySelector(`[data-mr-listen="${listenKey}"]`);
+          if (listenBtn && q.listen_en) {
+            listenBtn.addEventListener("click", () => speakText(q.listen_en, "en-US", 0.78, listenBtn));
+          }
+
+          card.querySelectorAll(`[data-mr-opt="${item.uid}"]`).forEach(btn => {
+            btn.addEventListener("click", () => {
+              const picked = btn.getAttribute("data-letter");
+              if (!state.monthlyReviewAnswers[info.monthKey]) state.monthlyReviewAnswers[info.monthKey] = {};
+              state.monthlyReviewAnswers[info.monthKey][item.uid] = { picked, correct: picked === q.answer };
+              saveState();
+              renderMonthlyReviewModal();
+            });
+          });
+
+          const fillBtn = card.querySelector(`[data-mr-submit-fill="${item.uid}"]`);
+          const fillInput = card.querySelector(`[data-mr-input="${item.uid}"]`);
+          if (fillBtn && fillInput) {
+            fillBtn.addEventListener("click", () => {
+              const raw = fillInput.value.trim();
+              if (!raw) return;
+              const isCorrect = raw.toLowerCase() === String(q.answer).trim().toLowerCase();
+              if (!state.monthlyReviewAnswers[info.monthKey]) state.monthlyReviewAnswers[info.monthKey] = {};
+              state.monthlyReviewAnswers[info.monthKey][item.uid] = { picked: raw, correct: isCorrect };
+              saveState();
+              renderMonthlyReviewModal();
+            });
+          }
+
+          cardsWrap.appendChild(card);
+        });
+
+        sectionWrap.appendChild(cardsWrap);
+        listEl.appendChild(sectionWrap);
+      });
+
+      lucide.createIcons();
+    }
+
     function submitQuizAnswer(lesson, qIdx, picked, correct) {
       if (!state.quizAnswers[lesson.id]) state.quizAnswers[lesson.id] = {};
       if (state.quizAnswers[lesson.id][qIdx]) return; // Prevent double counting
@@ -1296,6 +2014,9 @@
       const q = lesson.course.quiz[qIdx];
       state.quizAnswers[lesson.id][qIdx] = { picked, correct };
       recordTypeStat(q.type, correct);
+      if (!correct) {
+        recordMonthlyWrongQuestion(lesson, qIdx, q);
+      }
 
       const answers = state.quizAnswers[lesson.id];
       const answeredCount = Object.keys(answers).length;
@@ -1306,7 +2027,7 @@
         saveState();
       }
 
-      // Prepare wrongIndices when all 6 questions are answered
+      // Prepare wrongIndices AND auto-generate next lesson when all questions are answered!
       const totalQ = lesson.course.quiz.length;
       if (answeredCount === totalQ) {
         const rs = ensureRetestState(lesson.id);
@@ -1315,6 +2036,7 @@
             .map((_, i) => i)
             .filter(i => answers[i] && !answers[i].correct);
         }
+        autoGenerateNextLessonForTrack(ACTIVE_TRACK_ID, lesson);
       }
 
       renderTopSelector();
@@ -1337,11 +2059,21 @@
 
       const banner = document.getElementById("quiz-complete-banner");
       const retestWrap = document.getElementById("retest-trigger-wrap");
+      const nextGenWrap = document.getElementById("next-gen-trigger-wrap");
+      const nextGenLabel = document.getElementById("btn-goto-generated-label");
       const rs = ensureRetestState(lesson.id);
 
       const totalQ = lesson.course.quiz.length;
       if (answeredCount === totalQ) {
         banner.classList.remove("hidden");
+        const genId = state.generatedNextFor[lesson.id];
+        const genLesson = genId ? WEEKLY_LESSONS.find(l => l.id === genId) : null;
+        if (nextGenWrap && genLesson) {
+          nextGenWrap.classList.remove("hidden");
+          if (nextGenLabel) nextGenLabel.textContent = `✨ 移除已完成單元並切換至「${genLesson.dayLabel}」（保留錯題）→`;
+        } else if (nextGenWrap) {
+          nextGenWrap.classList.add("hidden");
+        }
         const wrongCount = qLen - score;
         if (score === qLen) {
           banner.className = "rounded-2xl p-5 border border-emerald-200 bg-emerald-50 text-emerald-900 text-center space-y-1.5";
@@ -1367,6 +2099,7 @@
       } else {
         banner.classList.add("hidden");
         retestWrap.classList.add("hidden");
+        if (nextGenWrap) nextGenWrap.classList.add("hidden");
       }
     }
 
@@ -1683,6 +2416,7 @@
       renderVideoSection(lesson);
       renderVocabSection(lesson);
       renderJapaneseSection(lesson);
+      renderGrammarSection(lesson);
       renderDialogueSection(lesson);
       renderQuizSection(lesson);
       lucide.createIcons();
@@ -1821,6 +2555,130 @@
           renderErrorAnalyticsStrip();
           renderErrorReportModal(tid);
           showToast("已清除此專案的錯題統計紀錄。");
+        });
+      }
+
+
+      // Helper: remove a completed lesson from its track while preserving ALL wrong-question records
+      function removeCompletedLessonAndSwitch(completedId, targetId) {
+        const track = TRACKS.find(t => t.id === ACTIVE_TRACK_ID);
+        if (!track) return;
+        state.removedLessonIds[completedId] = true;
+        track.lessons = track.lessons.filter(l => l.id !== completedId);
+        if (Array.isArray(state.generatedLessonsByTrack[track.id])) {
+          state.generatedLessonsByTrack[track.id] = state.generatedLessonsByTrack[track.id].filter(l => l.id !== completedId);
+        }
+        WEEKLY_LESSONS = track.lessons;
+        state.activeLessonId = (targetId && WEEKLY_LESSONS.some(l => l.id === targetId))
+          ? targetId
+          : (WEEKLY_LESSONS[0] ? WEEKLY_LESSONS[0].id : "");
+        saveState();
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        showToast("已移除完成單元並切換至新內容（所有錯題紀錄皆已保留）");
+      }
+
+      // Go to newly auto-generated lesson button (removes completed lesson, keeps wrong records)
+      const gotoGenBtn = document.getElementById("btn-goto-generated-lesson");
+      if (gotoGenBtn) {
+        gotoGenBtn.addEventListener("click", () => {
+          const cur = getActiveLesson();
+          if (!cur) return;
+          const genId = state.generatedNextFor[cur.id];
+          if (genId && WEEKLY_LESSONS.some(l => l.id === genId)) {
+            removeCompletedLessonAndSwitch(cur.id, genId);
+          }
+        });
+      }
+
+      // Sweep all answered lessons in current track & replace with fresh ones (preserving wrong records)
+      const sweepAnsweredBtn = document.getElementById("btn-sweep-answered");
+      if (sweepAnsweredBtn) {
+        sweepAnsweredBtn.addEventListener("click", () => {
+          const track = TRACKS.find(t => t.id === ACTIVE_TRACK_ID);
+          if (!track) return;
+          const answeredList = track.lessons.filter(l => {
+            const ans = state.quizAnswers[l.id];
+            return (ans && Object.keys(ans).length >= l.course.quiz.length) || (state.bestScores[l.id] || 0) > 0;
+          });
+          if (answeredList.length === 0) return;
+          let lastGeneratedId = "";
+          answeredList.forEach(l => {
+            const gen = autoGenerateNextLessonForTrack(track.id, l);
+            if (gen) lastGeneratedId = gen.id;
+            state.removedLessonIds[l.id] = true;
+          });
+          track.lessons = track.lessons.filter(l => !state.removedLessonIds[l.id]);
+          if (Array.isArray(state.generatedLessonsByTrack[track.id])) {
+            state.generatedLessonsByTrack[track.id] = state.generatedLessonsByTrack[track.id].filter(l => !state.removedLessonIds[l.id]);
+          }
+          WEEKLY_LESSONS = track.lessons;
+          state.activeLessonId = (lastGeneratedId && WEEKLY_LESSONS.some(l => l.id === lastGeneratedId))
+            ? lastGeneratedId
+            : (WEEKLY_LESSONS[0] ? WEEKLY_LESSONS[0].id : "");
+          saveState();
+          renderAll();
+          showToast(`已移除 ${answeredList.length} 個已作答單元並換上新內容（所有錯題紀錄皆已保留）`);
+        });
+      }
+
+      // Monthly Wrong-Answer Review Modal
+      const openMonthlyReview = () => {
+        renderMonthlyReviewModal();
+        document.getElementById("modal-monthly-review").classList.remove("hidden");
+      };
+      const btnMonthly = document.getElementById("btn-monthly-review");
+      if (btnMonthly) btnMonthly.addEventListener("click", openMonthlyReview);
+      const btnEomBanner = document.getElementById("btn-open-eom-banner");
+      if (btnEomBanner) btnEomBanner.addEventListener("click", openMonthlyReview);
+      const closeMonthly = document.getElementById("close-monthly-review");
+      if (closeMonthly) {
+        closeMonthly.addEventListener("click", () => {
+          document.getElementById("modal-monthly-review").classList.add("hidden");
+        });
+      }
+      const modalMonthly = document.getElementById("modal-monthly-review");
+      if (modalMonthly) {
+        modalMonthly.addEventListener("click", (e) => {
+          if (e.target.id === "modal-monthly-review") e.currentTarget.classList.add("hidden");
+        });
+      }
+      const btnSimEom = document.getElementById("btn-simulate-eom");
+      if (btnSimEom) {
+        btnSimEom.addEventListener("click", () => {
+          const info = getMonthInfo();
+          if (getCurrentMonthWrongList().length === 0) {
+            showToast("本月目前還沒有錯題，先做測驗答錯幾題就會自動記錄喔！");
+            return;
+          }
+          state.monthlyReviewUnlocked[info.monthKey] = true;
+          saveState();
+          updateMonthlyStatusUI();
+          renderMonthlyReviewModal();
+          showToast(`✨ 已生成 ${info.y} 年 ${info.m} 月錯題總複習！`);
+        });
+      }
+      const btnResetMonthly = document.getElementById("btn-reset-monthly-answers");
+      if (btnResetMonthly) {
+        btnResetMonthly.addEventListener("click", () => {
+          const info = getMonthInfo();
+          state.monthlyReviewAnswers[info.monthKey] = {};
+          saveState();
+          renderMonthlyReviewModal();
+          showToast("已重設本月總複習作答紀錄。");
+        });
+      }
+      const btnClearMonthly = document.getElementById("btn-clear-monthly-bank");
+      if (btnClearMonthly) {
+        btnClearMonthly.addEventListener("click", () => {
+          const info = getMonthInfo();
+          state.monthlyWrongBank[info.monthKey] = [];
+          state.monthlyReviewAnswers[info.monthKey] = {};
+          state.monthlyReviewUnlocked[info.monthKey] = false;
+          saveState();
+          updateMonthlyStatusUI();
+          renderMonthlyReviewModal();
+          showToast("已清空本月錯題庫。");
         });
       }
 

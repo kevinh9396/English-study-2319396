@@ -192,6 +192,11 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
     }
 
 
+def is_last_day_of_month(dt: datetime.datetime) -> bool:
+    tomorrow = dt + datetime.timedelta(days=1)
+    return tomorrow.day == 1
+
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
@@ -207,50 +212,58 @@ def main():
             existing = json.load(f)
 
     now_tw = get_taipei_now()
-    iso_week = now_tw.isocalendar()[1]
+    event_name = os.environ.get("EVENT_NAME", "workflow_dispatch").strip()
+    target_track = os.environ.get("TARGET_TRACK", "all").strip()
     date_label = now_tw.strftime("%Y-%m-%d")
+    iso_week = now_tw.isocalendar()[1]
+
+    # 如果是定時觸發（每月 28-31 號），僅在該月最後一天執行月度標記更新
+    if event_name == "schedule" and not is_last_day_of_month(now_tw):
+        print(f"Today ({date_label}) is not the last day of the month. Skipping scheduled run.")
+        return
+
     topics_12 = cfg["topics_12"]
-    base_topic = iso_week % 12
-
-    update_mode = os.environ.get("UPDATE_MODE", "single").strip().lower()
-    weekday = now_tw.weekday()
-    if update_mode == "all":
-        slots_to_update = [0, 1, 2]
-    else:
-        # 週日(6)→slot 0、週三(2)→slot 1、週六(5)→slot 2
-        slots_to_update = [0 if weekday in (6, 0, 1) else (1 if weekday in (2, 3) else 2)]
-
     client = genai.Client(api_key=api_key)
     existing_tracks = {t["id"]: t for t in existing.get("tracks", [])}
     out_tracks = []
 
     for track in cfg["tracks"]:
         tid = track["id"]
-        prev_lessons = existing_tracks.get(tid, {}).get("lessons", [])
-        lessons_by_slot = {i: prev_lessons[i] for i in range(min(3, len(prev_lessons)))}
+        prev_track = existing_tracks.get(tid, {})
+        prev_lessons = list(prev_track.get("lessons", []))
+        prev_pool = list(prev_track.get("autoPool", []))
 
-        day_code = {6: "sun", 0: "mon", 1: "tue", 2: "wed", 3: "thu", 4: "fri", 5: "sat"}[weekday]
-        allowed_days = track.get("update_days", ["sun", "wed", "sat"])
-        if track.get("enabled") and (update_mode == "all" or day_code in allowed_days):
-            for slot_idx in slots_to_update:
-                t_idx = (base_topic + slot_idx) % 12
-                t_name = topics_12[t_idx]
-                print(f"[{tid}] Updating slot {slot_idx + 1}: #{t_idx} {t_name}")
-                new_lesson = build_lesson_for_slot(client, slot_idx, t_idx, t_name, track)
-                if new_lesson:
-                    lessons_by_slot[slot_idx] = new_lesson
+        should_gen = (
+            event_name != "schedule"
+            and track.get("enabled", True)
+            and (target_track == "all" or target_track == tid)
+        )
 
-        ordered_lessons = [lessons_by_slot[i] for i in sorted(lessons_by_slot.keys())]
+        if should_gen:
+            next_num = len(prev_lessons) + len(prev_pool) + 1
+            t_idx = next_num % len(topics_12)
+            t_name = topics_12[t_idx]
+            print(f"[{tid}] On-demand generating next unit #{next_num}: {t_name}")
+            new_lesson = build_lesson_for_slot(client, (next_num - 1) % 3, t_idx, t_name, track)
+            if new_lesson:
+                new_lesson["id"] = f"{tid}-gen-{next_num}"
+                new_lesson["dayLabel"] = f"第 {next_num} 回"
+                prev_pool.append(new_lesson)
+
         out_tracks.append({
             "id": tid,
             "name": track["name"],
             "badge": track["badge"],
             "description": track.get("description", ""),
-            "lessons": ordered_lessons,
+            "lessons": prev_lessons,
+            "autoPool": prev_pool,
         })
 
     final_payload = {
         "passcode": cfg.get("passcode", "2026"),
+        "generationMode": "on_quiz_complete",
+        "dateRestricted": False,
+        "monthlyReviewRule": "last_day_of_month",
         "isoWeek": iso_week,
         "dateLabel": date_label,
         "tracks": out_tracks,
@@ -258,7 +271,7 @@ def main():
     with open("lessons.json", "w", encoding="utf-8") as f:
         json.dump(final_payload, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"Done! Updated lessons.json for ISO week {iso_week} ({date_label}).")
+    print(f"Done! Updated lessons.json ({date_label}).")
 
 
 if __name__ == "__main__":

@@ -19,8 +19,8 @@
       "id": "a2-junior",
       "enabled": true,
       "name": "國一基礎 A2 動畫班",
-      "badge": "A2 基礎",
-      "description": "適合台灣國一、基礎起步，每週三支 10 分鐘內 A2 動畫故事與互動測驗。",
+      "badge": "A2 基礎・測驗後自動更新",
+      "description": "台灣國一進階 A2 動畫故事，完成該次測驗立刻自動生成新單元，不受日期限制。",
       "cefr_target": "A2",
       "max_duration_min": 10,
       "student_profile": "台灣國一進階（GEPT 初級核心單字），單字挑選略具挑戰性的影片實用字，例句仍維持 3-6 字現在式",
@@ -33,18 +33,15 @@
       ],
       "include_japanese": true,
       "japanese_rule": "3 個幼兒園～國小一年級程度、2–3 個平假名的超基本詞",
-      "update_days": [
-        "sun",
-        "wed",
-        "sat"
-      ]
+      "date_restricted": false,
+      "trigger": "on_quiz_complete"
     },
     {
       "id": "b1-next",
       "enabled": false,
       "name": "《Refugee》英文小說導讀",
-      "badge": "B1 進階・週日/三更新",
-      "description": "Alan Gratz 暢銷歷史小說《Refugee（逃難者）》三主角章節導讀（手動維護，不覆蓋）。",
+      "badge": "B1+ 進階・測驗後自動更新",
+      "description": "《Refugee》英文小說導讀（純英文單字＋聽力強化），完成測驗立即解鎖新章節。",
       "cefr_target": "B1+",
       "max_duration_min": 12,
       "student_profile": "台灣國中進階／高中先修（B1+ 至 B2 學術與文學單字），如 persecution, sanctuary, resilience, treacherous",
@@ -53,13 +50,40 @@
       "preferred_channels": [],
       "include_japanese": false,
       "japanese_rule": "3 個常見日常生活平假名詞彙",
-      "update_days": [
-        "sun",
-        "wed"
-      ],
       "vocab_count": 8,
       "dialogue_lines": 6,
-      "listening_quiz_count": 4
+      "listening_quiz_count": 4,
+      "date_restricted": false,
+      "trigger": "on_quiz_complete"
+    },
+    {
+      "id": "kevin-en-ja",
+      "enabled": true,
+      "name": "Kevin英日語",
+      "badge": "英日交替・測驗後自動更新",
+      "description": "10 分鐘中高級英語（簡報／口說／新聞／聖經）× 5 分鐘極簡零基礎日語（旅遊／動漫），完成測驗立刻生成下一回。",
+      "en_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sun"
+      ],
+      "ja_days": [
+        "tue",
+        "thu",
+        "sat"
+      ],
+      "en_profile": "中高級英語（約 10 分鐘手機閱讀，影片約 5 分鐘，主題含商業簡報、日常口說、新聞時事、聖經教學）",
+      "ja_profile": "極簡零基礎日語（5–8 分鐘手機閱讀，影片 2–4 分鐘語速慢，主題含日本旅遊與動漫，2–3 單字、1–2 極短萬用句、1 句白話提醒、1–2 個 50 音圖形記憶、1–2 題簡單測驗）",
+      "date_restricted": false,
+      "trigger": "on_quiz_complete"
     }
-  ]
+  ],
+  "generation_mode": "on_quiz_complete",
+  "date_restricted": false,
+  "monthly_wrong_review": {
+    "enabled": true,
+    "trigger": "last_day_of_month",
+    "description": "系統自動記憶所有專案錯題，並於每個月最後一天自動生成一次本月錯題總複習"
+  }
 }
