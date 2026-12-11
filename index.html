@@ -640,6 +640,31 @@
       { key: "ja_mcq", label: "日語詞意選擇", short: "日語詞意", color: "rose", tip: "搭配 emoji 圖像和慢速日語發音一起記，2–3 個平假名很快就能背起來！" }
     ];
 
+    // =========================================================
+    // Untrusted data sanitizer (cloud sync / localStorage / backup import)
+    // 雲端或備份來的資料會被插進 innerHTML；把可組成 HTML 標籤或跳出屬性的字元換成外觀相近的全形符號
+    // =========================================================
+    function sanitizeUntrustedString(v) {
+      return String(v).replace(/</g, "‹").replace(/>/g, "›").replace(/"/g, "”").replace(/`/g, "ˋ");
+    }
+    function sanitizeUntrusted(v, depth = 0) {
+      if (depth > 12) return null;
+      if (typeof v === "string") return sanitizeUntrustedString(v);
+      if (typeof v === "number") return Number.isFinite(v) ? v : 0;
+      if (typeof v === "boolean" || v === null) return v;
+      if (Array.isArray(v)) return v.map(x => sanitizeUntrusted(x, depth + 1));
+      if (typeof v === "object") {
+        const out = {};
+        Object.keys(v).forEach(k => {
+          if (k === "__proto__" || k === "constructor" || k === "prototype") return;
+          out[sanitizeUntrustedString(k)] = sanitizeUntrusted(v[k], depth + 1);
+        });
+        return out;
+      }
+      return null;
+    }
+    const YT_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+
     const CURRENT_ISO_WEEK = 49; // 2026-12-06 -> ISO Week 49 -> 49 % 12 = 1
 
     // =========================================================
@@ -1032,7 +1057,7 @@
         const endpoint = `${cloudConfig.firebaseDbUrl}/academy_sync/${encodeURIComponent(cloudConfig.roomId)}.json`;
         const res = await fetch(endpoint, { method: "GET", cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const remote = await res.json();
+        const remote = sanitizeUntrusted(await res.json());
         if (remote) {
           mergeRemoteStateIntoLocal(remote);
           try { localStorage.setItem(STORAGE_KEY, JSON.stringify(getPersistablePayload())); } catch (e) {}
@@ -1115,7 +1140,7 @@
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
-          const parsed = JSON.parse(raw);
+          const parsed = sanitizeUntrusted(JSON.parse(raw));
           if (parsed && typeof parsed === "object") {
             state.masteredVocab = parsed.masteredVocab || {};
             state.quizAnswers = parsed.quizAnswers || {};
@@ -1163,7 +1188,7 @@
             const legacyRaw = localStorage.getItem(lKey);
             if (!legacyRaw) continue;
             try {
-              const legacy = JSON.parse(legacyRaw);
+              const legacy = sanitizeUntrusted(JSON.parse(legacyRaw));
               if (!legacy || typeof legacy !== "object") continue;
               let recovered = false;
               if (legacy.errorStatsByTrack && countTotalAttempts(legacy.errorStatsByTrack) > 0) {
@@ -1473,16 +1498,17 @@
       document.getElementById("lesson-day-badge").textContent = `${lesson.dayLabel}｜主題 #${lesson.topicIndex} ${lesson.topicName}`;
       document.getElementById("lesson-cefr-badge").textContent = `CEFR ${lesson.audit.cefr_level}・${lesson.audit.speech_speed === "slow" ? "慢速清晰" : "正常語速"}`;
       document.getElementById("lesson-duration-badge").textContent = `時長 ${lesson.audit.duration_mmss}`;
-      document.getElementById("lesson-funny-badge").textContent = `好笑指數 ${"★".repeat(lesson.audit.funny_score_1to5)}${"☆".repeat(5 - lesson.audit.funny_score_1to5)}`;
+      document.getElementById("lesson-funny-badge").textContent = `好笑指數 ${"★".repeat(Math.min(5, Math.max(0, Math.round(Number(lesson.audit.funny_score_1to5) || 0))))}${"☆".repeat(5 - Math.min(5, Math.max(0, Math.round(Number(lesson.audit.funny_score_1to5) || 0))))}`;
       document.getElementById("lesson-title").textContent = lesson.video.title;
       document.getElementById("lesson-channel").textContent = `頻道：${lesson.video.channel}`;
-      document.getElementById("lesson-yt-link").href = lesson.video.url;
+      const safeVid = YT_ID_RE.test(String(lesson.video.videoId || "")) ? lesson.video.videoId : "";
+      document.getElementById("lesson-yt-link").href = safeVid ? `https://www.youtube.com/watch?v=${safeVid}` : "#";
 
       const iframe = document.getElementById("lesson-yt-iframe");
-      const targetSrc = `https://www.youtube.com/embed/${lesson.video.videoId}`;
-      if (iframe.getAttribute("data-vid") !== lesson.video.videoId) {
+      const targetSrc = safeVid ? `https://www.youtube.com/embed/${safeVid}` : "about:blank";
+      if (iframe.getAttribute("data-vid") !== safeVid) {
         iframe.src = targetSrc;
-        iframe.setAttribute("data-vid", lesson.video.videoId);
+        iframe.setAttribute("data-vid", safeVid);
       }
 
       document.getElementById("watch-task-text").textContent = lesson.course.watch_task_zh;
@@ -3099,7 +3125,7 @@
           const reader = new FileReader();
           reader.onload = () => {
             try {
-              const imported = JSON.parse(String(reader.result || "{}"));
+              const imported = sanitizeUntrusted(JSON.parse(String(reader.result || "{}")));
               if (imported.errorStatsByTrack) state.errorStatsByTrack = imported.errorStatsByTrack;
               if (imported.monthlyWrongBank) state.monthlyWrongBank = imported.monthlyWrongBank;
               if (imported.monthlyReviewAnswers) state.monthlyReviewAnswers = imported.monthlyReviewAnswers;
