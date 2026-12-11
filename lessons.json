@@ -9,8 +9,8 @@
     {
       "id": "a2-junior",
       "name": "國一基礎 A2 動畫班",
-      "badge": "A2 基礎・測驗後自動換新",
-      "description": "台灣國一進階 A2 動畫故事，已清除舊單元並全面換新；完成測驗立刻自動生成新單元並保留錯題。",
+      "badge": "A2 基礎・測驗後自動更新",
+      "description": "台灣國一進階 A2 動畫故事，完成該次測驗立刻自動生成新單元，不受日期限制。",
       "lessons": [
         {
           "id": "a2-new-1",
@@ -1037,14 +1037,277 @@
               }
             ]
           }
+        },
+        {
+          "id": "a2-junior-gen-5",
+          "topicIndex": 5,
+          "dayLabel": "第 5 回",
+          "topicName": "家人與寵物",
+          "emoji": "🐶",
+          "accent": "amber",
+          "video": {
+            "videoId": "bw8IuvRewRQ",
+            "url": "https://www.youtube.com/watch?v=bw8IuvRewRQ",
+            "title": "SLOW ENGLISH | GOOD VS BAD AT THE DINNER TABLE | Jony's Plate Disaster | Easy English Story A2 Level",
+            "channel": "Ana Daily English   "
+          },
+          "audit": {
+            "duration_mmss": "07:01",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "一個小男孩因為常常忘記清理餐桌上的髒盤子而引發了螞蟻危機。在家人溫馨的教導下，他學會了養成飯後隨手清理和洗碗的好習慣。最後，全家人一起享受乾淨整潔的用餐環境。",
+            "key_english_words_heard": [
+              "dirty plate",
+              "ants",
+              "clean",
+              "table",
+              "wash",
+              "habits"
+            ],
+            "sample_lines_heard": [
+              "What is that? It's everywhere!",
+              "Do you understand why this happened?",
+              "A clean table makes breakfast taste twice as good."
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Jony 最後答應每天做什麼來保護家裡？",
+            "funny_point_zh": "Jony 一直忘記收桌子，結果家裡竟然辦起「螞蟻派對」！",
+            "vocab": [
+              {
+                "word": "dirty",
+                "kk": "/ˈdɝ.ti/",
+                "zh": "髒的",
+                "example": "His plate is dirty.",
+                "example_zh": "他的盤子是髒的。"
+              },
+              {
+                "word": "clean",
+                "kk": "/klin/",
+                "zh": "乾淨的",
+                "example": "The table is clean.",
+                "example_zh": "桌子是乾淨的。"
+              },
+              {
+                "word": "bug",
+                "kk": "/bʌɡ/",
+                "zh": "蟲子",
+                "example": "Bugs love food.",
+                "example_zh": "蟲子喜歡食物。"
+              },
+              {
+                "word": "mess",
+                "kk": "/mɛs/",
+                "zh": "凌亂",
+                "example": "Make a mess.",
+                "example_zh": "弄得一團亂。"
+              },
+              {
+                "word": "habit",
+                "kk": "/ˈhæb.ɪt/",
+                "zh": "習慣",
+                "example": "Clean habits help.",
+                "example_zh": "整潔習慣有幫助。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "あり",
+                "romaji": "ari",
+                "zh": "螞蟻",
+                "emoji": "🐜"
+              },
+              {
+                "kana": "いぬ",
+                "romaji": "inu",
+                "zh": "狗",
+                "emoji": "🐶"
+              },
+              {
+                "kana": "ねこ",
+                "romaji": "neko",
+                "zh": "貓",
+                "emoji": "🐱"
+              }
+            ],
+            "pattern": {
+              "en": "Keep the table clean.",
+              "zh": "保持桌子乾淨。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Mom",
+                "en": "Wipe the table.",
+                "zh": "擦桌子。"
+              },
+              {
+                "speaker": "Jony",
+                "en": "I wash the plate.",
+                "zh": "我洗盤子。"
+              },
+              {
+                "speaker": "Dad",
+                "en": "Good habits protect us.",
+                "zh": "好習慣保護我們。"
+              },
+              {
+                "speaker": "Lily",
+                "en": "Wash your hands.",
+                "zh": "洗你的手。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Keep the room clean.",
+                "question_zh": "聽力測驗：請選出聽到的正確中文意思。",
+                "options": [
+                  "A. 保持房間乾淨。",
+                  "B. 保持房間安靜。",
+                  "C. 房間很髒。"
+                ],
+                "answer": "A",
+                "explain_zh": "Keep 代表保持，room 是房間，clean 是乾淨。",
+                "review_zh": "複習：Keep 代表保持狀態。",
+                "retest": {
+                  "listen_en": "Keep the kitchen clean.",
+                  "question_zh": "聽力測驗：請選出聽到的正確中文意思。",
+                  "options": [
+                    "A. 廚房很髒。",
+                    "B. 保持廚房乾淨。",
+                    "C. 打掃客廳。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "kitchen 是廚房，clean 是乾淨。",
+                  "review_zh": "複習：Keep + 名詞 + 形容詞 代表保持某狀態。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Bugs love food.",
+                "question_zh": "聽力測驗：這句英文在說什麼？",
+                "options": [
+                  "A. 蟲子喜歡食物。",
+                  "B. 螞蟻討厭糖果。",
+                  "C. 貓咪喜歡魚。"
+                ],
+                "answer": "A",
+                "explain_zh": "bugs 是蟲子，love 是喜歡，food 是食物。",
+                "review_zh": "複習：bug 的複數是 bugs。",
+                "retest": {
+                  "listen_en": "Ants love sugar.",
+                  "question_zh": "聽力測驗：這句英文在說什麼？",
+                  "options": [
+                    "A. 螞蟻喜歡糖。",
+                    "B. 狗喜歡骨頭。",
+                    "C. 貓喜歡水。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "ants 是螞蟻，sugar 是糖。",
+                  "review_zh": "複習：love 表示喜歡。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What does 'dirty' mean?",
+                "options": [
+                  "A. 乾淨的",
+                  "B. 髒的",
+                  "C. 美麗的"
+                ],
+                "answer": "B",
+                "explain_zh": "dirty 的中文意思是髒的。",
+                "review_zh": "複習：dirty 對應相反詞 clean（乾淨的）。",
+                "retest": {
+                  "question": "What does 'clean' mean?",
+                  "options": [
+                    "A. 乾淨的",
+                    "B. 髒的",
+                    "C. 大的"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "clean 的中文意思是乾淨的。",
+                  "review_zh": "複習：clean 形容沒有髒汙。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which word means 習慣?",
+                "options": [
+                  "A. bug",
+                  "B. mess",
+                  "C. habit"
+                ],
+                "answer": "C",
+                "explain_zh": "habit 的中文意思是習慣。",
+                "review_zh": "複習：good habits 代表好習慣。",
+                "retest": {
+                  "question": "Which word means 蟲子?",
+                  "options": [
+                    "A. bug",
+                    "B. plate",
+                    "C. hand"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "bug 的意思是蟲子。",
+                  "review_zh": "複習：bug 也可以指小昆蟲。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Keep the plate c_ean.",
+                "answer": "l",
+                "explain_zh": "拼字練習：clean（乾淨的）中間缺 l。",
+                "review_zh": "複習：clean 的拼法是 c-l-e-a-n。",
+                "retest": {
+                  "question": "The table is d_rty.",
+                  "answer": "i",
+                  "explain_zh": "拼字練習：dirty（髒的）中間缺 i。",
+                  "review_zh": "複習：dirty 的拼法是 d-i-r-t-y。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文的「あり」是什麼意思？",
+                "options": [
+                  "A. 貓",
+                  "B. 狗",
+                  "C. 螞蟻"
+                ],
+                "answer": "C",
+                "explain_zh": "あり（ari）對應中文是螞蟻。",
+                "review_zh": "複習：日文的あり就是影片中的主角螞蟻。",
+                "retest": {
+                  "question": "日文的「いぬ」是什麼意思？",
+                  "options": [
+                    "A. 狗",
+                    "B. 貓",
+                    "C. 鳥"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "いぬ（inu）對應中文是狗。",
+                  "review_zh": "複習：いぬ是常見的動物日文單字。",
+                  "retest": null
+                }
+              }
+            ]
+          }
         }
       ]
     },
     {
       "id": "b1-next",
       "name": "《Refugee》英文小說導讀",
-      "badge": "B1+ 進階・測驗後自動換新",
-      "description": "《Refugee》新章節導讀（已換新為 Mahmoud 篇與三線交會結局篇，純英文單字＋聽力強化），完成測驗自動生成新單元。",
+      "badge": "B1+ 進階・測驗後自動更新",
+      "description": "《Refugee》英文小說導讀（純英文單字＋聽力強化），完成測驗立即解鎖新章節。",
       "lessons": [
         {
           "id": "refugee-new-1",
@@ -1674,8 +1937,8 @@
     {
       "id": "kevin-en-ja",
       "name": "Kevin英日語",
-      "badge": "英日交替・測驗後自動換新",
-      "description": "全新一輪 10 分鐘中高級英語（TED-Ed 簡報／口說）× 5 分鐘極簡零基礎日語（火影動漫／日本旅遊），完成測驗立即換新。",
+      "badge": "英日交替・測驗後自動更新",
+      "description": "10 分鐘中高級英語（簡報／口說／新聞／聖經）× 5 分鐘極簡零基礎日語（旅遊／動漫），完成測驗立刻生成下一回。",
       "lessons": [
         {
           "id": "kevin-new-1-en",
@@ -2641,13 +2904,279 @@
               }
             ]
           }
+        },
+        {
+          "id": "kevin-en-ja-gen-7",
+          "topicIndex": 7,
+          "dayLabel": "第 7 回",
+          "topicName": "魔法與奇幻",
+          "emoji": "✨",
+          "accent": "indigo",
+          "video": {
+            "videoId": "7shi81ljRaQ",
+            "url": "https://www.youtube.com/watch?v=7shi81ljRaQ",
+            "title": "Henry Don't Play With Ants...Then Dad Helps Him 🐜😲 |  English Story A2",
+            "channel": "CA Daily English"
+          },
+          "audit": {
+            "duration_mmss": "30:46",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "這是一個溫馨的家庭故事短片，主要講述父母與三個孩子在日常生活中的互動。影片呈現了孩子們探索世界時遇到的小麻煩，如被螞蟻咬或受傷，以及家人之間互相關心和幫忙的溫馨時刻。最後還穿插了一些萬聖節惡作劇與孩子們學習成長的情節，展現了家庭的美好與歡樂。",
+            "key_english_words_heard": [
+              "picnic",
+              "sandwich",
+              "bread",
+              "ant",
+              "hand",
+              "help",
+              "honey",
+              "cake",
+              "baby",
+              "bottle",
+              "milk",
+              "nappy",
+              "box",
+              "paper",
+              "clock",
+              "alarm",
+              "alien",
+              "captain",
+              "wash",
+              "breakfast",
+              "planet",
+              "bike",
+              "tablet",
+              "dinosaur",
+              "ghost",
+              "toilet"
+            ],
+            "sample_lines_heard": [
+              "Let's put our food here",
+              "Stop that food is ours",
+              "I'll take this small piece"
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡的小男孩吃了什麼早餐？",
+            "funny_point_zh": "爸爸假裝成恐龍，太好笑了！",
+            "vocab": [
+              {
+                "word": "magic",
+                "kk": "/ˈmædʒɪk/",
+                "zh": "魔法",
+                "example": "Magic is fun.",
+                "example_zh": "魔法真好玩。"
+              },
+              {
+                "word": "alien",
+                "kk": "/ˈeɪliən/",
+                "zh": "外星人",
+                "example": "An alien is here.",
+                "example_zh": "一個外星人在這裡。"
+              },
+              {
+                "word": "ghost",
+                "kk": "/ɡoʊst/",
+                "zh": "鬼",
+                "example": "No ghost here.",
+                "example_zh": "這裡沒有鬼。"
+              },
+              {
+                "word": "safe",
+                "kk": "/seɪf/",
+                "zh": "安全的",
+                "example": "You are safe.",
+                "example_zh": "你是安全的。"
+              },
+              {
+                "word": "help",
+                "kk": "/hɛlp/",
+                "zh": "幫忙",
+                "example": "I need help.",
+                "example_zh": "我需要幫忙。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "まほう",
+                "romaji": "ma hou",
+                "zh": "魔法",
+                "emoji": "✨"
+              },
+              {
+                "kana": "ゆうしゃ",
+                "romaji": "yuu sha",
+                "zh": "勇者",
+                "emoji": "🛡️"
+              },
+              {
+                "kana": "ばけもの",
+                "romaji": "bake mono",
+                "zh": "怪物",
+                "emoji": "👾"
+              }
+            ],
+            "pattern": {
+              "en": "Can you help me?",
+              "zh": "你能幫我嗎？"
+            },
+            "dialogue": [
+              {
+                "speaker": "A",
+                "en": "Look at that magic.",
+                "zh": "看那個魔法。"
+              },
+              {
+                "speaker": "B",
+                "en": "Is it an alien?",
+                "zh": "它是外星人嗎？"
+              },
+              {
+                "speaker": "A",
+                "en": "No, it is safe.",
+                "zh": "不，它是安全的。"
+              },
+              {
+                "speaker": "B",
+                "en": "I need help.",
+                "zh": "我需要幫忙。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Magic is fun.",
+                "question_zh": "聽音檔，選出正確的中文意思：",
+                "options": [
+                  "A. 魔法真好玩。",
+                  "B. 外星人來了。",
+                  "C. 這裡沒有鬼。"
+                ],
+                "answer": "A",
+                "explain_zh": "Magic 指魔法，fun 指好玩。",
+                "review_zh": "複習單字 magic (魔法)。",
+                "retest": {
+                  "listen_en": "Magic is here.",
+                  "question_zh": "聽音檔，選出正確的中文意思：",
+                  "options": [
+                    "A. 魔法在這裡。",
+                    "B. 幫忙我。",
+                    "C. 你是安全的。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Magic is here 意指魔法在這裡。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "You are safe.",
+                "question_zh": "聽音檔，選出正確的中文意思：",
+                "options": [
+                  "A. 你是安全的。",
+                  "B. 我需要幫助。",
+                  "C. 它是外星人。"
+                ],
+                "answer": "A",
+                "explain_zh": "Safe 的意思是安全的。",
+                "review_zh": "複習單字 safe (安全的)。",
+                "retest": {
+                  "listen_en": "I am safe.",
+                  "question_zh": "聽音檔，選出正確的中文意思：",
+                  "options": [
+                    "A. 我很安全。",
+                    "B. 這是魔法。",
+                    "C. 尋找外星人。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "I am safe 意指我很安全。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「外星人」的英文單字：",
+                "options": [
+                  "A. ghost",
+                  "B. alien",
+                  "C. magic"
+                ],
+                "answer": "B",
+                "explain_zh": "Alien 是外星人，ghost 是鬼，magic 是魔法。",
+                "review_zh": "複習單字 alien (外星人)。",
+                "retest": {
+                  "question": "選出「鬼」的英文單字：",
+                  "options": [
+                    "A. ghost",
+                    "B. safe",
+                    "C. help"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Ghost 的意思是鬼。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「幫忙」的英文單字：",
+                "options": [
+                  "A. help",
+                  "B. safe",
+                  "C. magic"
+                ],
+                "answer": "A",
+                "explain_zh": "Help 是幫忙。",
+                "review_zh": "複習單字 help (幫忙)。",
+                "retest": {
+                  "question": "選出「魔法」的英文單字：",
+                  "options": [
+                    "A. help",
+                    "B. magic",
+                    "C. alien"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "Magic 的意思是魔法。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空：你是安全（的）。You are s____.",
+                "answer": "safe",
+                "explain_zh": "安全的英文是 safe。",
+                "review_zh": "複習單字 safe。",
+                "retest": {
+                  "question": "中翻英填空：我需要幫忙。I need h____.",
+                  "answer": "help",
+                  "explain_zh": "幫忙的英文是 help。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「まほう」的中文意思是什麼？",
+                "options": [
+                  "A. 魔法",
+                  "B. 勇者",
+                  "C. 怪物"
+                ],
+                "answer": "A",
+                "explain_zh": "まほう (mahou) 的意思是魔法。",
+                "review_zh": "複習日文詞彙 まほう (魔法)。",
+                "retest": {
+                  "question": "日文「ゆうしゃ」的中文意思是什麼？",
+                  "options": [
+                    "A. 魔法",
+                    "B. 勇者",
+                    "C. 怪物"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "ゆうしゃ (yuusha) 的意思是勇者。"
+                }
+              }
+            ]
+          }
         }
       ]
     }
-  ],
-  "cloudSync": {
-    "provider": "firebase_rtdb",
-    "firebaseDbUrl": "",
-    "roomId": "kevin-family"
-  }
+  ]
 }
