@@ -16,7 +16,7 @@ import urllib.request
 from google import genai
 from google.genai import types
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-2.5-flash-lite"  # free tier incl. Google Search grounding (gemini-2.5-flash was retired)
 EXCLUDED_KEYWORDS = ("toddler", "preschool", "nursery", "abc song", "1 hour", "compilation", "full movie")
 DAY_LABELS = ["週日單元", "週三單元", "週六單元"]
 EMOJIS = ["👋", "🏫", "🍱", "🏃", "🧭", "🐶", "🌦️", "✨", "🚀", "😊", "⏰", "🎉"]
