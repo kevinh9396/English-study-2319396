@@ -156,7 +156,9 @@ def audit_video(client, video: dict, track: dict):
     sub = track.get("_kevin_sub")
     if sub == "en":
         ok = (
-            duration_to_minutes(audit.get("duration_mmss", "99:00")) <= float(track.get("en_max_duration_min", 10))
+            float(track.get("en_min_duration_min", 3))
+            <= duration_to_minutes(audit.get("duration_mmss", "99:00"))
+            <= float(track.get("en_max_duration_min", 10))
             and any(lv in str(audit.get("cefr_level", "")).upper() for lv in ("B1", "B2", "C1"))
             and bool(audit.get("suitable_for_13yo"))
         )
@@ -288,14 +290,24 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
     candidates = search_candidates(client, topic_name, track)
     chosen_video = None
     chosen_audit = None
+    length_ok = []
     for cand in candidates:
         try:
             ok, audit = audit_video(client, cand, track)
             if ok:
                 chosen_video, chosen_audit = cand, audit
                 break
+            if track.get("_kevin_sub") == "en":
+                mins = duration_to_minutes(audit.get("duration_mmss", "99:00"))
+                if float(track.get("en_min_duration_min", 3)) <= mins <= float(track.get("en_max_duration_min", 10)):
+                    length_ok.append((cand, audit))
         except Exception as e:
             print(f"Audit skip {cand['videoId']}: {e}")
+    if not chosen_video and length_ok:
+        chosen_video, chosen_audit = length_ok[0]
+    if not chosen_video and track.get("_kevin_sub") == "en":
+        print("No Kevin EN candidate met the length rule; skipping this round.")
+        return None
     if not chosen_video and candidates:
         chosen_video = candidates[0]
         _, chosen_audit = audit_video(client, chosen_video, track)
