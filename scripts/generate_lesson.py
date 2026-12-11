@@ -16,7 +16,7 @@ import urllib.request
 from google import genai
 from google.genai import types
 
-MODEL_NAME = "gemini-2.5-flash-lite"  # free tier incl. Google Search grounding (gemini-2.5-flash was retired)
+MODEL_NAME = "gemini-3.5-flash-lite"  # free tier (2.5 models retired for new users)
 EXCLUDED_KEYWORDS = ("toddler", "preschool", "nursery", "abc song", "1 hour", "compilation", "full movie")
 DAY_LABELS = ["週日單元", "週三單元", "週六單元"]
 EMOJIS = ["👋", "🏫", "🍱", "🏃", "🧭", "🐶", "🌦️", "✨", "🚀", "😊", "⏰", "🎉"]
@@ -60,31 +60,58 @@ def parse_json_response(text: str):
     return json.loads(text)
 
 
+def youtube_search_ids(query: str, limit: int = 15):
+    """不需 API Key：讀取 YouTube 搜尋結果頁，取出影片 ID"""
+    url = "https://www.youtube.com/results?search_query=" + urllib.parse.quote(query) + "&hl=en&gl=US"
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Cookie": "CONSENT=YES+1",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            html = resp.read().decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"YouTube search failed for '{query}': {e}", file=sys.stderr)
+        return []
+    return list(dict.fromkeys(re.findall(r'"videoId":"([A-Za-z0-9_-]{11})"', html)))[:limit]
+
+
 def search_candidates(client, topic_name: str, track: dict):
-    """使用 Gemini + Google Search 尋找真實 YouTube 候選影片並經 oEmbed 驗證"""
+    """Gemini 產生英文搜尋關鍵字（免費方案不含 Google Search 工具）→ 讀 YouTube 搜尋結果 → oEmbed 驗證"""
     cefr = track.get("cefr_target", "A2")
-    channels_hint = ", ".join(track.get("preferred_channels", [])) or "Ana Daily English"
+    channels = track.get("preferred_channels", []) or []
     prompt = (
-        f"Search YouTube for 6 animated English story videos at {cefr} level about the topic '{topic_name}'. "
-        f"Prefer funny, engaging short stories under {track.get('max_duration_min', 10)} minutes (like {channels_hint}). "
-        "Exclude toddler/preschool/nursery/1 hour compilations. "
-        'Return ONLY a JSON array of YouTube watch URLs: ["https://www.youtube.com/watch?v=..."]'
+        f"Write 3 short English YouTube search queries to find funny animated English story videos "
+        f"for CEFR {cefr} learners about the topic '{topic_name}' (under {track.get('max_duration_min', 10)} minutes). "
+        'Return ONLY a JSON array of strings.'
     )
-    resp = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=prompt,
-        config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())]),
-    )
-    urls = re.findall(r"https?://(?:www\.|m\.)?(?:youtube\.com/watch\?v=[A-Za-z0-9_-]{11}|youtu\.be/[A-Za-z0-9_-]{11})", resp.text or "")
+    queries = []
+    try:
+        resp = client.models.generate_content(
+            model=MODEL_NAME,
+            contents=prompt,
+            config=types.GenerateContentConfig(response_mime_type="application/json"),
+        )
+        queries = [str(q) for q in parse_json_response(resp.text) if str(q).strip()][:3]
+    except Exception as e:
+        print(f"Query generation failed: {e}", file=sys.stderr)
+    if not queries:
+        queries = [f"{topic_name} animated English story {cefr}"]
+    queries = [f"{ch} {queries[0]}" for ch in channels[:2]] + queries
+
     seen = set()
     verified = []
-    for u in urls:
-        info = verify_youtube_oembed(u)
-        if info and info["videoId"] not in seen:
-            seen.add(info["videoId"])
-            verified.append(info)
-        if len(verified) >= 5:
-            break
+    for q in queries:
+        for vid in youtube_search_ids(q):
+            if vid in seen:
+                continue
+            seen.add(vid)
+            info = verify_youtube_oembed(f"https://www.youtube.com/watch?v={vid}")
+            if info:
+                verified.append(info)
+            if len(verified) >= 5:
+                return verified
     return verified
 
 
