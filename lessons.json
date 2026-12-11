@@ -2904,6 +2904,205 @@
               }
             ]
           }
+        },
+        {
+          "id": "kevin-en-ja-gen-7",
+          "topicIndex": 3,
+          "dayLabel": "第 7 回・中高級英語",
+          "topicName": "聖經故事與教導",
+          "emoji": "🏃",
+          "accent": "indigo",
+          "video": {
+            "videoId": "45Rvkzz4JhM",
+            "url": "https://www.youtube.com/watch?v=45Rvkzz4JhM",
+            "title": "Same Seed, Four Soils — Only One Grew?! | Bible Stories | Sacred Stories",
+            "channel": "Sacred Stories"
+          },
+          "audit": {
+            "duration_mmss": "00:54",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片講述了耶穌關於撒種的比喻，說明相同的種子落在四種不同的土壤中，結果大不相同。前三種土壤因為路邊鳥吃、石頭乾枯、荊棘窒息而沒有收成，唯有好土才能結出豐盛的果實。這比喻提醒我們心田要保持柔軟與開放，以接受神的道。",
+            "key_english_words_heard": [
+              "farmer",
+              "seed",
+              "soil",
+              "harvest",
+              "birds",
+              "rocks",
+              "thorns",
+              "heart"
+            ],
+            "sample_lines_heard": [
+              "Jesus told a story about a farmer scattering seed.",
+              "Same seed. Four soils. Only one grew?!",
+              "The soil is your heart! Keep it soft and open!"
+            ]
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中提到幾種土壤，以及只有哪一種結出果實？",
+            "funny_point_zh": "影片用生動的比喻將撒種的比喻轉化為日常的心的狀態，最後呼籲大家「保持柔軟與開放的真心」，非常適合成人作為口說分享或簡報的靈感素材。",
+            "vocab": [
+              {
+                "word": "scatter",
+                "kk": "/ˈskætər/",
+                "zh": "撒播、分散",
+                "example": "The farmer went outside to scatter seeds across the field.",
+                "example_zh": "農夫走到外面將種子撒播在田野上。"
+              },
+              {
+                "word": "wither",
+                "kk": "/ˈwɪðər/",
+                "zh": "枯萎、凋謝",
+                "example": "Plants without enough water will quickly wither in the sun.",
+                "example_zh": "沒有充足水分的植物在陽光下很快會枯萎。"
+              },
+              {
+                "word": "choke",
+                "kk": "/tʃoʊk/",
+                "zh": "使窒息、扼殺、噎住",
+                "example": "Weeds began to grow rapidly and choke the young crops.",
+                "example_zh": "雜草開始迅速生長並扼殺幼苗。"
+              },
+              {
+                "word": "harvest",
+                "kk": "/ˈhɑːrvɪst/",
+                "zh": "收成、收穫",
+                "example": "Farmers work hard all year long to prepare for a rich harvest.",
+                "example_zh": "農夫們一整年辛苦工作以準備豐收。"
+              },
+              {
+                "word": "deep",
+                "kk": "/diːp/",
+                "zh": "深的、深厚的",
+                "example": "Deep roots help trees stay strong during strong storms.",
+                "example_zh": "深厚的根基有助於樹木在強烈風暴中保持穩固。"
+              },
+              {
+                "word": "open",
+                "kk": "/ˈoʊpən/",
+                "zh": "開放的、坦承的",
+                "example": "An open mind allows us to learn new things every day.",
+                "example_zh": "開放的心態讓我們每天都能學習新事物。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "The same ___ fell on ___, but only ___.",
+                "zh": "同樣的___落在___上，但只有___。",
+                "explain": "這是一個實用的對比句型，常用於簡報或故事講述中，用來強調相同的起點卻有不同的結果。",
+                "example_en": "The same rules applied to everyone, but only one team succeeded.",
+                "example_zh": "同樣的規則適用於每個人，但只有一個團隊成功了。"
+              },
+              {
+                "pattern": "___ is like ___; keep your ___.",
+                "zh": "___就像___；請保持你的___。",
+                "explain": "常用於比喻和啟發性的演講中，前半句建立形象，後半句給出具體的行動建議。",
+                "example_en": "Life is like a journey; keep your eyes on the road.",
+                "example_zh": "生活就像一趟旅程；請隨時專注在道路上。"
+              }
+            ],
+            "pattern": {
+              "en": "Keep your ___ soft and open!",
+              "zh": "保持你的___柔軟且開放！"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Jesus told a story about a farmer scattering seed.",
+                "question_zh": "耶穌講了一個關於什麼的故事？",
+                "options": [
+                  "A. 一個農夫撒種的故事",
+                  "B. 一個商人買賣土地的故事",
+                  "C. 一個漁夫出海捕魚的故事"
+                ],
+                "answer": "A",
+                "explain_zh": "影片開頭提到 Jesus told a story about a farmer scattering seed.",
+                "review_zh": "複習重點：影片一開始即講述農夫撒種的故事。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Jesus told a story about a farmer scattering seed.",
+                  "question_zh": "故事中的主角是誰在撒種？",
+                  "options": [
+                    "A. 一位國王",
+                    "B. 一位農夫",
+                    "C. 一位牧羊人"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "影片中明確指出是 farmer (農夫) 在撒種。",
+                  "review_zh": "複習重點：主角是農夫 (farmer)。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "According to the video, what happened to the seeds that fell on rocky ground?",
+                "options": [
+                  "A. Birds ate them immediately",
+                  "B. They sprang up fast then withered in the sun",
+                  "C. They grew up strong and gave a rich harvest"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中提到落在石頭地的種子：some fell on rocky ground, sprang up fast, then withered in the hot sun。",
+                "review_zh": "複習重點：落在石頭地的種子長得快也枯萎得快。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What happened to the seeds that fell on the hard path?",
+                  "options": [
+                    "A. Birds quickly ate it",
+                    "B. Thorns choked it",
+                    "C. It grew strong and tall"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "落在硬路上的種子被鳥類迅速吃掉了 (birds quickly ate it)。",
+                  "review_zh": "複習重點：硬路上的種子被鳥吃掉了。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What does the seed represent in Jesus's story, according to the video?",
+                "options": [
+                  "A. Money and wealth",
+                  "B. God's word",
+                  "C. Daily food"
+                ],
+                "answer": "B",
+                "explain_zh": "影片旁白提到：Jesus said the seed is God's word。",
+                "review_zh": "複習重點：種子代表上帝的話語 (God's word)。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What does the soil represent in Jesus's story?",
+                  "options": [
+                    "A. Our heart",
+                    "B. Our home",
+                    "C. Our work"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片旁白提到：the soil is our heart。",
+                  "review_zh": "複習重點：土壤代表我們的心 (our heart)。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The soil is your heart! Keep it soft and ___!",
+                "answer": "open",
+                "explain_zh": "影片結語呼籲：Keep your heart soft and open! (保持你的心柔軟且開放！)",
+                "review_zh": "複習重點：結語強調要保持心靈柔軟與開放 (open)。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Same seed. Four soils. Only one ___?!",
+                  "answer": "grew",
+                  "explain_zh": "影片標題與開頭問句：Same seed. Four soils. Only one grew?!",
+                  "review_zh": "複習重點：只有一種土壤長出來了 (grew)。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
