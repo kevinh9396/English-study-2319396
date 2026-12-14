@@ -773,7 +773,11 @@
         }
         // Merge persisted auto-generated lessons & filter out removed completed lessons
         TRACKS.forEach(t => {
-          const extras = state.generatedLessonsByTrack[t.id];
+          (t.lessons || []).forEach(normalizeLesson);
+          (t.autoPool || []).forEach(normalizeLesson);
+          const rawExtras = state.generatedLessonsByTrack[t.id];
+          const extras = Array.isArray(rawExtras) ? rawExtras : (rawExtras && typeof rawExtras === "object" ? Object.values(rawExtras) : []);
+          extras.forEach(normalizeLesson);
           if (Array.isArray(extras) && extras.length > 0) {
             const existingIds = new Set((t.lessons || []).map(l => l.id));
             extras.forEach(ex => {
@@ -1019,9 +1023,34 @@
       return true;
     }
 
+    // Firebase 不儲存空陣列／空物件：從雲端同步回來的課程會缺欄位，在這裡補回預設值
+    function normalizeLesson(l) {
+      if (!l || typeof l !== "object") return l;
+      if (!l.course || typeof l.course !== "object") l.course = {};
+      const c = l.course;
+      ["vocab", "japanese", "dialogue", "grammar_notes", "quiz", "ja_phrases", "ja_kana"].forEach(k => {
+        if (!Array.isArray(c[k])) c[k] = (c[k] && typeof c[k] === "object") ? Object.values(c[k]) : [];
+      });
+      if (!c.pattern || typeof c.pattern !== "object") c.pattern = { en: "", zh: "" };
+      if (c.pattern.en == null) c.pattern.en = "";
+      if (c.pattern.zh == null) c.pattern.zh = "";
+      ["watch_task_zh", "funny_point_zh"].forEach(k => { if (c[k] == null) c[k] = ""; });
+      c.quiz.forEach(q => {
+        if (q && !Array.isArray(q.options) && q.options && typeof q.options === "object") q.options = Object.values(q.options);
+        if (q && q.retest && !Array.isArray(q.retest.options) && q.retest.options && typeof q.retest.options === "object") q.retest.options = Object.values(q.retest.options);
+      });
+      if (!l.audit || typeof l.audit !== "object") l.audit = {};
+      if (!Array.isArray(l.audit.key_english_words_heard)) l.audit.key_english_words_heard = [];
+      if (!Array.isArray(l.audit.sample_lines_heard)) l.audit.sample_lines_heard = [];
+      if (!l.video || typeof l.video !== "object") l.video = {};
+      return l;
+    }
+
     function applyGeneratedAndRemovedToTracks() {
       TRACKS.forEach(t => {
-        const extras = state.generatedLessonsByTrack[t.id];
+        const rawExtras = state.generatedLessonsByTrack[t.id];
+        const extras = Array.isArray(rawExtras) ? rawExtras : (rawExtras && typeof rawExtras === "object" ? Object.values(rawExtras) : []);
+        extras.forEach(normalizeLesson);
         if (Array.isArray(extras) && extras.length > 0) {
           const existingIds = new Set((t.lessons || []).map(l => l.id));
           extras.forEach(ex => {
