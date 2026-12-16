@@ -788,7 +788,7 @@
             });
           }
           if (Array.isArray(t.lessons)) {
-            const kept = t.lessons.filter(l => !state.removedLessonIds[l.id]);
+            const kept = t.lessons.filter(l => !isLessonHidden(l));
             if (kept.length > 0) t.lessons = kept;
           }
         });
@@ -987,17 +987,24 @@
 
       if (remote.quizAnswers && typeof remote.quizAnswers === "object") {
         Object.keys(remote.quizAnswers).forEach(lid => {
-          if (!state.quizAnswers[lid]) state.quizAnswers[lid] = {};
+          const localA = toAnswerMap(state.quizAnswers[lid]);
+          const remoteA = toAnswerMap(remote.quizAnswers[lid]);
           state.quizAnswers[lid] = remoteTs >= localTs
-            ? Object.assign({}, state.quizAnswers[lid], remote.quizAnswers[lid])
-            : Object.assign({}, remote.quizAnswers[lid], state.quizAnswers[lid]);
+            ? Object.assign({}, localA, remoteA)
+            : Object.assign({}, remoteA, localA);
         });
       }
       if (remote.retestState && typeof remote.retestState === "object") {
         Object.keys(remote.retestState).forEach(lid => {
-          if (!state.retestState[lid] || remoteTs >= localTs) {
-            state.retestState[lid] = remote.retestState[lid];
-          }
+          const r = normalizeRetestEntry(remote.retestState[lid]);
+          const l = normalizeRetestEntry(state.retestState[lid]);
+          // 合併而非覆蓋：任一裝置的進度（已開始／已完成／已作答）都保留
+          state.retestState[lid] = {
+            started: l.started || r.started,
+            finished: l.finished || r.finished,
+            wrongIndices: (remoteTs >= localTs ? (r.wrongIndices.length ? r.wrongIndices : l.wrongIndices) : (l.wrongIndices.length ? l.wrongIndices : r.wrongIndices)),
+            answers: remoteTs >= localTs ? Object.assign({}, l.answers, r.answers) : Object.assign({}, r.answers, l.answers)
+          };
         });
       }
       if (remote.monthlyReviewAnswers && typeof remote.monthlyReviewAnswers === "object") {
@@ -1061,7 +1068,7 @@
           });
         }
         if (Array.isArray(t.lessons)) {
-          const kept = t.lessons.filter(l => !state.removedLessonIds[l.id]);
+          const kept = t.lessons.filter(l => !isLessonHidden(l));
           if (kept.length > 0) t.lessons = kept;
         }
       });
@@ -1174,6 +1181,7 @@
             state.masteredVocab = parsed.masteredVocab || {};
             state.quizAnswers = parsed.quizAnswers || {};
             state.retestState = parsed.retestState || {};
+            normalizeProgressState();
             state.bestScores = parsed.bestScores || {};
             state.updatedAt = Number(parsed.updatedAt) || 0;
             state.generatedLessonsByTrack = parsed.generatedLessonsByTrack || {};
@@ -1275,10 +1283,60 @@
       return WEEKLY_LESSONS.find(l => l.id === state.activeLessonId) || WEEKLY_LESSONS[0];
     }
 
+    // Firebase 會把 {0:...,1:...} 轉成陣列（可能含 null 空洞），也會丟掉空陣列／空物件；統一轉回 {題號: 作答}
+    function toAnswerMap(x) {
+      const out = {};
+      if (!x || typeof x !== "object") return out;
+      Object.keys(x).forEach(k => {
+        const v = x[k];
+        if (v && typeof v === "object") out[k] = v;
+      });
+      return out;
+    }
+
+    function normalizeRetestEntry(rs) {
+      const r = (rs && typeof rs === "object") ? rs : {};
+      let wi = r.wrongIndices;
+      if (wi && typeof wi === "object" && !Array.isArray(wi)) wi = Object.values(wi);
+      return {
+        started: !!r.started,
+        finished: !!r.finished,
+        wrongIndices: Array.isArray(wi) ? wi.filter(i => i !== null && i !== undefined && !isNaN(Number(i))).map(Number) : [],
+        answers: toAnswerMap(r.answers)
+      };
+    }
+
+    function normalizeProgressState() {
+      Object.keys(state.quizAnswers || {}).forEach(lid => { state.quizAnswers[lid] = toAnswerMap(state.quizAnswers[lid]); });
+      Object.keys(state.retestState || {}).forEach(lid => { state.retestState[lid] = normalizeRetestEntry(state.retestState[lid]); });
+    }
+
+    function computeWrongIndices(lesson) {
+      const answers = toAnswerMap(state.quizAnswers[lesson.id]);
+      const quiz = (lesson.course && Array.isArray(lesson.course.quiz)) ? lesson.course.quiz : [];
+      return quiz.map((_, i) => i).filter(i => answers[i] && !answers[i].correct);
+    }
+
+    // 已作答完、有錯題、但錯題再測尚未完成 → 不可從清單移除（否則再測就找不到了）
+    function hasPendingRetest(lesson) {
+      if (!lesson || !lesson.course || !Array.isArray(lesson.course.quiz) || lesson.course.quiz.length === 0) return false;
+      const answers = toAnswerMap(state.quizAnswers[lesson.id]);
+      if (Object.keys(answers).length < lesson.course.quiz.length) return false;
+      const rs = state.retestState[lesson.id];
+      if (rs && rs.finished) return false;
+      return computeWrongIndices(lesson).length > 0;
+    }
+
+    function isLessonHidden(lesson) {
+      return !!state.removedLessonIds[lesson.id] && !hasPendingRetest(lesson);
+    }
+
     function ensureRetestState(lessonId) {
-      if (!state.retestState[lessonId]) {
-        state.retestState[lessonId] = { started: false, finished: false, wrongIndices: [], answers: {} };
-      }
+      const cur = state.retestState[lessonId];
+      const healthy = cur && typeof cur === "object" && Array.isArray(cur.wrongIndices)
+        && cur.answers && typeof cur.answers === "object" && !Array.isArray(cur.answers)
+        && Object.values(cur.answers).every(v => v && typeof v === "object");
+      if (!healthy) state.retestState[lessonId] = normalizeRetestEntry(cur);
       return state.retestState[lessonId];
     }
 
@@ -1918,9 +1976,7 @@
       const container = document.getElementById("quiz-container");
       container.innerHTML = "";
 
-      if (!state.quizAnswers[lesson.id]) {
-        state.quizAnswers[lesson.id] = {};
-      }
+      state.quizAnswers[lesson.id] = toAnswerMap(state.quizAnswers[lesson.id]);
       const answers = state.quizAnswers[lesson.id];
 
       lesson.course.quiz.forEach((q, idx) => {
@@ -2559,6 +2615,7 @@
     function renderRetestPanel(lesson) {
       const panel = document.getElementById("retest-panel");
       const rs = ensureRetestState(lesson.id);
+      if (rs.started && rs.wrongIndices.length === 0) rs.wrongIndices = computeWrongIndices(lesson);
 
       if (!rs.started || rs.wrongIndices.length === 0) {
         panel.classList.add("hidden");
@@ -2728,6 +2785,7 @@
       const correctCount = Object.values(rs.answers).filter(a => a.correct).length;
       if (answeredCount === total) {
         rs.finished = true;
+        saveState();
         if (correctCount === total && typeof confetti === "function") {
           confetti({ particleCount: 65, spread: 60, origin: { y: 0.75 } });
         }
@@ -2985,8 +3043,11 @@
       document.getElementById("btn-start-retest").addEventListener("click", () => {
         const lesson = getActiveLesson();
         const rs = ensureRetestState(lesson.id);
-        if (rs.finished || rs.wrongIndices.length === 0) return;
+        if (rs.finished) return;
+        if (!rs.started || rs.wrongIndices.length === 0) rs.wrongIndices = computeWrongIndices(lesson);
+        if (rs.wrongIndices.length === 0) return;
         rs.started = true;
+        saveState();
         renderQuizSection(lesson);
         lucide.createIcons();
         document.getElementById("retest-panel").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -3017,9 +3078,13 @@
         const track = TRACKS.find(t => t.id === ACTIVE_TRACK_ID);
         if (!track) return;
         state.removedLessonIds[completedId] = true;
-        track.lessons = track.lessons.filter(l => l.id !== completedId);
-        if (Array.isArray(state.generatedLessonsByTrack[track.id])) {
-          state.generatedLessonsByTrack[track.id] = state.generatedLessonsByTrack[track.id].filter(l => l.id !== completedId);
+        const doneLesson = track.lessons.find(l => l.id === completedId);
+        const keepForRetest = hasPendingRetest(doneLesson);
+        if (!keepForRetest) {
+          track.lessons = track.lessons.filter(l => l.id !== completedId);
+          if (Array.isArray(state.generatedLessonsByTrack[track.id])) {
+            state.generatedLessonsByTrack[track.id] = state.generatedLessonsByTrack[track.id].filter(l => l.id !== completedId);
+          }
         }
         WEEKLY_LESSONS = track.lessons;
         state.activeLessonId = (targetId && WEEKLY_LESSONS.some(l => l.id === targetId))
@@ -3028,7 +3093,9 @@
         saveState();
         renderAll();
         window.scrollTo({ top: 0, behavior: "smooth" });
-        showToast("已移除完成單元並切換至新內容（所有錯題紀錄皆已保留）");
+        showToast(keepForRetest
+          ? "已切換至新內容；上一課還有錯題再測沒做，會留在清單上，做完再測後自動移除"
+          : "已移除完成單元並切換至新內容（所有錯題紀錄皆已保留）");
       }
 
       // Go to newly auto-generated lesson button (removes completed lesson, keeps wrong records)
@@ -3061,9 +3128,9 @@
             if (gen) lastGeneratedId = gen.id;
             state.removedLessonIds[l.id] = true;
           });
-          track.lessons = track.lessons.filter(l => !state.removedLessonIds[l.id]);
+          track.lessons = track.lessons.filter(l => !isLessonHidden(l));
           if (Array.isArray(state.generatedLessonsByTrack[track.id])) {
-            state.generatedLessonsByTrack[track.id] = state.generatedLessonsByTrack[track.id].filter(l => !state.removedLessonIds[l.id]);
+            state.generatedLessonsByTrack[track.id] = state.generatedLessonsByTrack[track.id].filter(l => !isLessonHidden(l));
           }
           WEEKLY_LESSONS = track.lessons;
           state.activeLessonId = (lastGeneratedId && WEEKLY_LESSONS.some(l => l.id === lastGeneratedId))
