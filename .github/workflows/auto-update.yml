@@ -2,8 +2,8 @@ name: On-Demand Lesson & Monthly Review Generator
 
 on:
   schedule:
-    # 台灣時間每日 07:00（UTC 23:00）僅在「每月最後一天」執行月度錯題總複習排程檢查
-    - cron: '0 23 28-31 * *'
+    # 台灣時間每天 07:00（UTC 23:00）：讀雲端進度，哪一班還沒解鎖的存貨少於 2 課就補 1 課
+    - cron: '0 23 * * *'
   workflow_dispatch:
     inputs:
       target_track:
@@ -40,6 +40,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TARGET_TRACK: ${{ github.event.inputs.target_track || 'all' }}
           EVENT_NAME: ${{ github.event_name }}
+          FIREBASE_SYNC_URL: ${{ secrets.FIREBASE_SYNC_URL }}
         run: python scripts/generate_lesson.py
 
       - name: Commit and push updated lessons.json

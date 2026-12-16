@@ -364,6 +364,26 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
     return lesson
 
 
+def load_cloud_progress():
+    """讀取雲端同步紀錄（GitHub Secret: FIREBASE_SYNC_URL），回傳已解鎖／已作答／已移除的課程 ID；讀不到回傳 None"""
+    url = os.environ.get("FIREBASE_SYNC_URL", "").strip()
+    if not url:
+        return None
+    try:
+        with urllib.request.urlopen(url, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8")) or {}
+    except Exception as e:
+        print(f"Cloud progress unavailable: {e}", file=sys.stderr)
+        return None
+    used = set()
+    used.update(k for k, v in (data.get("removedLessonIds") or {}).items() if v)
+    used.update((data.get("quizAnswers") or {}).keys())
+    for lst in (data.get("generatedLessonsByTrack") or {}).values():
+        items = lst if isinstance(lst, list) else list((lst or {}).values())
+        used.update(l.get("id") for l in items if isinstance(l, dict) and l.get("id"))
+    return used
+
+
 def is_last_day_of_month(dt: datetime.datetime) -> bool:
     tomorrow = dt + datetime.timedelta(days=1)
     return tomorrow.day == 1
@@ -389,10 +409,10 @@ def main():
     date_label = now_tw.strftime("%Y-%m-%d")
     iso_week = now_tw.isocalendar()[1]
 
-    # 如果是定時觸發（每月 28-31 號），僅在該月最後一天執行月度標記更新
-    if event_name == "schedule" and not is_last_day_of_month(now_tw):
-        print(f"Today ({date_label}) is not the last day of the month. Skipping scheduled run.")
-        return
+    # 每日排程：只在某班「還沒解鎖的存貨」少於 MIN_UNUSED_POOL 時補 1 課
+    used_ids = load_cloud_progress() if event_name == "schedule" else None
+    if event_name == "schedule":
+        print("Daily top-up run; cloud progress " + ("loaded" if used_ids is not None else "NOT available (counting whole pool as unused)"))
 
     topics_12 = cfg["topics_12"]
     client = genai.Client(api_key=api_key)
@@ -405,11 +425,16 @@ def main():
         prev_lessons = list(prev_track.get("lessons", []))
         prev_pool = list(prev_track.get("autoPool", []))
 
-        should_gen = (
-            event_name != "schedule"
-            and track.get("enabled", True)
-            and (target_track == "all" or target_track == tid)
-        )
+        if event_name == "schedule":
+            unused = [l for l in prev_pool if l.get("id") not in (used_ids or set())]
+            need = len(unused) < int(cfg.get("daily_min_unused_pool", 2))
+            print(f"[{tid}] unused pool lessons: {len(unused)} -> {'generate 1' if need and track.get('enabled', True) else 'skip'}")
+            should_gen = track.get("enabled", True) and need
+        else:
+            should_gen = (
+                track.get("enabled", True)
+                and (target_track == "all" or target_track == tid)
+            )
 
         if should_gen:
             next_num = len(prev_lessons) + len(prev_pool) + 1
