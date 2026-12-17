@@ -408,6 +408,9 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
     return lesson
 
 
+CLONES_PENDING = {}
+
+
 def load_cloud_progress():
     """讀取雲端同步紀錄（GitHub Secret: FIREBASE_SYNC_URL），回傳已解鎖／已作答／已移除的課程 ID；讀不到回傳 None"""
     url = os.environ.get("FIREBASE_SYNC_URL", "").strip()
@@ -420,11 +423,19 @@ def load_cloud_progress():
         print(f"Cloud progress unavailable: {e}", file=sys.stderr)
         return None
     used = set()
-    used.update(k for k, v in (data.get("removedLessonIds") or {}).items() if v)
-    used.update((data.get("quizAnswers") or {}).keys())
-    for lst in (data.get("generatedLessonsByTrack") or {}).values():
+    removed = {k for k, v in (data.get("removedLessonIds") or {}).items() if v}
+    answered = set((data.get("quizAnswers") or {}).keys())
+    used.update(removed)
+    used.update(answered)
+    CLONES_PENDING.clear()
+    for tid, lst in (data.get("generatedLessonsByTrack") or {}).items():
         items = lst if isinstance(lst, list) else list((lst or {}).values())
         used.update(l.get("id") for l in items if isinstance(l, dict) and l.get("id"))
+        # 網頁上還沒作答的「變化挑戰回」：網頁會用新課替換，所以要多補這幾課
+        CLONES_PENDING[tid] = sum(
+            1 for l in items
+            if isinstance(l, dict) and re.search(r"-auto-r\d+$", str(l.get("id", "")))
+            and l.get("id") not in removed and l.get("id") not in answered)
     return used
 
 
@@ -473,16 +484,20 @@ def main():
 
         if event_name == "schedule":
             unused = [l for l in prev_pool if l.get("id") not in (used_ids or set())]
-            need = len(unused) < int(cfg.get("daily_min_unused_pool", 2))
-            print(f"[{tid}] unused pool lessons: {len(unused)} -> {'generate 1' if need and track.get('enabled', True) else 'skip'}")
-            should_gen = track.get("enabled", True) and need
+            # 存貨不足時一次補到「未解鎖 ≥ daily_min_unused_pool」，每次最多 daily_max_new_per_track 課
+            clones = CLONES_PENDING.get(tid, 0)
+            shortfall = max(0, int(cfg.get("daily_min_unused_pool", 2)) + clones - len(unused))
+            gen_count = min(shortfall, int(cfg.get("daily_max_new_per_track", 3))) if track.get("enabled", True) else 0
+            print(f"[{tid}] unused pool lessons: {len(unused)}, clones to replace: {clones} -> generate {gen_count}")
+            should_gen = gen_count > 0
         else:
             should_gen = (
                 track.get("enabled", True)
                 and (target_track == "all" or target_track == tid)
             )
+            gen_count = 1
 
-        if should_gen:
+        for _round in range(gen_count if should_gen else 0):
             next_num = len(prev_lessons) + len(prev_pool) + 1
             gen_track = dict(track)
             if "en_profile" in track:
@@ -499,7 +514,7 @@ def main():
                 t_idx = (next_num - int(track.get("topic_start_at", 0))) % len(topics)
                 t_name = topics[t_idx]
             used_vids = set()
-            for t_ in existing.get("tracks", []):
+            for t_ in existing.get("tracks", []) + [{"autoPool": prev_pool}]:
                 for l_ in list(t_.get("lessons", [])) + list(t_.get("autoPool", [])):
                     v_ = (l_.get("video") or {}).get("videoId")
                     if v_:
@@ -524,6 +539,8 @@ def main():
                 else:
                     new_lesson["dayLabel"] = f"第 {next_num} 回"
                 prev_pool.append(new_lesson)
+            else:
+                break  # 連換 3 個主題都找不到，這一班今天先停，省額度
 
         out_tracks.append({
             "id": tid,
