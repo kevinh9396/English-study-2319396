@@ -102,7 +102,9 @@ def search_candidates(client, topic_name: str, track: dict):
     if sub == "en":
         want = (f"intermediate-to-advanced English videos for adult learners (about 5 minutes, "
                 f"e.g. TED-Ed, BBC Learning English, TED talks) about '{topic_name}'")
-        channels = (track.get("en_topic_channels", {}) or {}).get(topic_name) or track.get("en_channels", ["TED-Ed", "BBC Learning English"])
+        # en_topic_channels 裡設成 [] 代表此主題不指定頻道，讓搜尋自由找
+        chmap = track.get("en_topic_channels", {}) or {}
+        channels = chmap[topic_name] if topic_name in chmap else track.get("en_channels", ["TED-Ed", "BBC Learning English"])
         fallback = f"{topic_name} English lesson TED-Ed"
     elif sub == "ja":
         want = (f"very slow Japanese lessons for absolute beginners (2-4 minutes) about '{topic_name}', "
