@@ -406,6 +406,8 @@ def main():
     now_tw = get_taipei_now()
     event_name = os.environ.get("EVENT_NAME", "workflow_dispatch").strip()
     target_track = os.environ.get("TARGET_TRACK", "all").strip()
+    if target_track == "daily-topup":
+        event_name = "schedule"  # 手動觸發「每日補課」，行為與每天排程相同
     date_label = now_tw.strftime("%Y-%m-%d")
     iso_week = now_tw.isocalendar()[1]
 
