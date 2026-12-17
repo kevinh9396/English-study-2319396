@@ -94,7 +94,7 @@ def youtube_search_ids(query: str, limit: int = 15):
     return list(dict.fromkeys(re.findall(r'"videoId":"([A-Za-z0-9_-]{11})"', html)))[:limit]
 
 
-def search_candidates(client, topic_name: str, track: dict):
+def search_candidates(client, topic_name: str, track: dict, queries_override=None, limit: int = 5):
     """Gemini 產生英文搜尋關鍵字（免費方案不含 Google Search 工具）→ 讀 YouTube 搜尋結果 → oEmbed 驗證"""
     cefr = track.get("cefr_target", "A2")
     channels = track.get("preferred_channels", []) or []
@@ -119,21 +119,24 @@ def search_candidates(client, topic_name: str, track: dict):
                 f"(under {track.get('max_duration_min', 10)} minutes)")
         fallback = f"{topic_name} animated English story {cefr}"
     prompt = f"Write 3 short English YouTube search queries to find {want}. Return ONLY a JSON array of strings."
-    queries = []
-    try:
-        resp = gemini_call(client, 
-            model=MODEL_NAME,
-            contents=prompt,
-            config=types.GenerateContentConfig(response_mime_type="application/json"),
-        )
-        queries = [str(q) for q in parse_json_response(resp.text) if str(q).strip()][:3]
-    except Exception as e:
-        print(f"Query generation failed: {e}", file=sys.stderr)
+    queries = list(queries_override or [])
+    if queries_override:
+        channels = []
+    else:
+        try:
+            resp = gemini_call(client, 
+                model=MODEL_NAME,
+                contents=prompt,
+                config=types.GenerateContentConfig(response_mime_type="application/json"),
+            )
+            queries = [str(q) for q in parse_json_response(resp.text) if str(q).strip()][:3]
+        except Exception as e:
+            print(f"Query generation failed: {e}", file=sys.stderr)
     if not queries:
         queries = [fallback]
     queries = [f"{ch} {queries[0]}" for ch in channels[:2]] + queries
 
-    seen = set()
+    seen = set(track.get("_used_video_ids") or [])
     verified = []
     for q in queries:
         for vid in youtube_search_ids(q):
@@ -143,7 +146,7 @@ def search_candidates(client, topic_name: str, track: dict):
             info = verify_youtube_oembed(f"https://www.youtube.com/watch?v={vid}")
             if info:
                 verified.append(info)
-            if len(verified) >= 5:
+            if len(verified) >= limit:
                 return verified
     return verified
 
@@ -160,6 +163,11 @@ def duration_to_minutes(mmss: str) -> float:
     return 99.0
 
 
+def topic_required_ok(audit: dict, track: dict) -> bool:
+    """require_topic_match=false 的班（Refugee）不要求影片主題完全對上清單主題"""
+    return topic_ok(audit) or not track.get("require_topic_match", True)
+
+
 def topic_ok(audit: dict) -> bool:
     """影片必須被明確判定為符合主題；欄位缺漏一律視為不符合"""
     return str(audit.get("matches_topic", "")).strip().lower() == "true"
@@ -173,7 +181,7 @@ def level_too_high(audit: dict, track: dict) -> bool:
 
 def acceptable_fallback(audit: dict, track: dict) -> bool:
     """備援條件：主題相符、適合 13 歲、長度在該班範圍內（好笑度可放寬；設了 reject_cefr 的班程度不放寬）"""
-    if not topic_ok(audit) or not bool(audit.get("suitable_for_13yo")) or level_too_high(audit, track):
+    if not topic_required_ok(audit, track) or not bool(audit.get("suitable_for_13yo")) or level_too_high(audit, track):
         return False
     mins = duration_to_minutes(audit.get("duration_mmss", "99:00"))
     sub = track.get("_kevin_sub")
@@ -231,7 +239,7 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
         and (bool(audit.get("is_animated")) or not track.get("require_animated", True))
         and bool(audit.get("suitable_for_13yo"))
         and int(audit.get("funny_score_1to5", 0) or 0) >= int(track.get("min_funny", 3))
-        and topic_ok(audit)
+        and topic_required_ok(audit, track)
     )
     return ok, audit
 
@@ -352,6 +360,14 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
     chosen_video = None
     chosen_audit = None
     length_ok = []
+    broad = list(track.get("broad_queries") or [])
+    if broad:
+        # 主題搜尋之後，再用較廣的關鍵字補候選影片（同一支影片不重複）
+        import random
+        random.shuffle(broad)
+        t2 = dict(track)
+        t2["_used_video_ids"] = list(track.get("_used_video_ids") or []) + [c["videoId"] for c in candidates]
+        candidates = candidates + search_candidates(client, topic_name, t2, queries_override=broad[:4], limit=6)
     for cand in candidates:
         try:
             ok, audit = audit_video(client, cand, track, topic_name)
@@ -482,8 +498,23 @@ def main():
                 # topic_start_at：新主題清單從第幾回開始套用（讓清單從第 1 個主題開始輪）
                 t_idx = (next_num - int(track.get("topic_start_at", 0))) % len(topics)
                 t_name = topics[t_idx]
-            print(f"[{tid}] On-demand generating next unit #{next_num} ({sub or 'std'}): {t_name}")
-            new_lesson = build_lesson_for_slot(client, (next_num - 1) % 3, t_idx, t_name, gen_track)
+            used_vids = set()
+            for t_ in existing.get("tracks", []):
+                for l_ in list(t_.get("lessons", [])) + list(t_.get("autoPool", [])):
+                    v_ = (l_.get("video") or {}).get("videoId")
+                    if v_:
+                        used_vids.add(v_)
+            gen_track["_used_video_ids"] = sorted(used_vids)
+            new_lesson = None
+            tries = int(track.get("max_topic_tries", 3))
+            for attempt in range(tries):
+                # 這個主題找不到合格影片 → 同一次執行改試清單上的下一個主題，盡量當天補到課
+                idx = (t_idx + attempt) % len(topics)
+                name = topics[idx]
+                print(f"[{tid}] On-demand generating next unit #{next_num} ({sub or 'std'}), try {attempt + 1}/{tries}: {name}")
+                new_lesson = build_lesson_for_slot(client, (next_num - 1) % 3, idx, name, gen_track)
+                if new_lesson:
+                    break
             if new_lesson:
                 new_lesson["id"] = f"{tid}-gen-{next_num}"
                 if sub == "en":

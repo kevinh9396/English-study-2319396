@@ -116,13 +116,31 @@
       ],
       "require_animated": false,
       "min_funny": 0,
-      "search_want": "educational English videos for teenage readers of Alan Gratz's novel 'Refugee' (history explainers, documentaries made for students, book reviews or author interviews) about '{topic}'. Clear, not-too-fast English at CEFR B1 level or easier, under 12 minutes",
+      "search_want": "English videos for teenagers related to refugees or Alan Gratz's novel 'Refugee' (explainers, student documentaries, book reviews, author interviews, true stories), ideally about '{topic}'. Clear, not-too-fast English at CEFR B1 level or easier, under 12 minutes",
       "course_context": "本班是小說《Refugee》（Alan Gratz 著）的導讀課。書中三位主角：Josef（1938 年納粹德國，搭聖路易號）、Isabel（1994 年古巴，乘筏前往佛羅里達）、Mahmoud（2015 年敘利亞，徒步穿越歐洲）。單字、對話與題目要把影片內容連結到小說的歷史背景與人物處境。",
       "topic_start_at": 3,
       "reject_cefr": [
         "B2",
         "C1",
         "C2"
+      ],
+      "require_topic_match": false,
+      "max_topic_tries": 3,
+      "broad_queries": [
+        "refugee story for English learners",
+        "VOA Learning English refugees",
+        "BBC Learning English refugees",
+        "refugee children stories",
+        "Refugee Alan Gratz book review",
+        "Alan Gratz interview Refugee",
+        "what is a refugee explained for kids",
+        "refugee journey animated story",
+        "UNHCR refugee stories",
+        "history of refugees explained for students",
+        "World War II refugees for students",
+        "Syrian refugee child story",
+        "Cuban rafters 1994 story",
+        "immigration and refugees explained simply"
       ]
     },
     {
