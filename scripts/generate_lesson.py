@@ -188,8 +188,8 @@ def acceptable_fallback(audit: dict, track: dict) -> bool:
     if sub == "en":
         return float(track.get("en_min_duration_min", 3)) <= mins <= float(track.get("en_max_duration_min", 10))
     if sub == "ja":
-        return mins <= float(track.get("ja_max_duration_min", 6))
-    return mins <= float(track.get("max_duration_min", 10))
+        return float(track.get("ja_min_duration_min", 0)) <= mins <= float(track.get("ja_max_duration_min", 6))
+    return float(track.get("min_duration_min", 0)) <= mins <= float(track.get("max_duration_min", 10))
 
 
 def audit_video(client, video: dict, track: dict, topic_name: str = ""):
@@ -223,7 +223,9 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
         return ok, audit
     if sub == "ja":
         ok = (
-            duration_to_minutes(audit.get("duration_mmss", "99:00")) <= float(track.get("ja_max_duration_min", 6))
+            float(track.get("ja_min_duration_min", 0))
+            <= duration_to_minutes(audit.get("duration_mmss", "99:00"))
+            <= float(track.get("ja_max_duration_min", 6))
             and str(audit.get("speech_speed", "")).lower() in ("slow", "normal")
             and bool(audit.get("suitable_for_13yo"))
             and topic_ok(audit)
@@ -233,7 +235,7 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
     accept_cefr = [x.upper() for x in (track.get("accept_cefr") or [track.get("cefr_target", "A2")])]
     level = str(audit.get("cefr_level", "")).upper()
     ok = (
-        duration_to_minutes(audit.get("duration_mmss", "99:00")) <= max_min
+        float(track.get("min_duration_min", 0)) <= duration_to_minutes(audit.get("duration_mmss", "99:00")) <= max_min
         and any(lv in level for lv in accept_cefr)
         and not level_too_high(audit, track)
         and (bool(audit.get("is_animated")) or not track.get("require_animated", True))

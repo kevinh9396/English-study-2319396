@@ -60,6 +60,13 @@
         "環保與地球",
         "生日與派對",
         "友誼與吵架和好"
+      ],
+      "min_duration_min": 3,
+      "reject_cefr": [
+        "B1",
+        "B2",
+        "C1",
+        "C2"
       ]
     },
     {
@@ -141,7 +148,8 @@
         "Syrian refugee child story",
         "Cuban rafters 1994 story",
         "immigration and refugees explained simply"
-      ]
+      ],
+      "min_duration_min": 3
     },
     {
       "id": "kevin-en-ja",
@@ -250,7 +258,8 @@
           "TED-Ed",
           "TED"
         ]
-      }
+      },
+      "ja_min_duration_min": 1.5
     }
   ],
   "generation_mode": "on_quiz_complete",
