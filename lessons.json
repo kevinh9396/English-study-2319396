@@ -2695,6 +2695,524 @@
               }
             ]
           }
+        },
+        {
+          "id": "b1-next-gen-4",
+          "topicIndex": 1,
+          "dayLabel": "第 4 回",
+          "topicName": "小說《Refugee》導讀：三個孩子的旅程",
+          "emoji": "🏫",
+          "accent": "indigo",
+          "video": {
+            "videoId": "ibgXSb_fJHE",
+            "url": "https://www.youtube.com/watch?v=ibgXSb_fJHE",
+            "title": "Refugee Video Summary",
+            "channel": "GradeSaver"
+          },
+          "audit": {
+            "duration_mmss": "08:48",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片為暢銷小說《Refugee》的導讀，透過動畫形式介紹了三個不同時代與背景的難民兒童——分別來自1938年納粹德國的約瑟夫、1994年古巴的伊莎貝爾，以及2015年敘利亞的馬哈茂德。影片講述了他們逃離家園、渡過危險海域並面對種種困境的艱辛歷程。最後透過結論歸納出難民命運的共通性，強調他們克服恐懼、追求生存的勇氣與韌性。",
+            "key_english_words_heard": [
+              "refugee",
+              "Berlin",
+              "Syria",
+              "Cuba",
+              "Florida",
+              "Atlantic Ocean",
+              "boat",
+              "journey",
+              "conclusion",
+              "courage"
+            ],
+            "sample_lines_heard": [
+              "The experience of each refugee is not a unique one.",
+              "After fleeing their dangerous homelands, all are connected by geography, the sea, and fate.",
+              "They all find the courage to overcome their fears."
+            ],
+            "video_main_subject": "Refugee novel summary and analysis",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "請注意聽影片中提及 2015 年敘利亞難民逃亡的起點城市名稱是哪一個？",
+            "funny_point_zh": "看動畫時，角色們跨越不同時代和地圖的轉場特效就像穿越時空，超神奇！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛf.juˈdʒiː/",
+                "zh": "難民",
+                "example": "He is a refugee.",
+                "example_zh": "他是一位難民。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑、逃脫",
+                "example": "They escaped the war.",
+                "example_zh": "他們逃離了戰爭。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːr.dɚ/",
+                "zh": "邊界、國界",
+                "example": "They crossed the border.",
+                "example_zh": "他們跨越了邊界。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Hope keeps them alive.",
+                "example_zh": "希望使他們存活下去。"
+              },
+              {
+                "word": "journey",
+                "kk": "/ˈdʒɝː.ni/",
+                "zh": "旅程",
+                "example": "It is a long journey.",
+                "example_zh": "這是一趟漫長的旅程。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "きぼう",
+                "romaji": "kibou",
+                "zh": "希望",
+                "emoji": "🌟"
+              },
+              {
+                "kana": "たび",
+                "romaji": "tabi",
+                "zh": "旅程、旅行",
+                "emoji": "🚢"
+              },
+              {
+                "kana": "かぞく",
+                "romaji": "kazoku",
+                "zh": "家人",
+                "emoji": "👨‍👩‍👧‍👦"
+              }
+            ],
+            "pattern": {
+              "en": "They had to leave their home to find safety.",
+              "zh": "他們不得不離開家園以尋找安全。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Teacher",
+                "en": "Why did Josef flee Germany?",
+                "zh": "為什麼約瑟夫要逃離德國？"
+              },
+              {
+                "speaker": "Student",
+                "en": "Because he was in danger.",
+                "zh": "因為他處於危險之中。"
+              },
+              {
+                "speaker": "Teacher",
+                "en": "Isabel escaped by boat, right?",
+                "zh": "伊莎貝爾是坐船逃跑的對吧？"
+              },
+              {
+                "speaker": "Student",
+                "en": "Yes, she crossed the sea.",
+                "zh": "是的，她橫渡了大海。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Many people lost their homes.",
+                "question_zh": "聽力測驗：根據語音朗讀，選出正確的中文意思。",
+                "options": [
+                  "A. 許多人失去了家園。",
+                  "B. 許多人找到了新工作。",
+                  "C. 許多人回到了學校。"
+                ],
+                "answer": "A",
+                "explain_zh": "“lost their homes” 意指「失去家園」，符合難民流離失所的情境。",
+                "review_zh": "請注意聽關鍵字 lost（失去）與 homes（家園）。",
+                "retest": {
+                  "listen_en": "They left their country safely.",
+                  "question_zh": "聽力測驗：根據語音朗讀，選出正確的中文意思。",
+                  "options": [
+                    "A. 他們安全地離開了國家。",
+                    "B. 他們在國家迷路了。",
+                    "C. 他們沒有離開國家。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“left” 是 leave 的過去式表示離開，“safely” 表示安全地。",
+                  "review_zh": "請留意 left（離開）與 safely（安全地）的發音。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "They walked across the border.",
+                "question_zh": "聽力測驗：根據語音朗讀，選出正確的中文意思。",
+                "options": [
+                  "A. 他們坐火車環遊世界。",
+                  "B. 他們走路跨越了邊界。",
+                  "C. 他們搭飛機出國。"
+                ],
+                "answer": "B",
+                "explain_zh": "“walked across” 指步行穿越，“border” 指邊界，如小說中難民橫跨國界。",
+                "review_zh": "請注意 listened 到的 walked（走路）與 border（邊界）。",
+                "retest": {
+                  "listen_en": "We must find a safe place.",
+                  "question_zh": "聽力測驗：根據語音朗讀，選出正確的中文意思。",
+                  "options": [
+                    "A. 我們必須找到一個安全的地方。",
+                    "B. 我們正在建造一間房子。",
+                    "C. 我們迷失在森林裡了。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“must find” 表示必須找到，“safe place” 表示安全的地方。",
+                  "review_zh": "請注意 listen 到的 must find（必須找到）與 safe place（安全地方）。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "In the novel 《Refugee》, from which country did Mahmoud and his family flee in 2015?",
+                "options": [
+                  "A. Cuba",
+                  "B. Syria",
+                  "C. Germany"
+                ],
+                "answer": "B",
+                "explain_zh": "Mahmoud 的故事背景發生在 2015 年的敘利亞（Syria），因戰亂而被迫逃亡。",
+                "review_zh": "回想影片中 Mahmoud 的篇章標示著 Aleppo, Syria。故答案為 Syria。",
+                "retest": {
+                  "question": "In which year did Josef escape from Nazi Germany on the ship St. Louis?",
+                  "options": [
+                    "A. 1939",
+                    "B. 1994",
+                    "C. 2015"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Josef 的故事設定在 1938 至 1939 年納粹德國時期，搭乘聖路易號嘗試逃離。",
+                  "review_zh": "複習 Josef 的歷史背景年份為 1939 年左右。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What does a 'refugee' mean in English?",
+                "options": [
+                  "A. A person who travels for fun",
+                  "B. A person who is forced to leave their country due to war or danger",
+                  "C. A person who works in a foreign government"
+                ],
+                "answer": "B",
+                "explain_zh": "Refugee（難民）是指因戰爭、迫害或危險被迫離開家園的人。",
+                "review_zh": "複習單字 refugee 的定義為因戰亂迫害逃離家園的人。",
+                "retest": {
+                  "question": "What does 'border' mean?",
+                  "options": [
+                    "A. A line separating two countries or areas",
+                    "B. A large boat on the sea",
+                    "C. A tall building in a city"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Border 指的是國家或地區之間的邊界線。",
+                  "review_zh": "複習 border 代表國與國之間的邊界。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "They had to e____ their country because of the terrible war.",
+                "answer": "escape",
+                "explain_zh": "句意為「因為可怕的戰爭，他們不得不逃離他們的國家。」首字母 e 開頭且符合字數的是 escape。",
+                "review_zh": "複習代表「逃跑、逃脫」的動詞是 escape。",
+                "retest": {
+                  "question": "Even in dark times, they never lost h____.",
+                  "answer": "hope",
+                  "explain_zh": "句意為「即使在黑暗的時刻，他們也從未失去希望。」首字母 h 開頭的名詞是 hope。",
+                  "review_zh": "複習代表「希望」的名詞是 hope。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文的「きぼう (kibou)」對應到英文和小說主題，中文是什麼意思？",
+                "options": [
+                  "A. 希望",
+                  "B. 恐懼",
+                  "C. 悲傷"
+                ],
+                "answer": "A",
+                "explain_zh": "「きぼう (kibou)」漢字寫作「希望」，象徵難民在艱難旅程中堅持下去的力量。",
+                "review_zh": "複習日文「きぼう」就是中文的「希望」。",
+                "retest": {
+                  "question": "日文的「かぞく (kazoku)」對應到小說中角色們重視的核心，中文是什麼意思？",
+                  "options": [
+                    "A. 朋友",
+                    "B. 家人",
+                    "C. 老師"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "「かぞく (kazoku)」意思是「家人」，三位主角都是為了保護家人而踏上逃亡之旅。",
+                  "review_zh": "複習日文「かぞく」即為「家人」。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-5",
+          "topicIndex": 2,
+          "dayLabel": "第 5 回",
+          "topicName": "1938 年納粹德國與水晶之夜（Kristallnacht）",
+          "emoji": "🍱",
+          "accent": "amber",
+          "video": {
+            "videoId": "rBLkebGgcQ4",
+            "url": "https://www.youtube.com/watch?v=rBLkebGgcQ4",
+            "title": "Center Helps Refugees with American Life",
+            "channel": "VOA Learning English"
+          },
+          "audit": {
+            "duration_mmss": "08:28",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片介紹了緬甸難民（克倫族等） resettlement 來到美國費城之後，面臨的文化衝擊、適應新環境與語言的困難。許多難民一開始對美國的想像與現實有落差，但在社區中心「Southeast by Southeast」的幫助下，他們透過學習英語、園藝、縫紉以及繪製壁畫等活動，重新建立文化認同與生活目標。影片呈現了這些弱勢群體如何在多元社區中尋找歸屬感與守望相助的力量。",
+            "key_english_words_heard": [
+              "refugee",
+              "Philadelphia",
+              "Karen",
+              "Thailand",
+              "integration",
+              "mural",
+              "community",
+              "adaptation"
+            ],
+            "sample_lines_heard": [
+              "The first thing Than Than remembers about America is the weather.",
+              "Than Than was born in a refugee camp in Thailand.",
+              "Their new home is Philadelphia, America's fifth largest city."
+            ],
+            "video_main_subject": "refugee resettlement and adaptation in Philadelphia",
+            "matches_topic": false
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Than Than 剛到美國時，對哪一件事感到最驚訝？",
+            "funny_point_zh": "看點：老爺爺在看世界地圖時，拼命指著很遠的地方，超級可愛！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛf.juˈdʒiː/",
+                "zh": "難民",
+                "example": "Refugees escape from war.",
+                "example_zh": "難民逃離戰爭。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːr.dɚ/",
+                "zh": "邊界",
+                "example": "They crossed the border.",
+                "example_zh": "他們跨越邊界。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑",
+                "example": "Josef tried to escape.",
+                "example_zh": "約瑟夫試圖逃跑。"
+              },
+              {
+                "word": "persecution",
+                "kk": "/ˌpɝː.sɪˈkjuː.ʃən/",
+                "zh": "迫害",
+                "example": "They fled persecution.",
+                "example_zh": "他們逃離迫害。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Keep hope alive.",
+                "example_zh": "保持希望活下去。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "ひきみ",
+                "romaji": "hikimi",
+                "zh": "避難",
+                "emoji": "🏃"
+              },
+              {
+                "kana": "こころ",
+                "romaji": "kokoro",
+                "zh": "心",
+                "emoji": "❤️"
+              },
+              {
+                "kana": "いえ",
+                "romaji": "ie",
+                "zh": "家",
+                "emoji": "🏠"
+              }
+            ],
+            "pattern": {
+              "en": "Many refugees have left to escape conflict.",
+              "zh": "許多難民離開以逃避衝突。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Josef",
+                "en": "We must cross the border.",
+                "zh": "我們必須跨越邊界。"
+              },
+              {
+                "speaker": "Isabel",
+                "en": "Let us escape together.",
+                "zh": "讓我們一起逃跑吧。"
+              },
+              {
+                "speaker": "Mahmoud",
+                "en": "Keep hope alive now.",
+                "zh": "現在要保持希望。"
+              },
+              {
+                "speaker": "Teacher",
+                "en": "You are brave kids.",
+                "zh": "你們是勇敢的孩子。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Refugees cross the border safely.",
+                "question_zh": "影片中提到難民們正在做什麼？",
+                "options": [
+                  "A. 跨越邊界尋找安全",
+                  "B. 在學校上英文課",
+                  "C. 在公園開心玩耍"
+                ],
+                "answer": "A",
+                "explain_zh": "影片與小說《Refugee》都強調難民為了生存必須跨越邊界。",
+                "review_zh": "複習：cross the border 意思是跨越邊界。",
+                "retest": {
+                  "listen_en": "They crossed the border yesterday.",
+                  "question_zh": "他們昨天做了什麼事？",
+                  "options": [
+                    "A. 他們昨天跨越了邊界。",
+                    "B. 他們昨天去上學了。",
+                    "C. 他們昨天在公園玩。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "cross the border 是跨越邊界的正確用法。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "She learned English at school.",
+                "question_zh": "這句英文在表達什麼狀況？",
+                "options": [
+                  "A. 她在學校學英文",
+                  "B. 她在家裡煮晚餐",
+                  "C. 她在外面買衣服"
+                ],
+                "answer": "A",
+                "explain_zh": "learn English 意思是學英文，符合影片中英語課程的情境。",
+                "review_zh": "複習：learn English 是學英文。",
+                "retest": {
+                  "listen_en": "They learn English every day.",
+                  "question_zh": "他們每天都在做什麼？",
+                  "options": [
+                    "A. 他們每天都在學英文。",
+                    "B. 他們每天都在踢足球。",
+                    "C. 他們每天都在睡覺。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "learn English 意指學英文。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "在小說《Refugee》與影片中，refugee 這個字的意思是什麼？",
+                "options": [
+                  "A. 難民",
+                  "B. 老師",
+                  "C. 醫生"
+                ],
+                "answer": "A",
+                "explain_zh": "Refugee 指的是因戰爭或迫害而離開家園的難民。",
+                "review_zh": "複習：refugee 就是難民。",
+                "retest": {
+                  "question": "英文單字 escape 的中文意思是？",
+                  "options": [
+                    "A. 逃跑、逃脫",
+                    "B. 建立、建造",
+                    "C. 學習、閱讀"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "escape 表示逃跑或逃離危險。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "影片中老人們在學習英文時展現了什麼精神？",
+                "options": [
+                  "A. 永不放棄的希望與努力",
+                  "B. 想要放棄學習的態度",
+                  "C. 完全不想跟別人說話"
+                ],
+                "answer": "A",
+                "explain_zh": "雖然學英文很困難，但他們依然努力學習、保持希望。",
+                "review_zh": "複習：keep hope alive 代表保持希望。",
+                "retest": {
+                  "question": "為什麼許多難民要離開他們的家鄉？",
+                  "options": [
+                    "A. 為了逃離衝突與迫害",
+                    "B. 為了去旅行度假",
+                    "C. 為了找更好吃的餐廳"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "難民離開家鄉主要是為了逃避戰亂與迫害。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "They want to e _ _ _ p e from war. (請填入正確單字拼寫)",
+                "answer": "scape",
+                "explain_zh": "完整單字為 escape，意思是逃跑。",
+                "review_zh": "複習：escape 是逃跑的意思。",
+                "retest": {
+                  "question": "They crossed the b _ _ d _ r safely. (請填入正確單字拼寫)",
+                  "answer": "or",
+                  "explain_zh": "完整單字為 border，意思是邊界。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「ひきみ (hikimi)」對應到影片的主題是什麼意思？",
+                "options": [
+                  "A. 避難",
+                  "B. 快樂",
+                  "C. 學校"
+                ],
+                "answer": "A",
+                "explain_zh": "ひきみ (hikimi) 呼應難民避難的概念。",
+                "review_zh": "複習：ひきみ 是避難的意思。",
+                "retest": {
+                  "question": "日文「こころ (kokoro)」的中文意思是？",
+                  "options": [
+                    "A. 心",
+                    "B. 筆",
+                    "C. 車"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "こころ (kokoro) 代表心。"
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -4215,6 +4733,153 @@
             ]
           },
           "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-10",
+          "topicIndex": 7,
+          "dayLabel": "第 10 回・極簡零基礎日語",
+          "topicName": "便利商店日語",
+          "emoji": "✨",
+          "accent": "amber",
+          "video": {
+            "videoId": "cAFz4nWkJoA",
+            "url": "https://www.youtube.com/watch?v=cAFz4nWkJoA",
+            "title": "Learn Japanese with Anime #1 | Convenience Store (PDF)",
+            "channel": "Chibi Japanese"
+          },
+          "audit": {
+            "duration_mmss": "05:20",
+            "cefr_level": "A1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "本影片透過可愛的動畫情境，示範在日本便利商店購物的實用日語對話。內容包含結帳時的常用句型、塑膠袋與餐具的詢問應答。並在影片後半部詳細解說文法重點，最後透過測驗題幫助觀眾複習所學內容。",
+            "key_english_words_heard": [
+              "convenience store",
+              "Japanese",
+              "bag",
+              "chopsticks",
+              "cash",
+              "credit card"
+            ],
+            "sample_lines_heard": [
+              "これをください。",
+              "大丈夫です。",
+              "レシートになります。"
+            ],
+            "video_main_subject": "Convenience store Japanese",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽店員在結帳時問了哪兩個常用問題？",
+            "funny_point_zh": "學會用「大丈夫です」一秒優雅拒絕塑膠袋與加熱！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "ふくろ",
+                "romaji": "fu-ku-ro",
+                "zh": "塑膠袋",
+                "emoji": "🛍️"
+              },
+              {
+                "kana": "げんきん",
+                "romaji": "gen-kin",
+                "zh": "現金",
+                "emoji": "💵"
+              },
+              {
+                "kana": "はし",
+                "romaji": "ha-shi",
+                "zh": "筷子",
+                "emoji": "🥢"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "だいじょうぶです",
+                "romaji": "dai-jou-bu de-su",
+                "zh": "不用了、沒關係（拒絕店員詢問時）"
+              },
+              {
+                "kana": "おねがいします",
+                "romaji": "o-ne-gai shi-ma-su",
+                "zh": "麻煩你了、請給我這個（確認需要時）"
+              }
+            ],
+            "ja_tip": "「大丈夫です」不只代表沒問題，在日本超商當店員問你要不要袋子或加熱時，用它來婉拒超級萬用！",
+            "ja_kana": [
+              {
+                "char": "ふ",
+                "romaji": "fu",
+                "from_word": "ふくろ（袋子）",
+                "mnemonic": "像一個人頂著一顆大肚子（ふ）在裝東西"
+              },
+              {
+                "char": "は",
+                "romaji": "ha",
+                "from_word": "はし（筷子）",
+                "mnemonic": "形狀像拿著筷子（は）準備吃飯的手"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "在日本超商，店員問「袋は お付けしますか？」，如果你想要塑膠袋，應該怎麼回答？",
+                "options": [
+                  "A. 大丈夫です",
+                  "B. お願いします",
+                  "C. げんきんです"
+                ],
+                "answer": "B",
+                "explain_zh": "「お願いします」意思是「麻煩你了／請給我」，表示需要塑膠袋。",
+                "review_zh": "需要某樣東西時，回答「お願いします」最正確！",
+                "retest": {
+                  "question": "在日本超商，店員問「お箸は お付けしますか？」，如果你想要筷子，應該怎麼回答？",
+                  "options": [
+                    "A. 大丈夫です",
+                    "B. 現金です",
+                    "C. お願いします"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "表示需要時回答「お願いします」。",
+                  "review_zh": "需要東西時說「お願いします」！",
+                  "retest": null
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "當店員問「こちら温めますか？（需要幫你加熱嗎？）」但你不需要時，應該說哪句？",
+                "options": [
+                  "A. お願いします",
+                  "B. 大丈夫です",
+                  "C. ふくろです"
+                ],
+                "answer": "B",
+                "explain_zh": "「大丈夫です」可以用來禮貌拒絕店員的詢問。",
+                "review_zh": "拒絕不需要的服務或商品時，說「大丈夫です」！",
+                "retest": {
+                  "question": "當店員問「袋は お付けしますか？（需要塑膠袋嗎？）」但你自備環保袋不需要時，應該說哪句？",
+                  "options": [
+                    "A. 大丈夫です",
+                    "B. お願いします",
+                    "C. ありがとうございます"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "不需要時用「大丈夫です」禮貌婉拒。",
+                  "review_zh": "拒絕時說「大丈夫です」！",
+                  "retest": null
+                }
+              }
+            ]
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
