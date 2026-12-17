@@ -98,7 +98,7 @@
         </button>
         <button id="btn-roadmap" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">
           <i data-lucide="calendar-range" class="w-4 h-4 text-indigo-600"></i>
-          <span class="hidden sm:inline">12 週主題表</span>
+          <span class="hidden sm:inline">各班主題表</span>
           <span class="sm:hidden">主題表</span>
         </button>
       </div>
@@ -577,20 +577,17 @@
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
       <div class="p-5 border-b border-slate-100 flex items-center justify-between">
         <div>
-          <h3 class="text-lg font-extrabold text-slate-900">📅 12 主題輪替總覽（ISO 週次 % 12）</h3>
-          <p class="text-xs text-slate-500 mt-0.5">每週依 ISO 週次取餘數決定起始主題，並連續安排三個教學主題。</p>
+          <h3 class="text-lg font-extrabold text-slate-900">📅 各班主題清單</h3>
+          <p class="text-xs text-slate-500 mt-0.5">每產生一課就依序換下一個主題，輪完再從頭；當天主題找不到合格影片時，會改用後面的主題。</p>
         </div>
         <button id="close-roadmap" type="button" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
       <div class="p-5 overflow-y-auto space-y-4">
-        <div class="flex flex-wrap items-center gap-3 bg-indigo-50/80 border border-indigo-200/70 rounded-xl p-3.5">
-          <label for="sim-week-input" class="text-xs font-bold text-indigo-900">試算任意 ISO 週次（1–53）：</label>
-          <input id="sim-week-input" type="number" min="1" max="53" value="49" class="w-20 px-2.5 py-1 rounded-lg border border-indigo-300 bg-white text-sm font-bold text-center text-indigo-900 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-          <span id="sim-week-result" class="text-xs font-semibold text-indigo-700"></span>
-        </div>
-        <div id="roadmap-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        <div id="roadmap-tabs" class="flex flex-wrap gap-2"></div>
+        <div id="roadmap-note" class="text-xs font-semibold text-indigo-700 bg-indigo-50/80 border border-indigo-200/70 rounded-xl p-3"></div>
+        <div id="roadmap-grid" class="space-y-4"></div>
       </div>
     </div>
   </div>
@@ -766,6 +763,13 @@
         }
         if (data && Array.isArray(data.tracks) && data.tracks.length > 0) {
           TRACKS = data.tracks;
+          // 主題表用：lessons.json 原始的課數與已上過的主題（在合併本機進度之前記下）
+          TRACK_TOPIC_STATS = {};
+          data.tracks.forEach(t => {
+            const all = [...(t.lessons || []), ...(t.autoPool || [])];
+            TRACK_TOPIC_STATS[t.id] = { count: all.length, used: new Set(all.map(l => l && l.topicName).filter(Boolean)) };
+          });
+          loadTopicConfig();
         } else if (data && Array.isArray(data.lessons) && data.lessons.length > 0) {
           TRACKS = [{ id: "default", name: "預設英語課程", badge: "A2", lessons: data.lessons }];
         } else {
@@ -797,8 +801,6 @@
         loadCloudConfig(data.cloudSync || null);
         updateCloudSyncBadgeUI();
         updateMonthlyStatusUI();
-        const simInput = document.getElementById("sim-week-input");
-        if (simInput) simInput.value = ACTIVE_ISO_WEEK;
         applyGateVisibility();
         selectTrack(TRACKS[0].id);
         if (cloudConfig.firebaseDbUrl) {
@@ -2908,32 +2910,97 @@
       }
     }
 
-    function renderRoadmap(weekNum) {
-      const w = Math.max(1, Math.min(53, parseInt(weekNum, 10) || CURRENT_ISO_WEEK));
-      const base = w % 12;
-      const activeIndices = [base, (base + 1) % 12, (base + 2) % 12];
-      document.getElementById("sim-week-result").textContent = `第 ${w} 週 → 餘數 ${base} → 本週三主題：#${activeIndices.join("、#")}`;
+    // ===== 各班主題表（資料來自 config.json，與自動補課用的是同一份清單）=====
+    let TRACK_TOPIC_STATS = {};
+    let TOPIC_CONFIG = null;
+    let ROADMAP_TRACK_ID = null;
+
+    async function loadTopicConfig() {
+      try {
+        const res = await fetch("./config.json?v=" + Date.now(), { cache: "no-store" });
+        if (res.ok) TOPIC_CONFIG = await res.json();
+      } catch (e) { TOPIC_CONFIG = null; }
+    }
+
+    // 回傳 [{ title, topics, nextIdx }]；nextIdx 是下一次自動補課預計的主題
+    function getTrackTopicGroups(trackId) {
+      if (!TOPIC_CONFIG || !Array.isArray(TOPIC_CONFIG.tracks)) return [];
+      const cfg = TOPIC_CONFIG.tracks.find(t => t.id === trackId);
+      if (!cfg) return [];
+      const fallback = Array.isArray(TOPIC_CONFIG.topics_12) ? TOPIC_CONFIG.topics_12 : [];
+      const nextNum = ((TRACK_TOPIC_STATS[trackId] || {}).count || 0) + 1;
+      if (cfg.en_profile) {
+        const sub = nextNum % 2 === 1 ? "en" : "ja";
+        const en = cfg.en_topics || fallback, ja = cfg.ja_topics || fallback;
+        return [
+          { title: "英文課（單數回）", topics: en, nextIdx: sub === "en" && en.length ? Math.floor(nextNum / 2) % en.length : -1 },
+          { title: "日文課（雙數回）", topics: ja, nextIdx: sub === "ja" && ja.length ? Math.floor(nextNum / 2) % ja.length : -1 }
+        ];
+      }
+      const topics = cfg.topics || fallback;
+      const start = Number(cfg.topic_start_at) || 0;
+      return [{ title: "主題", topics, nextIdx: topics.length ? (((nextNum - start) % topics.length) + topics.length) % topics.length : -1 }];
+    }
+
+    async function renderRoadmap() {
+      if (!TOPIC_CONFIG) await loadTopicConfig();
+      if (!ROADMAP_TRACK_ID || !TRACKS.some(t => t.id === ROADMAP_TRACK_ID)) ROADMAP_TRACK_ID = ACTIVE_TRACK_ID;
+      const tabs = document.getElementById("roadmap-tabs");
+      tabs.innerHTML = "";
+      TRACKS.forEach(t => {
+        const b = document.createElement("button");
+        b.type = "button";
+        const on = t.id === ROADMAP_TRACK_ID;
+        b.className = `px-3 py-1.5 rounded-lg text-xs font-extrabold border transition ${on ? "bg-indigo-600 text-white border-indigo-600" : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"}`;
+        b.textContent = t.name || t.id;
+        b.addEventListener("click", () => { ROADMAP_TRACK_ID = t.id; renderRoadmap(); });
+        tabs.appendChild(b);
+      });
 
       const grid = document.getElementById("roadmap-grid");
+      const note = document.getElementById("roadmap-note");
       grid.innerHTML = "";
-      ALL_TOPICS.forEach((t) => {
-        const pos = activeIndices.indexOf(t.id);
-        const dayNames = ["週一", "週三", "週五"];
-        const el = document.createElement("div");
-        el.className = `p-3 rounded-xl border flex items-center justify-between gap-2 ${
-          pos !== -1 ? "bg-indigo-50 border-indigo-400 shadow-sm" : "bg-slate-50 border-slate-200"
-        }`;
-        el.innerHTML = `
-          <div class="flex items-center gap-2.5">
-            <span class="text-xl">${t.emoji}</span>
-            <div>
-              <div class="text-[11px] font-bold ${pos !== -1 ? "text-indigo-600" : "text-slate-400"}">餘數 ${t.id}</div>
-              <div class="text-sm font-bold text-slate-900">${t.name}</div>
-            </div>
-          </div>
-          ${pos !== -1 ? `<span class="px-2 py-0.5 rounded-md bg-indigo-600 text-white text-[11px] font-bold">${dayNames[pos]}</span>` : ""}
-        `;
-        grid.appendChild(el);
+      const groups = getTrackTopicGroups(ROADMAP_TRACK_ID);
+      if (!groups.length) {
+        note.textContent = "目前讀不到主題設定，請稍後再開一次。";
+        return;
+      }
+      const used = (TRACK_TOPIC_STATS[ROADMAP_TRACK_ID] || {}).used || new Set();
+      const total = groups.reduce((n, g) => n + g.topics.length, 0);
+      note.textContent = `共 ${total} 個主題。藍框＝下一次自動補課預計的主題；✓＝已經有課程用過。`;
+      groups.forEach(g => {
+        const sec = document.createElement("div");
+        if (groups.length > 1) {
+          const h = document.createElement("div");
+          h.className = "text-sm font-extrabold text-slate-800 mb-2";
+          h.textContent = `${g.title}・${g.topics.length} 個主題`;
+          sec.appendChild(h);
+        }
+        const list = document.createElement("div");
+        list.className = "grid grid-cols-1 sm:grid-cols-2 gap-2";
+        g.topics.forEach((name, i) => {
+          const isNext = i === g.nextIdx;
+          const el = document.createElement("div");
+          el.className = `p-2.5 rounded-xl border flex items-center justify-between gap-2 ${isNext ? "bg-indigo-50 border-indigo-400 shadow-sm" : "bg-slate-50 border-slate-200"}`;
+          const left = document.createElement("div");
+          left.className = "flex items-center gap-2 min-w-0";
+          const num = document.createElement("span");
+          num.className = `shrink-0 w-6 h-6 rounded-md flex items-center justify-center text-[11px] font-extrabold ${isNext ? "bg-indigo-600 text-white" : "bg-white text-slate-500 border border-slate-200"}`;
+          num.textContent = String(i + 1);
+          const label = document.createElement("span");
+          label.className = "text-sm font-bold text-slate-900";
+          label.textContent = name;
+          left.appendChild(num); left.appendChild(label);
+          el.appendChild(left);
+          const tag = document.createElement("span");
+          tag.className = "shrink-0 text-[11px] font-bold";
+          if (isNext) { tag.className += " px-2 py-0.5 rounded-md bg-indigo-600 text-white"; tag.textContent = "下一課"; }
+          else if (used.has(name)) { tag.className += " text-emerald-600"; tag.textContent = "✓"; }
+          el.appendChild(tag);
+          list.appendChild(el);
+        });
+        sec.appendChild(list);
+        grid.appendChild(sec);
       });
     }
 
@@ -3345,14 +3412,12 @@
 
       // Roadmap Modal
       document.getElementById("btn-roadmap").addEventListener("click", () => {
-        renderRoadmap(document.getElementById("sim-week-input").value);
+        ROADMAP_TRACK_ID = ACTIVE_TRACK_ID;
+        renderRoadmap();
         document.getElementById("modal-roadmap").classList.remove("hidden");
       });
       document.getElementById("close-roadmap").addEventListener("click", () => {
         document.getElementById("modal-roadmap").classList.add("hidden");
-      });
-      document.getElementById("sim-week-input").addEventListener("input", (e) => {
-        renderRoadmap(e.target.value);
       });
       document.getElementById("modal-roadmap").addEventListener("click", (e) => {
         if (e.target.id === "modal-roadmap") e.currentTarget.classList.add("hidden");
