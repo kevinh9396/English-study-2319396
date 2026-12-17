@@ -155,6 +155,24 @@ def duration_to_minutes(mmss: str) -> float:
     return 99.0
 
 
+def topic_ok(audit: dict) -> bool:
+    """影片必須被明確判定為符合主題；欄位缺漏一律視為不符合"""
+    return str(audit.get("matches_topic", "")).strip().lower() == "true"
+
+
+def acceptable_fallback(audit: dict, track: dict) -> bool:
+    """備援條件：主題相符、適合 13 歲、長度在該班範圍內（程度與好笑度可放寬）"""
+    if not topic_ok(audit) or not bool(audit.get("suitable_for_13yo")):
+        return False
+    mins = duration_to_minutes(audit.get("duration_mmss", "99:00"))
+    sub = track.get("_kevin_sub")
+    if sub == "en":
+        return float(track.get("en_min_duration_min", 3)) <= mins <= float(track.get("en_max_duration_min", 10))
+    if sub == "ja":
+        return mins <= float(track.get("ja_max_duration_min", 6))
+    return mins <= float(track.get("max_duration_min", 10))
+
+
 def audit_video(client, video: dict, track: dict, topic_name: str = ""):
     """步驟 3：Gemini 觀看影片審核"""
     prompt = (
@@ -163,7 +181,9 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
         '"is_animated":true/false,"suitable_for_13yo":true/false,"funny_score_1to5":3,'
         '"summary_zh_tw":"<3 sentences Traditional Chinese>","key_english_words_heard":["..."],'
         '"sample_lines_heard":["<3 short lines actually spoken>"],'
-        f'"matches_topic":true/false (is the video mainly about: {topic_name or "any topic"}?)}}'
+        f'"video_main_subject":"<what the video is actually about, 1 short English phrase>",'
+        f'"matches_topic":true/false (true ONLY if the main subject of the whole video is clearly: {topic_name or "any topic"}; '
+        f'false if the topic is only mentioned briefly, loosely related, or the video is about something else)}}'
     )
     resp = gemini_call(client, 
         model=MODEL_NAME,
@@ -179,7 +199,7 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
             <= float(track.get("en_max_duration_min", 10))
             and any(lv in str(audit.get("cefr_level", "")).upper() for lv in ("B1", "B2", "C1"))
             and bool(audit.get("suitable_for_13yo"))
-            and str(audit.get("matches_topic", True)).lower() == "true"
+            and topic_ok(audit)
         )
         return ok, audit
     if sub == "ja":
@@ -187,7 +207,7 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
             duration_to_minutes(audit.get("duration_mmss", "99:00")) <= float(track.get("ja_max_duration_min", 6))
             and str(audit.get("speech_speed", "")).lower() in ("slow", "normal")
             and bool(audit.get("suitable_for_13yo"))
-            and str(audit.get("matches_topic", True)).lower() == "true"
+            and topic_ok(audit)
         )
         return ok, audit
     max_min = float(track.get("max_duration_min", 10))
@@ -198,6 +218,7 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
         and bool(audit.get("is_animated"))
         and bool(audit.get("suitable_for_13yo"))
         and int(audit.get("funny_score_1to5", 0)) >= 3
+        and topic_ok(audit)
     )
     return ok, audit
 
@@ -323,22 +344,15 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
             if ok:
                 chosen_video, chosen_audit = cand, audit
                 break
-            if track.get("_kevin_sub") == "en":
-                mins = duration_to_minutes(audit.get("duration_mmss", "99:00"))
-                if (float(track.get("en_min_duration_min", 3)) <= mins <= float(track.get("en_max_duration_min", 10))
-                        and str(audit.get("matches_topic", True)).lower() == "true"):
-                    length_ok.append((cand, audit))
+            if acceptable_fallback(audit, track):
+                length_ok.append((cand, audit))
         except Exception as e:
             print(f"Audit skip {cand['videoId']}: {e}")
     if not chosen_video and length_ok:
         chosen_video, chosen_audit = length_ok[0]
-    if not chosen_video and track.get("_kevin_sub") == "en":
-        print("No Kevin EN candidate met the length/topic rules; skipping this round.")
-        return None
-    if not chosen_video and candidates:
-        chosen_video = candidates[0]
-        _, chosen_audit = audit_video(client, chosen_video, track, topic_name)
     if not chosen_video:
+        # 沒有任何主題相符的影片就跳過這一輪（隔天排程會再試），不硬塞不相關的影片
+        print(f"[{track.get('id')}] No on-topic candidate for '{topic_name}'; skipping this round.")
         return None
     sub = track.get("_kevin_sub")
     if sub == "en":
