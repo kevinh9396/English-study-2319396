@@ -357,6 +357,35 @@ JSON 必須包含：
     return course
 
 
+def fix_choice_answer(q):
+    """選擇題答案一律存成選項字母；模型偶爾回傳「B. 整句選項」，網頁會因此把答對判成答錯"""
+    if not isinstance(q, dict):
+        return
+    opts = q.get("options")
+    ans = q.get("answer")
+    if not isinstance(opts, list) or not opts or not isinstance(ans, str):
+        return
+    m = re.match(r"^\s*([A-Da-d])(?:[.)、．:：\s]|$)", ans)
+    if m:
+        q["answer"] = m.group(1).upper()
+        return
+    strip = lambda x: re.sub(r"^[A-Da-d][.)、．:：]\s*", "", str(x).strip()).strip()
+    for i, o in enumerate(opts):
+        if strip(o) == strip(ans):
+            q["answer"] = "ABCD"[i]
+            return
+
+
+def normalize_course_quiz(course):
+    for q in (course or {}).get("quiz", []) or []:
+        fix_choice_answer(q)
+        rt = q.get("retest") if isinstance(q, dict) else None
+        if isinstance(rt, dict):
+            rt.setdefault("type", q.get("type"))
+            fix_choice_answer(rt)
+    return course
+
+
 def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str, track: dict):
     candidates = search_candidates(client, topic_name, track)
     chosen_video = None
@@ -402,7 +431,7 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
         "accent": ACCENTS[slot_idx % len(ACCENTS)],
         "video": chosen_video,
         "audit": chosen_audit,
-        "course": course,
+        "course": normalize_course_quiz(course),
     }
     if sub in ("en", "ja"):
         lesson["mode"] = f"kevin_{sub}"

@@ -797,6 +797,7 @@
           }
         });
         upgradeClonesWithPool();
+        repairMisgradedAnswers();
         ACTIVE_ISO_WEEK = Number(data.isoWeek) || 50;
         ACTIVE_DATE_LABEL = data.dateLabel || "2026-12-11";
         loadCloudConfig(data.cloudSync || null);
@@ -940,6 +941,7 @@
         monthlyWrongBank: state.monthlyWrongBank,
         monthlyReviewAnswers: state.monthlyReviewAnswers,
         monthlyReviewUnlocked: state.monthlyReviewUnlocked,
+        gradingFixes: state.gradingFixes || {},
         updatedAt: state.updatedAt || Date.now()
       };
     }
@@ -979,6 +981,7 @@
       }
 
       state.masteredVocab = Object.assign({}, state.masteredVocab, remote.masteredVocab || {});
+      state.gradingFixes = Object.assign({}, state.gradingFixes || {}, remote.gradingFixes || {});
       state.removedLessonIds = Object.assign({}, state.removedLessonIds, remote.removedLessonIds || {});
       state.generatedNextFor = Object.assign({}, state.generatedNextFor, remote.generatedNextFor || {});
       state.monthlyReviewUnlocked = Object.assign({}, state.monthlyReviewUnlocked, remote.monthlyReviewUnlocked || {});
@@ -1034,6 +1037,73 @@
     }
 
     // Firebase 不儲存空陣列／空物件：從雲端同步回來的課程會缺欄位，在這裡補回預設值
+    // 選擇題的標準答案必須是選項字母（A/B/C）。出題時偶爾會寫成「B. 好的，請（拿去）」整句，
+    // 這會讓答對也被判錯 → 一律轉成字母
+    function letterOfChoice(q) {
+      if (!q || !Array.isArray(q.options) || q.options.length === 0 || typeof q.answer !== "string") return null;
+      const a = q.answer.trim();
+      const m = a.match(/^([A-Da-d])(?:[\.\)、．:：\s]|$)/);
+      if (m) return m[1].toUpperCase();
+      const strip = x => String(x).trim().replace(/^[A-Da-d][\.\)、．:：]\s*/, "").trim();
+      const idx = q.options.findIndex(o => strip(o) === strip(a));
+      return idx >= 0 ? "ABCD"[idx] : null;
+    }
+
+    function fixChoiceAnswer(q) {
+      const letter = letterOfChoice(q);
+      if (letter && q.answer !== letter) q.answer = letter;
+    }
+
+    // 修正被誤判的作答紀錄：答案字串格式錯誤時，孩子選對的字母被記成錯 → 改回答對，
+    // 移除因此進入錯題庫的題目，並扣回錯題統計（每題只扣一次）
+    function repairMisgradedAnswers() {
+      let changed = false;
+      if (!state.gradingFixes || typeof state.gradingFixes !== "object") state.gradingFixes = {};
+      const fixes = state.gradingFixes;
+      Object.keys(state.monthlyWrongBank || {}).forEach(mk => {
+        const lst = state.monthlyWrongBank[mk];
+        if (!Array.isArray(lst)) return;
+        const kept = lst.filter(it => {
+          if (!it || !it.q) return true;
+          const letter = letterOfChoice(it.q);
+          return !(letter && it.q.answer !== letter);
+        });
+        if (kept.length !== lst.length) { state.monthlyWrongBank[mk] = kept; changed = true; }
+      });
+      TRACKS.forEach(t => {
+        [...(t.lessons || []), ...(t.autoPool || [])].forEach(l => {
+          const quiz = (l && l.course && Array.isArray(l.course.quiz)) ? l.course.quiz : [];
+          if (!quiz.length) return;
+          const flip = (map, key, qq, statType, markKey) => {
+            const rec = map[key];
+            if (!rec || rec.correct || !qq || !Array.isArray(qq.options) || !qq.options.length) return;
+            if (String(rec.picked) !== String(qq.answer)) return;
+            rec.correct = true;
+            changed = true;
+            const fk = `${l.id}::${markKey}`;
+            if (!fixes[fk]) {
+              fixes[fk] = true;
+              const st = state.errorStatsByTrack[t.id];
+              if (st && st[statType] && st[statType].errors > 0) st[statType].errors -= 1;
+            }
+          };
+          if (state.quizAnswers[l.id]) {
+            const ans = toAnswerMap(state.quizAnswers[l.id]);
+            quiz.forEach((q, i) => flip(ans, String(i), q, q.type, String(i)));
+            state.quizAnswers[l.id] = ans;
+          }
+          const rs = state.retestState[l.id];
+          if (rs && rs.answers) {
+            const ra = toAnswerMap(rs.answers);
+            quiz.forEach((q, i) => { if (q.retest) flip(ra, String(i), q.retest, q.type, `${i}-retest`); });
+            rs.answers = ra;
+          }
+        });
+      });
+      if (changed) saveState();
+      return changed;
+    }
+
     function normalizeLesson(l) {
       if (!l || typeof l !== "object") return l;
       if (!l.course || typeof l.course !== "object") l.course = {};
@@ -1048,6 +1118,9 @@
       c.quiz.forEach(q => {
         if (q && !Array.isArray(q.options) && q.options && typeof q.options === "object") q.options = Object.values(q.options);
         if (q && q.retest && !Array.isArray(q.retest.options) && q.retest.options && typeof q.retest.options === "object") q.retest.options = Object.values(q.retest.options);
+        if (q && q.retest && !q.retest.type) q.retest.type = q.type;
+        fixChoiceAnswer(q);
+        if (q) fixChoiceAnswer(q.retest);
       });
       if (!l.audit || typeof l.audit !== "object") l.audit = {};
       if (!Array.isArray(l.audit.key_english_words_heard)) l.audit.key_english_words_heard = [];
@@ -1160,6 +1233,7 @@
         }
       });
       upgradeClonesWithPool();
+      repairMisgradedAnswers();
       const curTrack = TRACKS.find(t => t.id === ACTIVE_TRACK_ID) || TRACKS[0];
       if (curTrack) {
         WEEKLY_LESSONS = curTrack.lessons || [];
@@ -1275,6 +1349,7 @@
             state.generatedLessonsByTrack = parsed.generatedLessonsByTrack || {};
             state.generatedNextFor = parsed.generatedNextFor || {};
             state.removedLessonIds = parsed.removedLessonIds || {};
+            state.gradingFixes = (parsed.gradingFixes && typeof parsed.gradingFixes === "object") ? parsed.gradingFixes : {};
             state.monthlyWrongBank = parsed.monthlyWrongBank || {};
             state.monthlyReviewAnswers = parsed.monthlyReviewAnswers || {};
             state.monthlyReviewUnlocked = parsed.monthlyReviewUnlocked || {};

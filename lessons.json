@@ -1183,7 +1183,8 @@
                   "answer": "B",
                   "explain_zh": "kitchen 是廚房，clean 是乾淨。",
                   "review_zh": "複習：Keep + 名詞 + 形容詞 代表保持某狀態。",
-                  "retest": null
+                  "retest": null,
+                  "type": "listening"
                 }
               },
               {
@@ -1209,7 +1210,8 @@
                   "answer": "A",
                   "explain_zh": "ants 是螞蟻，sugar 是糖。",
                   "review_zh": "複習：love 表示喜歡。",
-                  "retest": null
+                  "retest": null,
+                  "type": "listening"
                 }
               },
               {
@@ -1233,7 +1235,8 @@
                   "answer": "A",
                   "explain_zh": "clean 的中文意思是乾淨的。",
                   "review_zh": "複習：clean 形容沒有髒汙。",
-                  "retest": null
+                  "retest": null,
+                  "type": "mcq"
                 }
               },
               {
@@ -1257,7 +1260,8 @@
                   "answer": "A",
                   "explain_zh": "bug 的意思是蟲子。",
                   "review_zh": "複習：bug 也可以指小昆蟲。",
-                  "retest": null
+                  "retest": null,
+                  "type": "mcq"
                 }
               },
               {
@@ -1271,7 +1275,8 @@
                   "answer": "i",
                   "explain_zh": "拼字練習：dirty（髒的）中間缺 i。",
                   "review_zh": "複習：dirty 的拼法是 d-i-r-t-y。",
-                  "retest": null
+                  "retest": null,
+                  "type": "fill"
                 }
               },
               {
@@ -1295,7 +1300,8 @@
                   "answer": "A",
                   "explain_zh": "いぬ（inu）對應中文是狗。",
                   "review_zh": "複習：いぬ是常見的動物日文單字。",
-                  "retest": null
+                  "retest": null,
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -1446,7 +1452,8 @@
                     "C. 石頭"
                   ],
                   "answer": "A",
-                  "explain_zh": "sunlight 的意思是陽光，植物生長需要陽光。"
+                  "explain_zh": "sunlight 的意思是陽光，植物生長需要陽光。",
+                  "type": "listening"
                 }
               },
               {
@@ -1470,7 +1477,8 @@
                     "C. 書本"
                   ],
                   "answer": "A",
-                  "explain_zh": "sunset 的意思是日落，黃昏時可以看到。"
+                  "explain_zh": "sunset 的意思是日落，黃昏時可以看到。",
+                  "type": "listening"
                 }
               },
               {
@@ -1492,7 +1500,8 @@
                     "C. 房間"
                   ],
                   "answer": "A",
-                  "explain_zh": "season 的中文意思是季節。"
+                  "explain_zh": "season 的中文意思是季節。",
+                  "type": "mcq"
                 }
               },
               {
@@ -1514,7 +1523,8 @@
                     "C. weather"
                   ],
                   "answer": "A",
-                  "explain_zh": "sunlight 代表陽光，sun 是太陽、light 是光。"
+                  "explain_zh": "sunlight 代表陽光，sun 是太陽、light 是光。",
+                  "type": "mcq"
                 }
               },
               {
@@ -1526,7 +1536,8 @@
                 "retest": {
                   "question": "Spring is a green s______.",
                   "answer": "eason",
-                  "explain_zh": "句子缺少 season（季節）這個字。"
+                  "explain_zh": "句子缺少 season（季節）這個字。",
+                  "type": "fill"
                 }
               },
               {
@@ -1548,7 +1559,8 @@
                     "C. 秋天"
                   ],
                   "answer": "A",
-                  "explain_zh": "「あめ (ame)」在日文中是「雨」的意思。"
+                  "explain_zh": "「あめ (ame)」在日文中是「雨」的意思。",
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -1700,7 +1712,8 @@
                     "C. 學生"
                   ],
                   "answer": "A",
-                  "explain_zh": "聽到的句子是 She is an architect.（她是一位建築師）。"
+                  "explain_zh": "聽到的句子是 She is an architect.（她是一位建築師）。",
+                  "type": "listening"
                 }
               },
               {
@@ -1724,7 +1737,8 @@
                     "C. 漫畫"
                   ],
                   "answer": "A",
-                  "explain_zh": "聽到的句子是 They like modern design.（他們喜歡現代設計）。"
+                  "explain_zh": "聽到的句子是 They like modern design.（他們喜歡現代設計）。",
+                  "type": "listening"
                 }
               },
               {
@@ -1746,7 +1760,8 @@
                     "C. 一把鑰匙"
                   ],
                   "answer": "A",
-                  "explain_zh": "Max 在圖紙上發現了一個 problem（問題）。"
+                  "explain_zh": "Max 在圖紙上發現了一個 problem（問題）。",
+                  "type": "mcq"
                 }
               },
               {
@@ -1768,7 +1783,8 @@
                     "C. 離開公司"
                   ],
                   "answer": "A",
-                  "explain_zh": "老闆讓 Max 來 lead the new design team（帶領新設計團隊）。"
+                  "explain_zh": "老闆讓 Max 來 lead the new design team（帶領新設計團隊）。",
+                  "type": "mcq"
                 }
               },
               {
@@ -1780,7 +1796,8 @@
                 "retest": {
                   "question": "He loves modern d____n. (請填入正確單字)",
                   "answer": "design",
-                  "explain_zh": "d-e-s-i-g-n 意思是設計。"
+                  "explain_zh": "d-e-s-i-g-n 意思是設計。",
+                  "type": "fill"
                 }
               },
               {
@@ -1802,7 +1819,8 @@
                     "C. 學校"
                   ],
                   "answer": "A",
-                  "explain_zh": "ゆめ (yume) 是日文的「夢想」。"
+                  "explain_zh": "ゆめ (yume) 是日文的「夢想」。",
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -2587,7 +2605,8 @@
                     "C. 朋友"
                   ],
                   "answer": "A",
-                  "explain_zh": "句子說 They looked for safety，意指尋找安全。"
+                  "explain_zh": "句子說 They looked for safety，意指尋找安全。",
+                  "type": "listening"
                 }
               },
               {
@@ -2611,7 +2630,8 @@
                     "C. 唱歌"
                   ],
                   "answer": "A",
-                  "explain_zh": "escape 的意思是逃跑或逃離危險。"
+                  "explain_zh": "escape 的意思是逃跑或逃離危險。",
+                  "type": "listening"
                 }
               },
               {
@@ -2633,7 +2653,8 @@
                     "C. 參加運動會"
                   ],
                   "answer": "B",
-                  "explain_zh": "三位主角都是為了逃離危險而踏上漫長的逃難旅程。"
+                  "explain_zh": "三位主角都是為了逃離危險而踏上漫長的逃難旅程。",
+                  "type": "mcq"
                 }
               },
               {
@@ -2655,7 +2676,8 @@
                     "C. 昂貴的手機"
                   ],
                   "answer": "B",
-                  "explain_zh": "安全與保護是庇護難民的核心義務。"
+                  "explain_zh": "安全與保護是庇護難民的核心義務。",
+                  "type": "mcq"
                 }
               },
               {
@@ -2668,7 +2690,8 @@
                   "question": "The war made them f_____ from their home.",
                   "answer": "flee",
                   "explain_zh": "句意為「戰爭使他們從家鄉逃離」。flee 是逃跑的意思。",
-                  "review_zh": "複習：f-l-e-e 拼寫為 flee（逃離）。"
+                  "review_zh": "複習：f-l-e-e 拼寫為 flee（逃離）。",
+                  "type": "fill"
                 }
               },
               {
@@ -2690,7 +2713,8 @@
                     "C. 老師"
                   ],
                   "answer": "B",
-                  "explain_zh": "「かぞく」對應漢字「家族」，意思是家人。"
+                  "explain_zh": "「かぞく」對應漢字「家族」，意思是家人。",
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -2846,7 +2870,8 @@
                   ],
                   "answer": "A",
                   "explain_zh": "“left” 是 leave 的過去式表示離開，“safely” 表示安全地。",
-                  "review_zh": "請留意 left（離開）與 safely（安全地）的發音。"
+                  "review_zh": "請留意 left（離開）與 safely（安全地）的發音。",
+                  "type": "listening"
                 }
               },
               {
@@ -2871,7 +2896,8 @@
                   ],
                   "answer": "A",
                   "explain_zh": "“must find” 表示必須找到，“safe place” 表示安全的地方。",
-                  "review_zh": "請注意 listen 到的 must find（必須找到）與 safe place（安全地方）。"
+                  "review_zh": "請注意 listen 到的 must find（必須找到）與 safe place（安全地方）。",
+                  "type": "listening"
                 }
               },
               {
@@ -2894,7 +2920,8 @@
                   ],
                   "answer": "A",
                   "explain_zh": "Josef 的故事設定在 1938 至 1939 年納粹德國時期，搭乘聖路易號嘗試逃離。",
-                  "review_zh": "複習 Josef 的歷史背景年份為 1939 年左右。"
+                  "review_zh": "複習 Josef 的歷史背景年份為 1939 年左右。",
+                  "type": "mcq"
                 }
               },
               {
@@ -2917,7 +2944,8 @@
                   ],
                   "answer": "A",
                   "explain_zh": "Border 指的是國家或地區之間的邊界線。",
-                  "review_zh": "複習 border 代表國與國之間的邊界。"
+                  "review_zh": "複習 border 代表國與國之間的邊界。",
+                  "type": "mcq"
                 }
               },
               {
@@ -2930,7 +2958,8 @@
                   "question": "Even in dark times, they never lost h____.",
                   "answer": "hope",
                   "explain_zh": "句意為「即使在黑暗的時刻，他們也從未失去希望。」首字母 h 開頭的名詞是 hope。",
-                  "review_zh": "複習代表「希望」的名詞是 hope。"
+                  "review_zh": "複習代表「希望」的名詞是 hope。",
+                  "type": "fill"
                 }
               },
               {
@@ -2953,7 +2982,8 @@
                   ],
                   "answer": "B",
                   "explain_zh": "「かぞく (kazoku)」意思是「家人」，三位主角都是為了保護家人而踏上逃亡之旅。",
-                  "review_zh": "複習日文「かぞく」即為「家人」。"
+                  "review_zh": "複習日文「かぞく」即為「家人」。",
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -3106,7 +3136,8 @@
                     "C. 他們昨天在公園玩。"
                   ],
                   "answer": "A",
-                  "explain_zh": "cross the border 是跨越邊界的正確用法。"
+                  "explain_zh": "cross the border 是跨越邊界的正確用法。",
+                  "type": "listening"
                 }
               },
               {
@@ -3130,7 +3161,8 @@
                     "C. 他們每天都在睡覺。"
                   ],
                   "answer": "A",
-                  "explain_zh": "learn English 意指學英文。"
+                  "explain_zh": "learn English 意指學英文。",
+                  "type": "listening"
                 }
               },
               {
@@ -3152,7 +3184,8 @@
                     "C. 學習、閱讀"
                   ],
                   "answer": "A",
-                  "explain_zh": "escape 表示逃跑或逃離危險。"
+                  "explain_zh": "escape 表示逃跑或逃離危險。",
+                  "type": "mcq"
                 }
               },
               {
@@ -3174,7 +3207,8 @@
                     "C. 為了找更好吃的餐廳"
                   ],
                   "answer": "A",
-                  "explain_zh": "難民離開家鄉主要是為了逃避戰亂與迫害。"
+                  "explain_zh": "難民離開家鄉主要是為了逃避戰亂與迫害。",
+                  "type": "mcq"
                 }
               },
               {
@@ -3186,7 +3220,8 @@
                 "retest": {
                   "question": "They crossed the b _ _ d _ r safely. (請填入正確單字拼寫)",
                   "answer": "or",
-                  "explain_zh": "完整單字為 border，意思是邊界。"
+                  "explain_zh": "完整單字為 border，意思是邊界。",
+                  "type": "fill"
                 }
               },
               {
@@ -3208,7 +3243,8 @@
                     "C. 車"
                   ],
                   "answer": "A",
-                  "explain_zh": "こころ (kokoro) 代表心。"
+                  "explain_zh": "こころ (kokoro) 代表心。",
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -4492,7 +4528,7 @@
                   "B. 好的，請（拿去）",
                   "C. 請問多少錢？"
                 ],
-                "answer": "B. 好的，請（拿去）",
+                "answer": "B",
                 "explain_zh": "「どうぞ」是請對方收下或請便時常用的禮貌用語。",
                 "review_zh": "當你把護照或房卡交給對方時，就可以說「はい、どうぞ。」。",
                 "retest": {
@@ -4502,7 +4538,8 @@
                     "B. ありがとう ございます。",
                     "C. わかりました。"
                   ],
-                  "answer": "A. はい、どうぞ。"
+                  "answer": "A",
+                  "type": "ja_mcq"
                 }
               },
               {
@@ -4513,7 +4550,7 @@
                   "B. 鑰匙",
                   "C. 早餐"
                 ],
-                "answer": "A. 房間",
+                "answer": "A",
                 "explain_zh": "影片中櫃檯人員介紹「お部屋（heya）は7階です」意思是房間在7樓。",
                 "review_zh": "「へや」就是中文的房間喔！",
                 "retest": {
@@ -4523,7 +4560,8 @@
                     "B. 房間",
                     "C. 餐廳"
                   ],
-                  "answer": "B. 房間"
+                  "answer": "B",
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -4850,7 +4888,8 @@
                   "answer": "C",
                   "explain_zh": "表示需要時回答「お願いします」。",
                   "review_zh": "需要東西時說「お願いします」！",
-                  "retest": null
+                  "retest": null,
+                  "type": "ja_mcq"
                 }
               },
               {
@@ -4874,7 +4913,8 @@
                   "answer": "A",
                   "explain_zh": "不需要時用「大丈夫です」禮貌婉拒。",
                   "review_zh": "拒絕時說「大丈夫です」！",
-                  "retest": null
+                  "retest": null,
+                  "type": "ja_mcq"
                 }
               }
             ]
