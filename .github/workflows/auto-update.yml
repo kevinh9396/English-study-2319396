@@ -2,8 +2,9 @@ name: On-Demand Lesson & Monthly Review Generator
 
 on:
   schedule:
-    # 台灣時間每天 07:00（UTC 23:00）：讀雲端進度，哪一班還沒解鎖的存貨少於 2 課就補 1 課
+    # 台灣時間每天 07:00（UTC 23:00）與 14:00（UTC 06:00）：讀雲端進度，存貨不足的班才補課
     - cron: '0 23 * * *'
+    - cron: '0 6 * * *'
   workflow_dispatch:
     inputs:
       target_track:
