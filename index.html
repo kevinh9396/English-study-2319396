@@ -1062,7 +1062,7 @@
       let changed = false;
       TRACKS.forEach(t => {
         if (!Array.isArray(t.lessons) || !Array.isArray(t.autoPool) || t.autoPool.length === 0) return;
-        const isUntouchedClone = l => /-auto-r\d+$/.test(l.id)
+        const isUntouchedClone = l => isCloneLesson(l)
           && Object.keys(toAnswerMap(state.quizAnswers[l.id])).length === 0
           && !(state.bestScores[l.id] > 0);
         for (let i = 0; i < t.lessons.length; i++) {
@@ -1087,8 +1087,35 @@
           changed = true;
         }
       });
+      // 換不到新課的變化挑戰回一律移除；只有移除後該班完全沒有可上的課時才保留（不得已）
+      TRACKS.forEach(t => {
+        if (!Array.isArray(t.lessons)) return;
+        const clones = t.lessons.filter(l => isCloneLesson(l) && !hasPendingRetest(l));
+        clones.forEach(clone => {
+          const others = t.lessons.filter(l => l.id !== clone.id && !isLessonFullyAnswered(l));
+          if (others.length === 0) return;
+          t.lessons = t.lessons.filter(l => l.id !== clone.id);
+          const raw = state.generatedLessonsByTrack[t.id];
+          state.generatedLessonsByTrack[t.id] = (Array.isArray(raw) ? raw : (raw && typeof raw === "object" ? Object.values(raw) : [])).filter(l => l && l.id !== clone.id);
+          state.removedLessonIds[clone.id] = true;
+          Object.keys(state.generatedNextFor || {}).forEach(k => {
+            if (state.generatedNextFor[k] === clone.id) delete state.generatedNextFor[k];
+          });
+          if (state.activeLessonId === clone.id) state.activeLessonId = others[0].id;
+          changed = true;
+        });
+      });
       if (changed) saveState();
       return changed;
+    }
+
+    function isCloneLesson(l) {
+      return !!(l && /-auto-r\d+$/.test(l.id));
+    }
+
+    function isLessonFullyAnswered(l) {
+      const n = (l && l.course && Array.isArray(l.course.quiz)) ? l.course.quiz.length : 0;
+      return n > 0 && Object.keys(toAnswerMap(state.quizAnswers[l.id])).length >= n;
     }
 
     function applyGeneratedAndRemovedToTracks() {
@@ -2230,8 +2257,8 @@
     function autoGenerateNextLessonForTrack(trackId, completedLesson) {
       if (state.generatedNextFor[completedLesson.id]) {
         const prev = WEEKLY_LESSONS.find(l => l.id === state.generatedNextFor[completedLesson.id]);
-        if (prev) return prev;
-        // 先前指定的下一課已被移除（例如已經做完）→ 重新挑一課，否則「移除並切換」按鈕不會出現
+        if (prev && !isLessonFullyAnswered(prev)) return prev;
+        // 先前指定的下一課已被移除或已經做完（例如已經做完）→ 重新挑一課，否則「移除並切換」按鈕不會出現
       }
       const track = TRACKS.find(t => t.id === trackId);
       if (!track) return null;
@@ -2248,7 +2275,18 @@
         }
       }
 
+      if (!newLesson) {
+        // 沒有新課存貨：先改去清單上其他還沒做完的課，不複製舊課
+        const pending = track.lessons.find(l => l.id !== completedLesson.id && !isLessonFullyAnswered(l) && !isLessonHidden(l));
+        if (pending) {
+          state.generatedNextFor[completedLesson.id] = pending.id;
+          saveState();
+          return pending;
+        }
+      }
+
       if (!newLesson && track.lessons.length > 0) {
+        // 不得已：整班已經沒有任何可上的課，才暫時用變化挑戰回（每日補課有新課後會自動換掉）
         const baseTemplate = track.lessons[(nextRoundNum - 1) % track.lessons.length];
         const cloned = JSON.parse(JSON.stringify(baseTemplate));
         // 編號要避開清單上、已移除、已存過的所有課程，否則新課會被當成已移除而消失
