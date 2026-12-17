@@ -3,8 +3,8 @@
   "generationMode": "on_quiz_complete",
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
-  "isoWeek": 50,
-  "dateLabel": "2026-12-11",
+  "isoWeek": 51,
+  "dateLabel": "2026-12-17",
   "tracks": [
     {
       "id": "a2-junior",
@@ -1296,6 +1296,259 @@
                   "explain_zh": "いぬ（inu）對應中文是狗。",
                   "review_zh": "複習：いぬ是常見的動物日文單字。",
                   "retest": null
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-junior-gen-6",
+          "topicIndex": 6,
+          "dayLabel": "第 6 回",
+          "topicName": "天氣與季節",
+          "emoji": "🌦️",
+          "accent": "emerald",
+          "video": {
+            "videoId": "pfcdqb6vwSM",
+            "url": "https://www.youtube.com/watch?v=pfcdqb6vwSM",
+            "title": "SLOW ENGLISH | GOOD VS BAD AT THE SCIENCE FAIR | Jony's Volcano Disaster | Easy English A2 Level",
+            "channel": "Ana Daily English   "
+          },
+          "audit": {
+            "duration_mmss": "09:54",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "這部動畫影片講述了一對兄妹準備學校科學展的故事。妹妹莉莉每天耐心記錄植物生長並順利完成展覽，而哥哥強尼則拖延到最後一刻才手忙腳亂地製作火山模型。透過這次經驗，強尼學到了誠實與持之以恆的重要性，最終也成功完成了修正與展示。",
+            "key_english_words_heard": [
+              "science fair",
+              "experiment",
+              "volcano",
+              "plant growth",
+              "baking soda",
+              "vinegar",
+              "journal"
+            ],
+            "sample_lines_heard": [
+              "A notice from school. This Friday is the science fair.",
+              "Good morning, young scientists. The judging of your projects begins now.",
+              "Science isn't just making a cool model, Jony. Understanding the reason, that's what truly matters."
+            ],
+            "matches_topic": false
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Jony 的科學展覽專案最後做的是哪一種模型？",
+            "funny_point_zh": "Jony 一直拖延到最後一天才開始做火山模型，結果火山爆發得超誇張，把老師和全班都嚇壞了！",
+            "vocab": [
+              {
+                "word": "season",
+                "kk": "/ˈsizən/",
+                "zh": "季節",
+                "example": "Spring is a green season.",
+                "example_zh": "春天是個綠色的季節。"
+              },
+              {
+                "word": "weather",
+                "kk": "/ˈwɛðɚ/",
+                "zh": "天氣",
+                "example": "The weather is very nice.",
+                "example_zh": "天氣非常好。"
+              },
+              {
+                "word": "sunlight",
+                "kk": "/ˈsʌnˌlaɪt/",
+                "zh": "陽光",
+                "example": "Plants need sweet sunlight.",
+                "example_zh": "植物需要甜美的陽光。"
+              },
+              {
+                "word": "sunset",
+                "kk": "/ˈsʌnˌsɛt/",
+                "zh": "日落",
+                "example": "Look at the sunset.",
+                "example_zh": "看看那個日落。"
+              },
+              {
+                "word": "sprout",
+                "kk": "/spraʊt/",
+                "zh": "發芽、新芽",
+                "example": "Little green sprouts grow.",
+                "example_zh": "小小的綠色新芽生長了。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "はる",
+                "romaji": "haru",
+                "zh": "春天",
+                "emoji": "🌸"
+              },
+              {
+                "kana": "あき",
+                "romaji": "aki",
+                "zh": "秋天",
+                "emoji": "🍁"
+              },
+              {
+                "kana": "あめ",
+                "romaji": "ame",
+                "zh": "雨",
+                "emoji": "🌧️"
+              }
+            ],
+            "pattern": {
+              "en": "The weather is nice today.",
+              "zh": "今天天氣很好。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Lily",
+                "en": "Plants love warm sunlight.",
+                "zh": "植物喜歡溫暖的陽光。"
+              },
+              {
+                "speaker": "Jony",
+                "en": "Spring is my season.",
+                "zh": "春天是我的季節。"
+              },
+              {
+                "speaker": "Lily",
+                "en": "Do you like rainy weather?",
+                "zh": "你喜歡下雨的天氣嗎？"
+              },
+              {
+                "speaker": "Jony",
+                "en": "No, I like sunny days.",
+                "zh": "不，我喜歡晴天。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Spring is a green season.",
+                "question_zh": "聽到這句話，指的是哪個季節？",
+                "options": [
+                  "A. 春天",
+                  "B. 秋天",
+                  "C. 冬天"
+                ],
+                "answer": "A",
+                "explain_zh": "單字 season 代表「季節」，green season 指的是草木茂盛的春天。",
+                "review_zh": "複習：spring 是春天，season 是季節。",
+                "retest": {
+                  "listen_en": "Plants need sweet sunlight.",
+                  "question_zh": "聽到這句話，植物需要什麼？",
+                  "options": [
+                    "A. 陽光",
+                    "B. 冰塊",
+                    "C. 石頭"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "sunlight 的意思是陽光，植物生長需要陽光。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "The weather is very nice.",
+                "question_zh": "聽到這句話，是在談論什麼？",
+                "options": [
+                  "A. 天氣",
+                  "B. 食物",
+                  "C. 玩具"
+                ],
+                "answer": "A",
+                "explain_zh": "weather 的中文意思是「天氣」，nice 是很好的意思。",
+                "review_zh": "複習：weather 代表天氣狀況。",
+                "retest": {
+                  "listen_en": "Look at the sunset.",
+                  "question_zh": "聽到這句話，叫大家看什麼？",
+                  "options": [
+                    "A. 日落",
+                    "B. 月亮",
+                    "C. 書本"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "sunset 的意思是日落，黃昏時可以看到。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What is the Chinese meaning of 'weather'?",
+                "options": [
+                  "A. 天氣",
+                  "B. 季節",
+                  "C. 陽光"
+                ],
+                "answer": "A",
+                "explain_zh": "weather 就是英文的「天氣」。",
+                "review_zh": "複習：weather = 天氣。",
+                "retest": {
+                  "question": "What is the Chinese meaning of 'season'?",
+                  "options": [
+                    "A. 季節",
+                    "B. 天氣",
+                    "C. 房間"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "season 的中文意思是季節。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which word means '日落' in English?",
+                "options": [
+                  "A. sunset",
+                  "B. sunlight",
+                  "C. sprout"
+                ],
+                "answer": "A",
+                "explain_zh": "sun（太陽）加上 set（落下）就是 sunset（日落）。",
+                "review_zh": "複習：sunset 是日落的意思。",
+                "retest": {
+                  "question": "Which word means '陽光' in English?",
+                  "options": [
+                    "A. sunlight",
+                    "B. sunset",
+                    "C. weather"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "sunlight 代表陽光，sun 是太陽、light 是光。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The w______ is nice today.",
+                "answer": "eather",
+                "explain_zh": "句子缺少 weather（天氣）這個字。",
+                "review_zh": "複習：weather 是天氣的意思。",
+                "retest": {
+                  "question": "Spring is a green s______.",
+                  "answer": "eason",
+                  "explain_zh": "句子缺少 season（季節）這個字。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文的「はる (haru)」是什麼意思？",
+                "options": [
+                  "A. 春天",
+                  "B. 秋天",
+                  "C. 雨"
+                ],
+                "answer": "A",
+                "explain_zh": "「はる (haru)」在日文中是「春天」的意思。",
+                "review_zh": "複習：はる 代表春天。",
+                "retest": {
+                  "question": "日文的「あめ (ame)」是什麼意思？",
+                  "options": [
+                    "A. 雨",
+                    "B. 春天",
+                    "C. 秋天"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「あめ (ame)」在日文中是「雨」的意思。"
                 }
               }
             ]
@@ -3108,6 +3361,145 @@
             ]
           },
           "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-8",
+          "topicIndex": 4,
+          "dayLabel": "第 8 回・極簡零基礎日語",
+          "topicName": "日本旅遊：住宿與入住",
+          "emoji": "🧭",
+          "accent": "amber",
+          "video": {
+            "videoId": "3-SiiiY4nZA",
+            "url": "https://www.youtube.com/watch?v=3-SiiiY4nZA",
+            "title": "Learn Japanese at a Hotel Check-in | Listening Practice (Slow & Easy)",
+            "channel": "Daily Japanese Listening"
+          },
+          "audit": {
+            "duration_mmss": "05:07",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片為初學者的日語聽力練習，情境模擬在飯店櫃台辦理入住登記，以及進入房間休息。內容包含常用的飯店服務對話、數字、樓層與時間的表達。影片分兩段播放，幫助學習者透過反覆聆聽熟悉日常日語對話。",
+            "key_english_words_heard": [
+              "Japanese Listening Practice",
+              "Watch",
+              "Listen",
+              "Second Listening",
+              "Have a nice stay"
+            ],
+            "sample_lines_heard": [
+              "ここがホテルか。",
+              "きれいなホテル。",
+              "ちょっと緊張するな。"
+            ],
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中的女生在櫃檯check-in時，總共用了幾次「はい（hai／好）」？",
+            "funny_point_zh": "去日本飯店只要學會笑著說「はい（hai）」，就算日文不好也能順利拿到房間鑰匙！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "はい",
+                "romaji": "ha-i",
+                "zh": "好的／是的",
+                "emoji": "👍"
+              },
+              {
+                "kana": "かぎ",
+                "romaji": "ka-gi",
+                "zh": "鑰匙",
+                "emoji": "🔑"
+              },
+              {
+                "kana": "へや",
+                "romaji": "he-ya",
+                "zh": "房間",
+                "emoji": "🛏️"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "はい、どうぞ。",
+                "romaji": "Hai, douzo.",
+                "zh": "好的，請。（遞護照或房卡時使用）」"
+              },
+              {
+                "kana": "ありがとう ございます。",
+                "romaji": "Arigatou gozaimasu.",
+                "zh": "謝謝您。（櫃檯人員給房卡或協助時使用）"
+              }
+            ],
+            "ja_tip": "在日本飯店櫃檯聽不懂時別慌，微笑點頭說「はい（hai）」就對了！",
+            "ja_kana": [
+              {
+                "char": "は",
+                "romaji": "ha",
+                "from_word": "はい (hai)",
+                "mnemonic": "像一個人手舞足蹈在大喊「哈（ha）囉！」"
+              },
+              {
+                "char": "け",
+                "romaji": "ke",
+                "from_word": "けいす (keisu／計數/櫃檯)",
+                "mnemonic": "形狀像是一根掛衣服的「衣架（ke）」。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "影片中女生在櫃檯交出護照時，對櫃檯人員說「はい、どうぞ。」是什麼意思？",
+                "options": [
+                  "A. 不用了，謝謝",
+                  "B. 好的，請（拿去）",
+                  "C. 請問多少錢？"
+                ],
+                "answer": "B. 好的，請（拿去）",
+                "explain_zh": "「どうぞ」是請對方收下或請便時常用的禮貌用語。",
+                "review_zh": "當你把護照或房卡交給對方時，就可以說「はい、どうぞ。」。",
+                "retest": {
+                  "question": "當飯店櫃檯人員請你出示護照，你拿給對方時應該說哪一句？",
+                  "options": [
+                    "A. はい、どうぞ。",
+                    "B. ありがとう ございます。",
+                    "C. わかりました。"
+                  ],
+                  "answer": "A. はい、どうぞ。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日語的「へや (heya)」是什麼意思？",
+                "options": [
+                  "A. 房間",
+                  "B. 鑰匙",
+                  "C. 早餐"
+                ],
+                "answer": "A. 房間",
+                "explain_zh": "影片中櫃檯人員介紹「お部屋（heya）は7階です」意思是房間在7樓。",
+                "review_zh": "「へや」就是中文的房間喔！",
+                "retest": {
+                  "question": "當櫃檯人員告訴你「お部屋（heya）」，指的是什麼地方？",
+                  "options": [
+                    "A. 電梯口",
+                    "B. 房間",
+                    "C. 餐廳"
+                  ],
+                  "answer": "B. 房間"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
