@@ -1553,6 +1553,260 @@
               }
             ]
           }
+        },
+        {
+          "id": "a2-junior-gen-7",
+          "topicIndex": 8,
+          "dayLabel": "第 7 回",
+          "topicName": "夢想與職業",
+          "emoji": "🚀",
+          "accent": "indigo",
+          "video": {
+            "videoId": "ue8ODhG7L9M",
+            "url": "https://www.youtube.com/watch?v=ue8ODhG7L9M",
+            "title": "A Dream Job, A Jealous Rival|Learn English Through Stories | Slow English Listening Practice (A2–B1)",
+            "channel": "EverydayEnglishwithAnnaMax"
+          },
+          "audit": {
+            "duration_mmss": "05:32",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "新進建築師馬克斯在面試時表現出色，成功獲得工作。他在審查建築圖紙時發現了細微錯誤，並提出了創新的設計改良方案。最終，老闆對他的能力十分讚賞，並決定讓他帶領新的專案團隊。",
+            "key_english_words_heard": [
+              "architecture",
+              "interview",
+              "appointment",
+              "project",
+              "design",
+              "measurement",
+              "solution"
+            ],
+            "sample_lines_heard": [
+              "Good morning! Welcome to Wilson Architecture. How can I help you?",
+              "Max, can you review these building plans?",
+              "That's an excellent idea, Max!"
+            ],
+            "video_main_subject": "an architect starting a new job and impressing his boss",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Max 在建築圖紙上發現了什麼問題？",
+            "funny_point_zh": "同事嫉妒 Max 的表情實在太生動了！",
+            "vocab": [
+              {
+                "word": "architect",
+                "kk": "/ˈɑːrkɪtɛkt/",
+                "zh": "建築師",
+                "example": "Max is an architect.",
+                "example_zh": "麥克斯是一位建築師。"
+              },
+              {
+                "word": "design",
+                "kk": "/dɪˈzaɪn/",
+                "zh": "設計",
+                "example": "He loves modern design.",
+                "example_zh": "他喜愛現代設計。"
+              },
+              {
+                "word": "problem",
+                "kk": "/ˈprɑːbləm/",
+                "zh": "問題",
+                "example": "I find a problem.",
+                "example_zh": "我發現一個問題。"
+              },
+              {
+                "word": "measurement",
+                "kk": "/ˈmɛʒərmənt/",
+                "zh": "尺寸、測量",
+                "example": "The measurement is wrong.",
+                "example_zh": "這個尺寸是錯的。"
+              },
+              {
+                "word": "support",
+                "kk": "/səˈpɔːrt/",
+                "zh": "支撐、支持",
+                "example": "It needs more support.",
+                "example_zh": "它需要更多支撐。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "ゆめ",
+                "romaji": "yume",
+                "zh": "夢想",
+                "emoji": "✨"
+              },
+              {
+                "kana": "しごと",
+                "romaji": "shigoto",
+                "zh": "工作",
+                "emoji": "💼"
+              },
+              {
+                "kana": "いえ",
+                "romaji": "ie",
+                "zh": "房子、家",
+                "emoji": "🏠"
+              }
+            ],
+            "pattern": {
+              "en": "Max finds a problem in the plan.",
+              "zh": "麥克斯在計畫中發現了一個問題。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Max",
+                "en": "I got the job.",
+                "zh": "我得到工作了。"
+              },
+              {
+                "speaker": "Boss",
+                "en": "Welcome to our team.",
+                "zh": "歡迎加入我們的團隊。"
+              },
+              {
+                "speaker": "Max",
+                "en": "The measurement is wrong.",
+                "zh": "這個尺寸是錯的。"
+              },
+              {
+                "speaker": "Boss",
+                "en": "Max saves the project.",
+                "zh": "麥克斯拯救了這個專案。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Max is an architect.",
+                "question_zh": "聽力測驗：這位主角的職業是什麼？",
+                "options": [
+                  "A. 老師",
+                  "B. 建築師",
+                  "C. 醫生"
+                ],
+                "answer": "B",
+                "explain_zh": "聽到的句子是 Max is an architect.（麥克斯是一位建築師）。",
+                "review_zh": "複習：architect 是建築師。",
+                "retest": {
+                  "listen_en": "She is an architect.",
+                  "question_zh": "聽力測驗：這位女性的職業是什麼？",
+                  "options": [
+                    "A. 建築師",
+                    "B. 廚師",
+                    "C. 學生"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "聽到的句子是 She is an architect.（她是一位建築師）。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "He loves modern design.",
+                "question_zh": "聽力測驗：他喜歡什麼？",
+                "options": [
+                  "A. 現代設計",
+                  "B. 古代藝術",
+                  "C. 傳統音樂"
+                ],
+                "answer": "A",
+                "explain_zh": "聽到的句子是 He loves modern design.（他喜愛現代設計）。",
+                "review_zh": "複習：design 是設計。",
+                "retest": {
+                  "listen_en": "They like modern design.",
+                  "question_zh": "聽力測驗：他們喜歡什麼？",
+                  "options": [
+                    "A. 現代設計",
+                    "B. 舊車",
+                    "C. 漫畫"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "聽到的句子是 They like modern design.（他們喜歡現代設計）。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "影片中 Max 在圖紙上發現了什麼？",
+                "options": [
+                  "A. 一個錯誤的尺寸",
+                  "B. 一隻貓",
+                  "C. 一張照片"
+                ],
+                "answer": "A",
+                "explain_zh": "Max 發現藍圖上的 measurement（尺寸）有錯誤。",
+                "review_zh": "複習：measurement 是尺寸、測量。",
+                "retest": {
+                  "question": "Max 在建築圖紙上找到了什麼？",
+                  "options": [
+                    "A. 一個問題",
+                    "B. 一杯水",
+                    "C. 一把鑰匙"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Max 在圖紙上發現了一個 problem（問題）。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "老闆對 Max 找到問題的反應是什麼？",
+                "options": [
+                  "A. 誇獎他做得很好",
+                  "B. 生氣並開除他",
+                  "C. 叫他回家休息"
+                ],
+                "answer": "A",
+                "explain_zh": "老闆稱讚 Max 的優秀表現，認為他拯救了專案。",
+                "review_zh": "複習：優秀的工作表現會獲得稱讚。",
+                "retest": {
+                  "question": "老闆最後決定讓 Max 做什麼？",
+                  "options": [
+                    "A. 帶領新的設計團隊",
+                    "B. 掃地",
+                    "C. 離開公司"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "老闆讓 Max 來 lead the new design team（帶領新設計團隊）。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "He is an a____tect. (請填入正確單字)",
+                "answer": "architect",
+                "explain_zh": "a-r-c-h-i-t-e-c-t 意思是建築師。",
+                "review_zh": "複習：architect 是建築師。",
+                "retest": {
+                  "question": "He loves modern d____n. (請填入正確單字)",
+                  "answer": "design",
+                  "explain_zh": "d-e-s-i-g-n 意思是設計。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「しごと (shigoto)」的意思是什麼？",
+                "options": [
+                  "A. 工作",
+                  "B. 夢想",
+                  "C. 房子"
+                ],
+                "answer": "A",
+                "explain_zh": "しごと (shigoto) 是日文的「工作」。",
+                "review_zh": "複習：しごと 是工作。",
+                "retest": {
+                  "question": "日文「ゆめ (yume)」的意思是什麼？",
+                  "options": [
+                    "A. 夢想",
+                    "B. 朋友",
+                    "C. 學校"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "ゆめ (yume) 是日文的「夢想」。"
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -2437,6 +2691,522 @@
                   ],
                   "answer": "B",
                   "explain_zh": "「かぞく」對應漢字「家族」，意思是家人。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-4",
+          "topicIndex": 1,
+          "dayLabel": "第 4 回",
+          "topicName": "小說《Refugee》導讀：三個孩子的旅程",
+          "emoji": "🏫",
+          "accent": "indigo",
+          "video": {
+            "videoId": "atVCw_ephkU",
+            "url": "https://www.youtube.com/watch?v=atVCw_ephkU",
+            "title": "Refugee- Book Review",
+            "channel": "Padmini's Daily Reveries"
+          },
+          "audit": {
+            "duration_mmss": "00:32",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "這部影片推薦給青少年閱讀亞倫·葛拉茲的小說《難民》。故事描述三個不同時代的兒童逃難的經歷。作者透過這些扣人心弦的故事，傳達出接納與同理心的重要訊息。",
+            "key_english_words_heard": [
+              "recommendation",
+              "teenagers",
+              "refugee",
+              "timelines",
+              "empathy"
+            ],
+            "sample_lines_heard": [
+              "Here's one more book recommendation for teenagers.",
+              "Refugee by Alan Gratz is a story of 3 children in 3 different timelines.",
+              "The author beautifully knits all the three stories and conveys a message of acceptance and empathy."
+            ],
+            "video_main_subject": "小說《Refugee》導讀：三個孩子的旅程",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中介紹的第三個主角 Mahmoud 是在哪一年逃離戰爭的？",
+            "funny_point_zh": "影片才剛開始，書本就快被翻到飛起來啦！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjuˈdʒi/",
+                "zh": "難民",
+                "example": "Refugees need a safe home.",
+                "example_zh": "難民需要一個安全的家。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑、逃脫",
+                "example": "They escaped from danger.",
+                "example_zh": "他們逃離了危險。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊界、國界",
+                "example": "Cross the border safely.",
+                "example_zh": "安全地跨越邊界。"
+              },
+              {
+                "word": "persecution",
+                "kk": "/ˌpɜːrsɪˈkjuːʃən/",
+                "zh": "迫害",
+                "example": "Run away from persecution.",
+                "example_zh": "逃離迫害。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Keep hope alive.",
+                "example_zh": "保持希望。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "にげる",
+                "romaji": "nigeru",
+                "zh": "逃跑、逃離",
+                "emoji": "🏃‍♂️"
+              },
+              {
+                "kana": "こころ",
+                "romaji": "kokoro",
+                "zh": "心、心情",
+                "emoji": "❤️"
+              },
+              {
+                "kana": "ほし",
+                "romaji": "hoshi",
+                "zh": "星星、希望",
+                "emoji": "⭐"
+              }
+            ],
+            "pattern": {
+              "en": "Three children in three different timelines.",
+              "zh": "三個孩子在三個不同的時間線。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Teacher",
+                "en": "Who is the first boy?",
+                "zh": "第一個男孩是誰？"
+              },
+              {
+                "speaker": "Student",
+                "en": "His name is Josef.",
+                "zh": "他的名字是約瑟夫。"
+              },
+              {
+                "speaker": "Teacher",
+                "en": "When did he escape?",
+                "zh": "他是什麼時候逃跑的？"
+              },
+              {
+                "speaker": "Student",
+                "en": "In nineteen thirty-nine.",
+                "zh": "在一九三九年。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Refugees need a safe home.",
+                "question_zh": "聽完這句英文，這群人最需要什麼？",
+                "options": [
+                  "A. 一個安全的家",
+                  "B. 一台全新的電腦",
+                  "C. 一張好看的桌子"
+                ],
+                "answer": "A",
+                "explain_zh": "句子提到 refugees need a safe home（難民需要一個安全的家）。",
+                "review_zh": "複習：safe home 意指安全的家。",
+                "retest": {
+                  "listen_en": "They need a safe place.",
+                  "question_zh": "聽完這句英文，他們需要什麼樣的地方？",
+                  "options": [
+                    "A. 一個安全的地方",
+                    "B. 一個喧鬧的市場",
+                    "C. 一座寒冷的冰山"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句子意思是他們需要一個安全的地方。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Keep hope alive.",
+                "question_zh": "聽完這句英文，我們應該保持什麼？",
+                "options": [
+                  "A. 憤怒",
+                  "B. 希望",
+                  "C. 恐懼"
+                ],
+                "answer": "B",
+                "explain_zh": "Hope 的意思是希望，keep hope alive 代表保持希望。",
+                "review_zh": "複習：hope 是希望。",
+                "retest": {
+                  "listen_en": "Never lose hope.",
+                  "question_zh": "聽完這句英文，我們千萬不要失去什麼？",
+                  "options": [
+                    "A. 希望",
+                    "B. 手機",
+                    "C. 書包"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Never lose hope 意思是永遠不要失去希望。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "根據影片，小說《Refugee》故事中總共有幾個不同時代的孩子？",
+                "options": [
+                  "A. 兩個",
+                  "B. 三個",
+                  "C. 四個"
+                ],
+                "answer": "B",
+                "explain_zh": "書中包含 Josef、Isabel 與 Mahmoud，總共三個不同時代的孩子。",
+                "review_zh": "複習：書中有三條不同的時間線與三個主角。",
+                "retest": {
+                  "question": "根據影片與導讀，小說《Refugee》描述的是幾個孩子的逃難故事？",
+                  "options": [
+                    "A. 三個",
+                    "B. 五個",
+                    "C. 六個"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片明確指出故事圍繞著三個孩子展開。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "主角 Mahmoud 在 2015 年試圖逃離哪一個戰亂國家？",
+                "options": [
+                  "A. 古巴",
+                  "B. 德國",
+                  "C. 敘利亞"
+                ],
+                "answer": "C",
+                "explain_zh": "影片中提到 Mahmoud 是在 2015 年試圖逃離戰亂的敘利亞（Syria）。",
+                "review_zh": "複習：Mahmoud 來自敘利亞。",
+                "retest": {
+                  "question": "影片中提到，Isabel 在 1994 年從哪裡搭筏離開？",
+                  "options": [
+                    "A. 古巴",
+                    "B. 德國",
+                    "C. 敘利亞"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Isabel 代表 1994 年逃離古巴（Cuba）的難民。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Please translate into English: 難民（r______e）",
+                "answer": "refugee",
+                "explain_zh": "「難民」的英文單字是 refugee。",
+                "review_zh": "複習：refugee 拼法為 r-e-f-u-g-e-e。",
+                "retest": {
+                  "question": "Please translate into English: 希望（h___e）",
+                  "answer": "hope",
+                  "explain_zh": "「希望」的英文單字是 hope。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "在日文平假名中，「にげる」是什麼意思？",
+                "options": [
+                  "A. 跑、逃跑",
+                  "B. 吃、食用",
+                  "C. 睡、睡眠"
+                ],
+                "answer": "A",
+                "explain_zh": "「にげる（nigeru）」的中文意思是逃跑、逃離。",
+                "review_zh": "複習：にげる對應英文逃跑 escape。",
+                "retest": {
+                  "question": "在日文平假名中，「こころ」是什麼意思？",
+                  "options": [
+                    "A. 心、心情",
+                    "B. 星星",
+                    "C. 太陽"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「こころ（kokoro）」的意思是心或是心情。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-5",
+          "topicIndex": 2,
+          "dayLabel": "第 5 回",
+          "topicName": "1938 年納粹德國與水晶之夜（Kristallnacht）",
+          "emoji": "🍱",
+          "accent": "amber",
+          "video": {
+            "videoId": "Zw6mZyP6XPI",
+            "url": "https://www.youtube.com/watch?v=Zw6mZyP6XPI",
+            "title": "Refugee by Alan Gratz: A Powerful Book Review",
+            "channel": "Page By Page Book Reviews"
+          },
+          "audit": {
+            "duration_mmss": "01:36",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "這部影片是一篇針對亞倫·格拉茨（Alan Gratz）所著小說《難民》（Refugee）的書評。影片介紹了書中三位來自不同時代與背景的年輕難民主角的遭遇。最後呼籲觀眾閱讀這本富有教育意義且情感深刻的小說。",
+            "key_english_words_heard": [
+              "Refugee",
+              "Alan Gratz",
+              "Nazi Germany",
+              "Castro's regime",
+              "Syrian Civil War"
+            ],
+            "sample_lines_heard": [
+              "Welcome. Today we will be reviewing Refugee by Alan Gratz.",
+              "Refugee is a compelling and emotionally charged novel...",
+              "The book follows Josef, a Jewish boy fleeing Nazi Germany..."
+            ],
+            "video_main_subject": "Book review of Refugee by Alan Gratz",
+            "matches_topic": false
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中提到哪三個國家的年輕難民故事！",
+            "funny_point_zh": "影片一開場就送你三十天免費有聲書，感覺像撿到便宜一樣開心！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjuˈdʒi/",
+                "zh": "難民",
+                "example": "He is a young refugee.",
+                "example_zh": "他是個年輕難民。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊界",
+                "example": "They cross the border.",
+                "example_zh": "他們跨越邊界。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃離",
+                "example": "Time to escape war.",
+                "example_zh": "是時候逃離戰爭了。"
+              },
+              {
+                "word": "persecution",
+                "kk": "/ˌpɜːrsɪˈkjuːʃən/",
+                "zh": "迫害",
+                "example": "They fled dark persecution.",
+                "example_zh": "他們逃離了黑暗的迫害。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Hope keeps them alive.",
+                "example_zh": "希望讓他們活下去。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "にげる",
+                "romaji": "nigeru",
+                "zh": "逃跑",
+                "emoji": "🏃"
+              },
+              {
+                "kana": "こころ",
+                "romaji": "kokoro",
+                "zh": "心",
+                "emoji": "❤️"
+              },
+              {
+                "kana": "ぼうけん",
+                "romaji": "bouken",
+                "zh": "冒險",
+                "emoji": "🗺️"
+              }
+            ],
+            "pattern": {
+              "en": "Fleeing from danger is never easy.",
+              "zh": "逃離危險絕非易事。"
+            },
+            "dialogue": [
+              {
+                "speaker": "A",
+                "en": "Why did they leave?",
+                "zh": "他們為什麼離開？"
+              },
+              {
+                "speaker": "B",
+                "en": "To escape the war.",
+                "zh": "為了逃離戰爭。"
+              },
+              {
+                "speaker": "A",
+                "en": "That sounds very scary.",
+                "zh": "那聽起來很可怕。"
+              },
+              {
+                "speaker": "B",
+                "en": "Yes, but hope remains.",
+                "zh": "是的，但希望依然存在。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "He is a young refugee.",
+                "question_zh": "根據聽力內容，這個男孩的身分是什麼？",
+                "options": [
+                  "A. 一個年輕難民",
+                  "B. 一個快樂學生",
+                  "C. 一個勇敢士兵"
+                ],
+                "answer": "A",
+                "explain_zh": "聽力句子「He is a young refugee.」中 refugee 意指難民。",
+                "review_zh": "複習單字：refugee 意指難民。",
+                "retest": {
+                  "listen_en": "She is a brave refugee.",
+                  "question_zh": "聽力句子中她的身分是什麼？",
+                  "options": [
+                    "A. 一個勇敢難民",
+                    "B. 一個疲憊旅客",
+                    "C. 一個聰明學生"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句子中的 refugee 即為難民。",
+                  "review_zh": "再次複習 refugee 是難民的意思。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "They cross the border.",
+                "question_zh": "聽力提到他們正在做什麼動作？",
+                "options": [
+                  "A. 跨越邊界",
+                  "B. 建造房屋",
+                  "C. 閱讀書籍"
+                ],
+                "answer": "A",
+                "explain_zh": "cross the border 意思是跨越邊界。",
+                "review_zh": "複習片語：cross the border 跨越邊界。",
+                "retest": {
+                  "listen_en": "We cross the border.",
+                  "question_zh": "聽力中我們正在做什麼？",
+                  "options": [
+                    "A. 跨越邊界",
+                    "B. 整理行李",
+                    "C. 慶祝節日"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "cross the border 即跨越邊界。",
+                  "review_zh": "再次複習 border 是邊界。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "In the novel Refugee, what does Josef try to escape from in 1938?",
+                "options": [
+                  "A. Nazi Germany",
+                  "B. Cuban regime",
+                  "C. Syrian civil war"
+                ],
+                "answer": "A",
+                "explain_zh": "Josef 在 1938 年為了躲避納粹德國的迫害而逃亡。",
+                "review_zh": "複習背景：Josef 逃離的是納粹德國。",
+                "retest": {
+                  "question": "Which historical event affected Josef in 1938?",
+                  "options": [
+                    "A. Nazi persecution",
+                    "B. Cuban revolution",
+                    "C. Syrian conflict"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "1938 年納粹德國的迫害迫使 Josef 離開家園。",
+                  "review_zh": "再次複習 Josef 故事的歷史背景。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which theme is NOT central to Alan Gratz's book Refugee?",
+                "options": [
+                  "A. Hope and survival",
+                  "B. Space travel and magic",
+                  "C. Courage in hardship"
+                ],
+                "answer": "B",
+                "explain_zh": "小說探討的是難民的勇氣、生存與希望，並非太空旅行。",
+                "review_zh": "複習主題：核心為勇氣、生存與希望。",
+                "retest": {
+                  "question": "What is a major theme in the novel Refugee?",
+                  "options": [
+                    "A. The search for a safe haven",
+                    "B. Winning a sports game",
+                    "C. Building a new machine"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "尋找庇護所與安全處所是本書的核心主題。",
+                  "review_zh": "再次複習核心主題是尋找安全處所。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "fill",
+                "question": "They want to escape dark p________ (迫害).",
+                "answer": "persecution",
+                "explain_zh": "persecution 意指迫害，符合歷史背景。",
+                "review_zh": "複習單字：persecution（迫害）。",
+                "retest": {
+                  "question": "They fled from brutal p________ (迫害).",
+                  "answer": "persecution",
+                  "explain_zh": "persecution 用於形容難民逃離的殘酷迫害。",
+                  "review_zh": "再次複習 persecution 的拼法與意義。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「にげる」的中文意思是什麼？",
+                "options": [
+                  "A. 逃跑",
+                  "B. 學習",
+                  "C. 微笑"
+                ],
+                "answer": "A",
+                "explain_zh": "にげる (nigeru) 的意思是逃跑，對應難民逃亡的主題。",
+                "review_zh": "複習日文：にげる 意思是逃跑。",
+                "retest": {
+                  "question": "日文「ぼうけん」的中文意思是什麼？",
+                  "options": [
+                    "A. 冒險",
+                    "B. 休息",
+                    "C. 讀書"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "ぼうけん (bouken) 意思是冒險。",
+                  "review_zh": "再次複習 bouken 是冒險。",
+                  "retest": null
                 }
               }
             ]
@@ -3752,6 +4522,356 @@
                     "C. 餐廳"
                   ],
                   "answer": "B. 房間"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-9",
+          "topicIndex": 4,
+          "dayLabel": "第 9 回・中高級英語",
+          "topicName": "會議與討論用語",
+          "emoji": "🧭",
+          "accent": "indigo",
+          "video": {
+            "videoId": "TL61VKkme14",
+            "url": "https://www.youtube.com/watch?v=TL61VKkme14",
+            "title": "Talking about meetings 🗓️🤝👔 Real Easy English",
+            "channel": "BBC Learning English"
+          },
+          "audit": {
+            "duration_mmss": "05:51",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "BBC Learning English 的主持人 Georgie 與 Beth 在節目中探討工作會議的頻率、價值以及面談與視訊會議的利弊。透過輕鬆對話，幫助英語學習者熟悉職場溝通、腦力激盪與發表意見的常用詞彙與表達方式。節目最後回顧了關鍵單字與用語，並鼓勵觀眾前往官網練習 worksheet。",
+            "key_english_words_heard": [
+              "meeting",
+              "brainstorm",
+              "speak up",
+              "in-person",
+              "face-to-face",
+              "remote",
+              "call"
+            ],
+            "sample_lines_heard": [
+              "Hello and welcome to Real Easy English.",
+              "Today, we are talking about meetings.",
+              "Okay, let's recap the language we heard during the conversation."
+            ],
+            "video_main_subject": "English expressions and conversation about meetings",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：講者認為哪一種會議最適合進行「腦力激盪（brainstorming）」？",
+            "funny_point_zh": "兩位主持人流暢地互動並自然地討論開會的優缺點，呈現最道地的職場對話英語。",
+            "vocab": [
+              {
+                "word": "brainstorm",
+                "kk": "/ˈbreɪnˌstɔːrm/",
+                "zh": "腦力激盪",
+                "example": "We need to brainstorm some new ideas for the marketing project.",
+                "example_zh": "我們需要為行銷專案腦力激盪一些新點子。"
+              },
+              {
+                "word": "speak up",
+                "kk": "/spiːk ʌp/",
+                "zh": "大膽發言、勇敢說出來",
+                "example": "Don't be afraid to speak up during the team meeting.",
+                "example_zh": "別害怕在團隊會議中勇敢發言。"
+              },
+              {
+                "word": "face-to-face",
+                "kk": "/ˌfeɪs tə ˈfeɪs/",
+                "zh": "面對面的",
+                "example": "Nothing beats a face-to-face conversation with clients.",
+                "example_zh": "沒什麼比和客戶面對面交談更有效了。"
+              },
+              {
+                "word": "remote meeting",
+                "kk": "/rɪˈmoʊt ˈmiːtɪŋ/",
+                "zh": "遠距會議",
+                "example": "Working from home means joining many remote meetings daily.",
+                "example_zh": "在家工作意味著每天要參加許多遠距會議。"
+              },
+              {
+                "word": "efficient",
+                "kk": "/ɪˈfɪʃnt/",
+                "zh": "有效率的",
+                "example": "This new software makes our daily workflow much more efficient.",
+                "example_zh": "這個新軟體讓我們的日常工作流程更有效率。"
+              },
+              {
+                "word": "pros and cons",
+                "kk": "/proʊz ænd kɑnz/",
+                "zh": "利弊、優缺點",
+                "example": "Let us weigh the pros and cons before making a final decision.",
+                "example_zh": "在做出最後決定前，我們先權衡一下利弊。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "It really depends on ___.",
+                "zh": "這真的取決於……",
+                "explain": "用於表達某事的結果或決定尚未確定，需視特定條件或情況而定。",
+                "example_en": "It really depends on the project deadline and team availability.",
+                "example_zh": "這真的取決於專案死線和團隊的時間安排。"
+              },
+              {
+                "pattern": "Sometimes it's better to just ___.",
+                "zh": "有時候乾脆直接……會更好。",
+                "explain": "用來提出實用建議，指出在某種情況下採取某個精簡的行動更為合適。",
+                "example_en": "Sometimes it's better to just schedule a quick chat instead of emailing.",
+                "example_zh": "有時候乾脆直接安排個快聊，會比發電子郵件更好。"
+              }
+            ],
+            "pattern": {
+              "en": "It really depends on ___.",
+              "zh": "這真的取決於……"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "We can also call this a face-to-face meeting.",
+                "question_zh": "這句話在描述哪種類型的會議？",
+                "options": [
+                  "A. 遠距視訊會議",
+                  "B. 面對面會議",
+                  "C. 電話語音會議"
+                ],
+                "answer": "B",
+                "explain_zh": "句中的 face-to-face 即指「面對面」的開會形式。",
+                "review_zh": "複習：face-to-face meeting 意指面對面會議。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Working from home means joining remote meetings.",
+                  "question_zh": "這句話提到在家工作主要在進行哪種會議？",
+                  "options": [
+                    "A. 遠距會議",
+                    "B. 面對面會議",
+                    "C. 實體大型會議"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "remote meetings 指的就是遠距會議。",
+                  "review_zh": "複習：remote meetings 代表遠距會議。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which phrase describes gathering together with a group to come up with ideas?",
+                "options": [
+                  "A. Brainstorm",
+                  "B. Speak up",
+                  "C. Take notes"
+                ],
+                "answer": "A",
+                "explain_zh": "brainstorm 的意思是「腦力激盪」，即集思廣益想出新點子。",
+                "review_zh": "複習：brainstorm 是指集體想辦法的腦力激盪。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What does 'speak up' mean in a meeting?",
+                  "options": [
+                    "A. To leave the room",
+                    "B. To express your opinion clearly",
+                    "C. To listen quietly"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "speak up 意指勇敢開口、表達個人意見。",
+                  "review_zh": "複習：speak up 指的是大膽發言。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "When you weigh the positive and negative aspects of a choice, what are you considering?",
+                "options": [
+                  "A. Pros and cons",
+                  "B. Time zones",
+                  "C. Facial expressions"
+                ],
+                "answer": "A",
+                "explain_zh": "pros and cons 就是指事務的「利弊」或「優缺點」。",
+                "review_zh": "複習：pros and cons 代表事情的優缺點。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What describes a meeting conducted via video or phone call from different locations?",
+                  "options": [
+                    "A. Face-to-face meeting",
+                    "B. Remote meeting",
+                    "C. Lunch meeting"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "remote meeting 指的是不在同一個實體地點的遠距會議。",
+                  "review_zh": "複習：remote meeting 是指遠距開會。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "fill",
+                "question": "這真的取決於專案的複雜度。 -> It really depends ___ the project complexity.",
+                "answer": "on",
+                "explain_zh": "固定片語 depend on 表示「取決於……」。",
+                "review_zh": "複習：depend 後方介系詞固定搭配 on。",
+                "retest": {
+                  "type": "fill",
+                  "question": "這真的取決於你的決定。 -> It really depends ___ your decision.",
+                  "answer": "on",
+                  "explain_zh": "表達「取決於」時，depend 必須接介系詞 on。",
+                  "review_zh": "複習：depends 搭配介系詞 on。",
+                  "retest": null
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-10",
+          "topicIndex": 6,
+          "dayLabel": "第 10 回・極簡零基礎日語",
+          "topicName": "日本旅遊：搭電車與新幹線",
+          "emoji": "🌦️",
+          "accent": "amber",
+          "video": {
+            "videoId": "npa7VrwqC1c",
+            "url": "https://www.youtube.com/watch?v=npa7VrwqC1c",
+            "title": "5 Japanese Phrases for Train Travel 🚆 | Easy Travel Japanese #LearnJapanese #JapanTravel #JLPTN5",
+            "channel": "Learn Japanese with Ami Sensei"
+          },
+          "audit": {
+            "duration_mmss": "00:18",
+            "cefr_level": "A1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片介紹了五個在日本搭乘火車時非常實用的日常日語短句。每個短句都附帶日文漢字、羅馬拼音以及英文翻譯，方便初學者學習與記憶。透過清晰的發音示範，幫助遊客在乘車與購票時更順暢。",
+            "key_english_words_heard": [
+              "Sumimasen",
+              "Where is the train station?",
+              "Where can I buy a ticket?",
+              "Does this train go to Tokyo?",
+              "What is the next station?"
+            ],
+            "sample_lines_heard": [
+              "Sumimasen",
+              "Eki wa doko desu ka?",
+              "Kippu wa doko de kaemasu ka?"
+            ],
+            "video_main_subject": "5 Japanese phrases for train travel",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中問「在哪裡」時的核心句型結尾是什麼？",
+            "funny_point_zh": "學會這 2 句超短句，在日本問路買票直接手到擒來！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "えき",
+                "romaji": "e-ki",
+                "zh": "車站",
+                "emoji": "🚉"
+              },
+              {
+                "kana": "きっぷ",
+                "romaji": "ki-ppu",
+                "zh": "車票",
+                "emoji": "🎫"
+              },
+              {
+                "kana": "つぎ",
+                "romaji": "tsu-gi",
+                "zh": "下一站",
+                "emoji": "⏭️"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "えきはどこですか？",
+                "romaji": "E-ki wa do-ko de-su ka?",
+                "zh": "請問車站在哪裡？（迷路時求助）"
+              },
+              {
+                "kana": "きっぷはどこでかえますか？",
+                "romaji": "Ki-ppu wa do-ko de ka-e-mas-u ka?",
+                "zh": "請問在哪裡可以買車票？（找售票機或窗口時）"
+              }
+            ],
+            "ja_tip": "日語問問題只要在句尾加上「か (ka)」就像打問號一樣簡單！",
+            "ja_kana": [
+              {
+                "char": "え",
+                "romaji": "e",
+                "from_word": "えき (eki)",
+                "mnemonic": "像是一個「欸？」驚訝轉頭的側臉。"
+              },
+              {
+                "char": "き",
+                "romaji": "ki",
+                "from_word": "きっぷ (kippu)",
+                "mnemonic": "像是一把正在開木門的鑰匙（Key）。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "日語的「車站」發音是什麼？",
+                "options": [
+                  "A. つぎ (tsugi)",
+                  "B. えき (eki)",
+                  "C. きっぷ (kippu)"
+                ],
+                "answer": "B",
+                "explain_zh": "「えき (eki)」代表車站，是日本自由行必學單字！",
+                "review_zh": "「えき」就是車站，開頭的「え」像驚訝轉頭的側臉。",
+                "retest": {
+                  "question": "日語的「車票」發音是什麼？",
+                  "options": [
+                    "A. きっぷ (kippu)",
+                    "B. えき (eki)",
+                    "C. つぎ (tsugi)"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「きっぷ (kippu)」代表車票。",
+                  "review_zh": "「きっぷ」就是車票，開頭的「き」像鑰匙。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "在日本想問「車站在哪裡？」，應該說哪一句？",
+                "options": [
+                  "A. きっぷはどこでかえますか？",
+                  "B. えきはどこですか？",
+                  "C. つぎのえきはなんですか？"
+                ],
+                "answer": "B",
+                "explain_zh": "「えきはどこですか？」意思是「車站在哪裡？」，結合了「えき（車站）」與「どこ（哪裡）」。",
+                "review_zh": "問地點用「...はどこですか？」，車站是「えき」。",
+                "retest": {
+                  "question": "在日本想問「車票在哪裡買？」，應該說哪一句？",
+                  "options": [
+                    "A. えきはどこですか？",
+                    "B. きっぷはどこでかえますか？",
+                    "C. つぎのえきはなんですか？"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "「きっぷはどこでかえますか？」意思是「在哪裡可以買車票？」。",
+                  "review_zh": "買車票用「きっぷはどこでかえますか？」。",
+                  "retest": null
                 }
               }
             ]
