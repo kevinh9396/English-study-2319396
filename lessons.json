@@ -1559,7 +1559,7 @@
     {
       "id": "b1-next",
       "name": "《Refugee》英文小說導讀",
-      "badge": "B1+ 進階・測驗後自動更新",
+      "badge": "B1 進階・測驗後自動更新",
       "description": "《Refugee》英文小說導讀（純英文單字＋聽力強化），完成測驗立即解鎖新章節。",
       "lessons": [
         {
@@ -2185,7 +2185,264 @@
           }
         }
       ],
-      "autoPool": []
+      "autoPool": [
+        {
+          "id": "b1-next-gen-3",
+          "topicIndex": 0,
+          "dayLabel": "第 3 回",
+          "topicName": "什麼是難民？（What is a refugee）",
+          "emoji": "👋",
+          "accent": "emerald",
+          "video": {
+            "videoId": "GvzZGplGbL8",
+            "url": "https://www.youtube.com/watch?v=GvzZGplGbL8",
+            "title": "Who is a Refugee?",
+            "channel": "UNHCR Teaching About Refugees"
+          },
+          "audit": {
+            "duration_mmss": "03:08",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片解釋了什麼是難民，探討他們因衝突或迫害而被迫逃離家園的原因與艱辛旅程。接著說明難民受國際法保護的權利、在寄居國面臨適應挑戰，以及在局勢安全時返回家園或融入當地的可能。",
+            "key_english_words_heard": [
+              "refugee",
+              "conflict",
+              "persecution",
+              "border",
+              "safety",
+              "trauma",
+              "rights",
+              "integration"
+            ],
+            "sample_lines_heard": [
+              "Refugees are ordinary people who live through extraordinary times.",
+              "They have no other choice but to flee and to leave their country to seek safety.",
+              "Fortunately, there are international laws to protect refugees."
+            ],
+            "video_main_subject": "What is a refugee?",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中提到，難民離開家鄉尋找安全時，最需要跨越什麼？",
+            "funny_point_zh": "當士兵在邊界揮手攔車時，動作就像在說『你們今天不能過喔！』一樣嚴肅。",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjuˈdʒi/",
+                "zh": "難民",
+                "example": "A refugee needs safety.",
+                "example_zh": "難民需要安全。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊界",
+                "example": "They crossed the border.",
+                "example_zh": "他們跨越了邊界。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑、逃離",
+                "example": "He tried to escape.",
+                "example_zh": "他試圖逃跑。"
+              },
+              {
+                "word": "safety",
+                "kk": "/ˈseɪfti/",
+                "zh": "安全",
+                "example": "They looked for safety.",
+                "example_zh": "他們尋找安全。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Hope keeps them strong.",
+                "example_zh": "希望使他們堅強。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "にげみず",
+                "romaji": "nigemizu",
+                "zh": "逃生用水",
+                "emoji": "💧"
+              },
+              {
+                "kana": "あんぜん",
+                "romaji": "anzen",
+                "zh": "安全",
+                "emoji": "🛡️"
+              },
+              {
+                "kana": "かぞく",
+                "romaji": "kazoku",
+                "zh": "家人",
+                "emoji": "👨‍👩‍👧‍👦"
+              }
+            ],
+            "pattern": {
+              "en": "They had no choice but to flee.",
+              "zh": "他們別無選擇，只能逃跑。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Josef",
+                "en": "We must leave now.",
+                "zh": "我們必須現在離開。"
+              },
+              {
+                "speaker": "Isabel",
+                "en": "Let us cross the border.",
+                "zh": "讓我們跨越邊界。"
+              },
+              {
+                "speaker": "Mahmoud",
+                "en": "Is safety far away?",
+                "zh": "安全很遠嗎？"
+              },
+              {
+                "speaker": "Teacher",
+                "en": "Hope will guide us.",
+                "zh": "希望會指引我們。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "A refugee needs safety.",
+                "question_zh": "聽完英文句子後，這句話在說誰需要什麼？",
+                "options": [
+                  "A. 難民需要安全",
+                  "B. 學生需要學校",
+                  "C. 老師需要假期"
+                ],
+                "answer": "A",
+                "explain_zh": "影片中強調 refugee（難民）逃離家園是為了尋找 safety（安全）。",
+                "review_zh": "複習：refugee 意思是難民，safety 意思是安全。",
+                "retest": {
+                  "listen_en": "They looked for safety.",
+                  "question_zh": "聽完句子，他們在尋找什麼？",
+                  "options": [
+                    "A. 安全",
+                    "B. 食物",
+                    "C. 朋友"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句子說 They looked for safety，意指尋找安全。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "They crossed the border.",
+                "question_zh": "聽完英文句子後，他們做了什麼動作？",
+                "options": [
+                  "A. 他們跨越了邊界",
+                  "B. 他們建造了房屋",
+                  "C. 他們搭乘了飛機"
+                ],
+                "answer": "A",
+                "explain_zh": "cross the border 意思是跨越邊界，這是難民離開原國家的重要步驟。",
+                "review_zh": "複習：border 指的是邊界。",
+                "retest": {
+                  "listen_en": "He tried to escape.",
+                  "question_zh": "聽完句子，他試著做什麼？",
+                  "options": [
+                    "A. 逃跑",
+                    "B. 睡覺",
+                    "C. 唱歌"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "escape 的意思是逃跑或逃離危險。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "根據影片與小說背景，為什麼難民必須離開自己的國家？",
+                "options": [
+                  "A. 為了去渡假旅遊",
+                  "B. 因為戰爭或迫害而有生命危險",
+                  "C. 因為搬家去大城市讀書"
+                ],
+                "answer": "B",
+                "explain_zh": "難民是因為衝突（conflict）或迫害（persecution）而被迫逃離家園。",
+                "review_zh": "複習：難民因戰爭或迫害而離開國家。",
+                "retest": {
+                  "question": "小說中的 Josef、Isabel 和 Mahmoud 共同面臨的主要處境是什麼？",
+                  "options": [
+                    "A. 尋找新學校",
+                    "B. 逃離危險並尋求安全",
+                    "C. 參加運動會"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "三位主角都是為了逃離危險而踏上漫長的逃難旅程。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "根據國際法，當難民抵達安全國家時，該國有什麼義務？",
+                "options": [
+                  "A. 不能把他們送回有危險的國家",
+                  "B. 必須立刻把他們趕走",
+                  "C. 要求他們繳交高額學費"
+                ],
+                "answer": "A",
+                "explain_zh": "國際法規定，不能將難民遣返回會讓他們遭受危險的國家。",
+                "review_zh": "複習：國際法保護難民不被遣返回危險地區。",
+                "retest": {
+                  "question": "影片提到難民在跨越邊界後，最需要的是什麼？",
+                  "options": [
+                    "A. 更多的車輛",
+                    "B. 保護與安全",
+                    "C. 昂貴的手機"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "安全與保護是庇護難民的核心義務。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "They crossed at least one b_____ to find safety.",
+                "answer": "border",
+                "explain_zh": "句意為「他們跨越了至少一個邊界來尋找安全」。border 是邊界。",
+                "review_zh": "複習：b-o-r-d-e-r 拼寫為 border（邊界）。",
+                "retest": {
+                  "question": "The war made them f_____ from their home.",
+                  "answer": "flee",
+                  "explain_zh": "句意為「戰爭使他們從家鄉逃離」。flee 是逃跑的意思。",
+                  "review_zh": "複習：f-l-e-e 拼寫為 flee（逃離）。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "在日文生活中，用來表示「安全」的單字「あんぜん (anzen)」對應的漢字與意思是什麼？",
+                "options": [
+                  "A. 安全",
+                  "B. 安定",
+                  "C. 安心"
+                ],
+                "answer": "A",
+                "explain_zh": "「あんぜん」對應漢字為「安全」，意思是安全。",
+                "review_zh": "複習：あんぜん (anzen) 代表安全。",
+                "retest": {
+                  "question": "日文「かぞく (kazoku)」的意思是什麼？",
+                  "options": [
+                    "A. 朋友",
+                    "B. 家人",
+                    "C. 老師"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "「かぞく」對應漢字「家族」，意思是家人。"
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "kevin-en-ja",
