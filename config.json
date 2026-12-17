@@ -34,11 +34,37 @@
       "include_japanese": true,
       "japanese_rule": "3 個幼兒園～國小一年級程度、2–3 個平假名的超基本詞",
       "date_restricted": false,
-      "trigger": "on_quiz_complete"
+      "trigger": "on_quiz_complete",
+      "topics": [
+        "自我介紹與朋友",
+        "學校生活與社團",
+        "食物與便當",
+        "運動與比賽",
+        "冒險與旅行",
+        "家人與寵物",
+        "天氣與季節",
+        "魔法與奇幻",
+        "夢想與職業",
+        "感情與表情",
+        "數字時間與日常作息",
+        "節慶與假期",
+        "購物與金錢",
+        "交通與城市",
+        "動物與大自然",
+        "健康與看醫生",
+        "科學與發明",
+        "音樂與藝術",
+        "電玩與科技",
+        "家事與幫忙",
+        "衣服與穿搭",
+        "環保與地球",
+        "生日與派對",
+        "友誼與吵架和好"
+      ]
     },
     {
       "id": "b1-next",
-      "enabled": false,
+      "enabled": true,
       "name": "《Refugee》英文小說導讀",
       "badge": "B1+ 進階・測驗後自動更新",
       "description": "《Refugee》英文小說導讀（純英文單字＋聽力強化），完成測驗立即解鎖新章節。",
@@ -47,14 +73,52 @@
       "student_profile": "台灣國中進階／高中先修（B1+ 至 B2 學術與文學單字），如 persecution, sanctuary, resilience, treacherous",
       "max_sentence_words": 10,
       "tense_rule": "可使用現在式與過去式",
-      "preferred_channels": [],
+      "preferred_channels": [
+        "TED-Ed",
+        "UNHCR"
+      ],
       "include_japanese": false,
       "japanese_rule": "3 個常見日常生活平假名詞彙",
       "vocab_count": 8,
       "dialogue_lines": 6,
       "listening_quiz_count": 4,
       "date_restricted": false,
-      "trigger": "on_quiz_complete"
+      "trigger": "on_quiz_complete",
+      "topics": [
+        "什麼是難民？（What is a refugee）",
+        "小說《Refugee》導讀：三個孩子的旅程",
+        "1938 年納粹德國與水晶之夜（Kristallnacht）",
+        "1994 年古巴難民潮（Cuban rafter crisis）",
+        "敘利亞內戰與阿勒坡（Syrian civil war, Aleppo）",
+        "聖路易號事件（MS St. Louis, 1939）",
+        "佛羅里達海峽的海上危險（Florida Straits）",
+        "2015 年敘利亞難民走向歐洲的路線",
+        "大屠殺中的猶太兒童（Holocaust, children）",
+        "1990 年代古巴的經濟困境（Special Period）",
+        "地中海偷渡與海上救援（Mediterranean crossing）",
+        "難民營的生活（life in a refugee camp）",
+        "各國為何拒絕難民入境（Evian Conference, closed borders）",
+        "美國「乾腳濕腳」政策（wet foot, dry foot）",
+        "2015 年歐洲難民危機與匈牙利邊境",
+        "德國接納難民（Germany welcomes refugees, 2015）",
+        "人權與 1951 年《難民公約》",
+        "難民兒童的教育",
+        "在新國家重新開始（refugee resettlement）",
+        "小說主題：被看見與被忽視（invisibility）",
+        "小說主題：家人、希望與勇氣",
+        "作者 Alan Gratz 談《Refugee》的寫作",
+        "今日世界的難民：數字與真實故事",
+        "同理心：我們可以如何幫助難民"
+      ],
+      "accept_cefr": [
+        "B1",
+        "B2"
+      ],
+      "require_animated": false,
+      "min_funny": 0,
+      "search_want": "educational English videos for teenage readers of Alan Gratz's novel 'Refugee' (history explainers, documentaries for students, book discussions or author talks) about '{topic}' (under 12 minutes)",
+      "course_context": "本班是小說《Refugee》（Alan Gratz 著）的導讀課。書中三位主角：Josef（1938 年納粹德國，搭聖路易號）、Isabel（1994 年古巴，乘筏前往佛羅里達）、Mahmoud（2015 年敘利亞，徒步穿越歐洲）。單字、對話與題目要把影片內容連結到小說的歷史背景與人物處境。",
+      "topic_start_at": 3
     },
     {
       "id": "kevin-en-ja",
@@ -81,9 +145,19 @@
         "商業簡報與清晰表達",
         "日常口說與閒聊",
         "新聞時事英語",
-        "聖經故事與教導",
+        "聖經書卷導讀",
         "會議與討論用語",
-        "說服與提案技巧"
+        "說服與提案技巧",
+        "聖經關鍵字研究：恩典、信心、愛",
+        "求職面試英語",
+        "科技與 AI 趨勢",
+        "聖經主題：盼望、救贖、上帝的國",
+        "健康與心理",
+        "耶穌的教導：比喻與登山寶訓",
+        "旅行英語與文化差異",
+        "聖經人物與故事",
+        "說故事的技巧",
+        "詩篇、禱告與靈修"
       ],
       "ja_topics": [
         "日本旅遊：問路與交通",
@@ -91,7 +165,13 @@
         "動漫常見台詞",
         "日常打招呼與道謝",
         "日本旅遊：住宿與入住",
-        "動漫歌曲裡的簡單詞"
+        "動漫歌曲裡的簡單詞",
+        "日本旅遊：搭電車與新幹線",
+        "便利商店日語",
+        "數字與價錢",
+        "用日語自我介紹",
+        "時間與日期",
+        "日本節慶與禮儀"
       ],
       "en_min_duration_min": 3,
       "en_max_duration_min": 10,
@@ -113,14 +193,49 @@
           "BBC Learning English News Review",
           "VOA Learning English"
         ],
-        "聖經故事與教導": [
-          "BibleProject"
-        ],
         "會議與討論用語": [
           "BBC Learning English",
           "Business English Pod"
         ],
         "說服與提案技巧": [
+          "TED-Ed",
+          "TED"
+        ],
+        "聖經書卷導讀": [
+          "BibleProject"
+        ],
+        "聖經關鍵字研究：恩典、信心、愛": [
+          "BibleProject"
+        ],
+        "聖經主題：盼望、救贖、上帝的國": [
+          "BibleProject"
+        ],
+        "耶穌的教導：比喻與登山寶訓": [
+          "BibleProject"
+        ],
+        "聖經人物與故事": [
+          "BibleProject"
+        ],
+        "詩篇、禱告與靈修": [
+          "BibleProject"
+        ],
+        "求職面試英語": [
+          "BBC Learning English",
+          "English with Lucy"
+        ],
+        "科技與 AI 趨勢": [
+          "TED-Ed",
+          "TED"
+        ],
+        "健康與心理": [
+          "TED-Ed",
+          "TED"
+        ],
+        "旅行英語與文化差異": [
+          "BBC Learning English",
+          "English with Lucy"
+        ],
+        "說故事的技巧": [
           "TED-Ed",
           "TED"
         ]

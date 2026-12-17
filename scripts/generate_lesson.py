@@ -109,6 +109,9 @@ def search_candidates(client, topic_name: str, track: dict):
                 f"taught in English")
         channels = (track.get("ja_topic_channels", {}) or {}).get(topic_name) or track.get("ja_channels", [])
         fallback = f"{topic_name} Japanese for beginners slow"
+    elif track.get("search_want"):
+        want = track["search_want"].replace("{topic}", topic_name)
+        fallback = f"{topic_name} explained for students"
     else:
         want = (f"funny animated English story videos for CEFR {cefr} learners about the topic '{topic_name}' "
                 f"(under {track.get('max_duration_min', 10)} minutes)")
@@ -211,13 +214,14 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
         )
         return ok, audit
     max_min = float(track.get("max_duration_min", 10))
-    cefr_target = track.get("cefr_target", "A2").upper()
+    accept_cefr = [x.upper() for x in (track.get("accept_cefr") or [track.get("cefr_target", "A2")])]
+    level = str(audit.get("cefr_level", "")).upper()
     ok = (
         duration_to_minutes(audit.get("duration_mmss", "99:00")) <= max_min
-        and cefr_target in str(audit.get("cefr_level", "")).upper()
-        and bool(audit.get("is_animated"))
+        and any(lv in level for lv in accept_cefr)
+        and (bool(audit.get("is_animated")) or not track.get("require_animated", True))
         and bool(audit.get("suitable_for_13yo"))
-        and int(audit.get("funny_score_1to5", 0)) >= 3
+        and int(audit.get("funny_score_1to5", 0) or 0) >= int(track.get("min_funny", 3))
         and topic_ok(audit)
     )
     return ok, audit
@@ -229,6 +233,7 @@ def generate_course(client, video: dict, topic_name: str, track: dict):
     prompt = f"""
 你是一位專業台灣國中英文老師。請根據這支影片與主題「{topic_name}」，只回傳合法 JSON。
 學生設定：{track.get("student_profile", "台灣國一基礎")}
+{track.get("course_context", "")}
 難度規則：CEFR {track.get("cefr_target", "A2")}；例句與對話每句 3–{max_w} 個字；時態規則：{track.get("tense_rule", "只用現在式")}。
 
 JSON 必須包含：
@@ -464,8 +469,10 @@ def main():
                 t_name = topics[t_idx]
             else:
                 sub = None
-                t_idx = next_num % len(topics_12)
-                t_name = topics_12[t_idx]
+                topics = track.get("topics") or topics_12
+                # topic_start_at：新主題清單從第幾回開始套用（讓清單從第 1 個主題開始輪）
+                t_idx = (next_num - int(track.get("topic_start_at", 0))) % len(topics)
+                t_name = topics[t_idx]
             print(f"[{tid}] On-demand generating next unit #{next_num} ({sub or 'std'}): {t_name}")
             new_lesson = build_lesson_for_slot(client, (next_num - 1) % 3, t_idx, t_name, gen_track)
             if new_lesson:
