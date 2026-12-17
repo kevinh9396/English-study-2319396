@@ -21,6 +21,11 @@ on:
 permissions:
   contents: write
 
+# 同時按兩次或排程撞到手動執行時，排隊依序跑，避免互相蓋掉
+concurrency:
+  group: lesson-generator
+  cancel-in-progress: false
+
 jobs:
   update-lessons:
     runs-on: ubuntu-latest
