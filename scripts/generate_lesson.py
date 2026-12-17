@@ -163,9 +163,15 @@ def topic_ok(audit: dict) -> bool:
     return str(audit.get("matches_topic", "")).strip().lower() == "true"
 
 
+def level_too_high(audit: dict, track: dict) -> bool:
+    """reject_cefr：該班不接受的程度（例如 Refugee 班不超過 B1 → 拒絕 B2/C1/C2）"""
+    level = str(audit.get("cefr_level", "")).upper()
+    return any(lv in level for lv in (track.get("reject_cefr") or []))
+
+
 def acceptable_fallback(audit: dict, track: dict) -> bool:
-    """備援條件：主題相符、適合 13 歲、長度在該班範圍內（程度與好笑度可放寬）"""
-    if not topic_ok(audit) or not bool(audit.get("suitable_for_13yo")):
+    """備援條件：主題相符、適合 13 歲、長度在該班範圍內（好笑度可放寬；設了 reject_cefr 的班程度不放寬）"""
+    if not topic_ok(audit) or not bool(audit.get("suitable_for_13yo")) or level_too_high(audit, track):
         return False
     mins = duration_to_minutes(audit.get("duration_mmss", "99:00"))
     sub = track.get("_kevin_sub")
@@ -219,6 +225,7 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
     ok = (
         duration_to_minutes(audit.get("duration_mmss", "99:00")) <= max_min
         and any(lv in level for lv in accept_cefr)
+        and not level_too_high(audit, track)
         and (bool(audit.get("is_animated")) or not track.get("require_animated", True))
         and bool(audit.get("suitable_for_13yo"))
         and int(audit.get("funny_score_1to5", 0) or 0) >= int(track.get("min_funny", 3))

@@ -66,11 +66,11 @@
       "id": "b1-next",
       "enabled": true,
       "name": "《Refugee》英文小說導讀",
-      "badge": "B1+ 進階・測驗後自動更新",
+      "badge": "B1 進階・測驗後自動更新",
       "description": "《Refugee》英文小說導讀（純英文單字＋聽力強化），完成測驗立即解鎖新章節。",
-      "cefr_target": "B1+",
+      "cefr_target": "B1",
       "max_duration_min": 12,
-      "student_profile": "台灣國中進階／高中先修（B1+ 至 B2 學術與文學單字），如 persecution, sanctuary, resilience, treacherous",
+      "student_profile": "台灣國中進階（B1 程度，搭配小說常見的關鍵字，如 refugee, border, escape, persecution, hope）",
       "max_sentence_words": 10,
       "tense_rule": "可使用現在式與過去式",
       "preferred_channels": [
@@ -111,14 +111,19 @@
         "同理心：我們可以如何幫助難民"
       ],
       "accept_cefr": [
-        "B1",
-        "B2"
+        "A2",
+        "B1"
       ],
       "require_animated": false,
       "min_funny": 0,
-      "search_want": "educational English videos for teenage readers of Alan Gratz's novel 'Refugee' (history explainers, documentaries for students, book discussions or author talks) about '{topic}' (under 12 minutes)",
+      "search_want": "educational English videos for teenage readers of Alan Gratz's novel 'Refugee' (history explainers, documentaries made for students, book reviews or author interviews) about '{topic}'. Clear, not-too-fast English at CEFR B1 level or easier, under 12 minutes",
       "course_context": "本班是小說《Refugee》（Alan Gratz 著）的導讀課。書中三位主角：Josef（1938 年納粹德國，搭聖路易號）、Isabel（1994 年古巴，乘筏前往佛羅里達）、Mahmoud（2015 年敘利亞，徒步穿越歐洲）。單字、對話與題目要把影片內容連結到小說的歷史背景與人物處境。",
-      "topic_start_at": 3
+      "topic_start_at": 3,
+      "reject_cefr": [
+        "B2",
+        "C1",
+        "C2"
+      ]
     },
     {
       "id": "kevin-en-ja",
