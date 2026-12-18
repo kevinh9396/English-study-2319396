@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 51,
-  "dateLabel": "2026-12-17",
+  "dateLabel": "2026-12-18",
   "tracks": [
     {
       "id": "a2-junior",
@@ -4913,6 +4913,351 @@
                   "answer": "A",
                   "explain_zh": "不需要時用「大丈夫です」禮貌婉拒。",
                   "review_zh": "拒絕時說「大丈夫です」！",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-11",
+          "topicIndex": 5,
+          "dayLabel": "第 11 回・中高級英語",
+          "topicName": "說服與提案技巧",
+          "emoji": "🐶",
+          "accent": "indigo",
+          "video": {
+            "videoId": "G3hXvByzLHs",
+            "url": "https://www.youtube.com/watch?v=G3hXvByzLHs",
+            "title": "6 ways to be more persuasive",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "06:02",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "本影片探討如何在演說中有效說服觀眾，強調單靠邏輯推理有時不夠，需要透過情感連結與生動故事來啟發人心。影片介紹了多種說服工具，包括幽默、故事、生動實例以及第三方驗證，幫助講者更好地引導聽眾接受新觀點。最後提醒講者，真誠與清晰的脈絡是建立不可動搖支持者的關鍵。",
+            "key_english_words_heard": [
+              "persuasion",
+              "explanation",
+              "intuition pump",
+              "paradox of choice",
+              "reasoning"
+            ],
+            "sample_lines_heard": [
+              "A speech comes alive only if it rises from the heart, not if it floats on the lips.",
+              "Persuasion means convincing an audience that their way of seeing something is not quite right.",
+              "By using reasoning, you can show how and why something is true."
+            ],
+            "video_main_subject": "persuasion and speaking tools",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽講者提到 Barry Schwartz 的「選擇悖論」如何影響人們的快樂程度？",
+            "funny_point_zh": "影片透過可愛且簡潔的幾何動畫，將抽象的心理學概念變得生動易懂。",
+            "vocab": [
+              {
+                "word": "paradox",
+                "kk": "/ˈpærəˌdɑks/",
+                "zh": "矛盾；悖論",
+                "example": "The idea of less choices bringing happiness is a paradox.",
+                "example_zh": "較少選擇帶來快樂這個想法是一個悖論。"
+              },
+              {
+                "word": "persuade",
+                "kk": "/pərˈsweɪd/",
+                "zh": "說服",
+                "example": "She tried to persuade her team to change the plan.",
+                "example_zh": "她試圖說服她的團隊改變計畫。"
+              },
+              {
+                "word": "intuition",
+                "kk": "/ˌɪntuˈɪʃən/",
+                "zh": "直覺",
+                "example": "Trust your intuition when making quick decisions.",
+                "example_zh": "在做快速決定時，相信你的直覺。"
+              },
+              {
+                "word": "assumption",
+                "kk": "/əˈsʌmpʃən/",
+                "zh": "假設；臆測",
+                "example": "Never make an assumption without solid evidence.",
+                "example_zh": "永遠不要在沒有堅實證據的情況下做假設。"
+              },
+              {
+                "word": "anecdote",
+                "kk": "/ˈænɪkˌdoʊt/",
+                "zh": "趣事；軼事",
+                "example": "He started his speech with a funny anecdote.",
+                "example_zh": "他用一個有趣的軼事開始了他的演講。"
+              },
+              {
+                "word": "unanimous",
+                "kk": "/juˈnænɪməs/",
+                "zh": "一致同意的",
+                "example": "The committee reached a unanimous decision today.",
+                "example_zh": "委員會今天達成了全體一致的決定。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "Once ___, it is much easier to ___.",
+                "zh": "一旦……，就容易……",
+                "explain": "用於說明在完成前置步驟後，接下來的目標會變得更容易達成。",
+                "example_en": "Once an audience is primed, it is much easier to make your main argument.",
+                "example_zh": "一旦聽眾被預先引導，要提出你的主要論點就容易多了。"
+              },
+              {
+                "pattern": "The key is to ___ one step at a time.",
+                "zh": "關鍵是一次採取一步。",
+                "explain": "用於強調在面對複雜任務時，需要循序漸進地處理。",
+                "example_en": "The key is to take the journey one step at a time.",
+                "example_zh": "關鍵是一次跨出一步來完成這趟旅程。"
+              }
+            ],
+            "pattern": {
+              "en": "The key is to ___",
+              "zh": "關鍵在於..."
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Too many choices can actually make people unhappy.",
+                "question_zh": "講者在影片中提到過多的選擇會帶來什麼影響？",
+                "options": [
+                  "A. 使人感到更快樂",
+                  "B. 讓決定變得更容易",
+                  "C. 實際上會讓人感到不快樂"
+                ],
+                "answer": "C",
+                "explain_zh": "影片中提到，在許多情況下擁有太多選擇反而會讓人感到不快樂。",
+                "review_zh": "複習：過多的選擇可能導致決策疲勞與不快樂。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Having too many options often leads to unhappiness.",
+                  "question_zh": "根據影片，選項過多通常會導致什麼結果？",
+                  "options": [
+                    "A. 提高生活滿意度",
+                    "B. 產生不快樂的情緒",
+                    "C. 增加工作效率"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "講者指出選擇過多常使人感到不快樂。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What is an 'intuition pump' according to the speaker?",
+                "options": [
+                  "A. A machine that measures heart rate",
+                  "B. Language that makes a new idea seem more believable",
+                  "C. A tool used to pump water in experiments"
+                ],
+                "answer": "B",
+                "explain_zh": "「直覺幫浦」指的是任何讓新觀念看起來更可信的語言或比喻。",
+                "review_zh": "複習：intuition pump 指的是用來幫助聽眾理解新觀念的語言工具。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "In the video, what does 'intuition pump' refer to?",
+                  "options": [
+                    "A. Language that makes a new idea more believable",
+                    "B. A pump used in psychological testing",
+                    "C. A scientific tool for measuring emotion"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "intuition pump 是幫助人們接受新點子的語言工具。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which of the following is NOT suggested as a tool for persuasive talks?",
+                "options": [
+                  "A. Injecting humor early on",
+                  "B. Adding an irrelevant long story",
+                  "C. Including third-party validation"
+                ],
+                "answer": "B",
+                "explain_zh": "影片建議加入幽默、軼事、生動例子與第三方驗證，但未建議加入無關的長篇故事。",
+                "review_zh": "複習：具說服力的演說應保持精簡並使用幽默與例子。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "Which method is recommended to make a persuasive talk better?",
+                  "options": [
+                    "A. Adding an irrelevant long story",
+                    "B. Injecting some humor early on",
+                    "C. Avoiding any third-party examples"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "影片建議在演說早期加入幽默來活絡氣氛。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The ___ (關鍵) is to take the journey one step at a time.",
+                "answer": "key",
+                "explain_zh": "句型 'The key is to...' 意指「關鍵在於……」。",
+                "review_zh": "複習：The key is to... 是實用的簡報句型。",
+                "retest": {
+                  "type": "fill",
+                  "question": "The ___ (關鍵) to persuasion is priming your audience.",
+                  "answer": "key",
+                  "explain_zh": "此處使用 key 來表示「關鍵」。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-12",
+          "topicIndex": 7,
+          "dayLabel": "第 12 回・極簡零基礎日語",
+          "topicName": "便利商店日語",
+          "emoji": "✨",
+          "accent": "amber",
+          "video": {
+            "videoId": "Q50Bbw53xAo",
+            "url": "https://www.youtube.com/watch?v=Q50Bbw53xAo",
+            "title": "Learn Japanese for Shopping | Supermarket & Market Phrases, Slow Listening Practice",
+            "channel": "Japanese from Amami"
+          },
+          "audit": {
+            "duration_mmss": "05:18",
+            "cefr_level": "A1",
+            "speech_speed": "slow",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片介紹八個在日本購物時非常實用且基本的日語短句。講者逐步引導觀看者練習每一個句子的發音、意思與使用情境。最後透過複習與練習，讓學習者能自信地在日本商店或市場使用。",
+            "key_english_words_heard": [
+              "Sumimasen",
+              "Kore wa ikura desu ka",
+              "Kore o kudasai",
+              "Osusume wa nan desu ka",
+              "Fukuro wa irimasen",
+              "Kado de haraemasu ka",
+              "Sukoshi mite iru dake desu",
+              "Arigato gozaimashita"
+            ],
+            "sample_lines_heard": [
+              "すみません",
+              "これはいくですか",
+              "これをください"
+            ],
+            "video_main_subject": "basic Japanese for shopping",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中店員問袋子時，你要怎麼回答「不用」？",
+            "funny_point_zh": "學會「這一個，請」，指著商品就能順利結帳，完全不用擔心語言不通！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "これ",
+                "romaji": "ko-re",
+                "zh": "這個",
+                "emoji": "👉"
+              },
+              {
+                "kana": "いくら",
+                "romaji": "i-ku-ra",
+                "zh": "多少錢",
+                "emoji": "🏷️"
+              },
+              {
+                "kana": "カード",
+                "romaji": "ka-a-do",
+                "zh": "信用卡",
+                "emoji": "💳"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "これをください",
+                "romaji": "Kore o kudasai",
+                "zh": "這個，請（購物指著商品時使用）"
+              },
+              {
+                "kana": "袋はいりません",
+                "romaji": "Fukuro wa irimasen",
+                "zh": "我不需要袋子（店員問袋子時使用）"
+              }
+            ],
+            "ja_tip": "在日本便利商店結帳時，保持微笑說「これ を ください」最禮貌也最不容易出錯！",
+            "ja_kana": [
+              {
+                "char": "こ",
+                "romaji": "ko",
+                "from_word": "これ (kore)",
+                "mnemonic": "「こ」字就像兩道彎曲的「勾子」，掛在牆上。"
+              },
+              {
+                "char": "か",
+                "romaji": "ka",
+                "from_word": "カード (kaado)",
+                "mnemonic": "「か」字看起來像是一個人拿著「卡片」在刷卡。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "在日本超商結帳，你想買指著的商品，要說哪一句？",
+                "options": [
+                  "A. 袋はいりません",
+                  "B. これをください",
+                  "C. いくらですか"
+                ],
+                "answer": "B",
+                "explain_zh": "「これをください」意思是「這個，請」，是用來指商品結帳的萬用句。",
+                "review_zh": "記得指著商品說「これをください」最實用！",
+                "retest": {
+                  "question": "在日本超商結帳，你想買眼前這個商品，要說哪一句？",
+                  "options": [
+                    "A. いくらですか",
+                    "B. これをください",
+                    "C. カードで払えますか"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "「これをください」就是「這個，請」的意思。",
+                  "review_zh": "指著商品說「これをください」就能輕鬆買到東西！",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "店員問你需不需要塑膠袋，你自備了環保袋，要怎麼回答？",
+                "options": [
+                  "A. 袋はいりません",
+                  "B. これはいらません",
+                  "C. カードはいりません"
+                ],
+                "answer": "A",
+                "explain_zh": "「袋はいりません」意思是「我不需要袋子」。",
+                "review_zh": "自備袋子時微笑回答「袋はいりません」最環保！",
+                "retest": {
+                  "question": "店員問你需不需要袋子，你不需要時要怎麼回答？",
+                  "options": [
+                    "A. カードはいりません",
+                    "B. これはいりません",
+                    "C. 袋はいりません"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "「袋はいりません」代表不需要袋子。",
+                  "review_zh": "不需要袋子就說「袋はいりません」！",
                   "retest": null,
                   "type": "ja_mcq"
                 }
