@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 51,
-  "dateLabel": "2026-12-18",
+  "dateLabel": "2026-12-19",
   "tracks": [
     {
       "id": "a2-junior",
@@ -1825,6 +1825,267 @@
               }
             ]
           }
+        },
+        {
+          "id": "a2-junior-gen-8",
+          "topicIndex": 9,
+          "dayLabel": "第 8 回",
+          "topicName": "感情與表情",
+          "emoji": "😊",
+          "accent": "amber",
+          "video": {
+            "videoId": "va7Sn1uhxWg",
+            "url": "https://www.youtube.com/watch?v=va7Sn1uhxWg",
+            "title": "SLOW ENGLISH | GOOD VS BAD WITH NEIGHBOR | Jony Mocked Eli's Clothes | Easy English Story A2 Level",
+            "channel": "Ana Daily English   "
+          },
+          "audit": {
+            "duration_mmss": "08:01",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "強尼嘲笑新鄰居伊萊撕破的風箏和襯衫，導致伊萊難過哭泣。強尼的媽媽和小女孩莉莉教導他要同理他人、尊重別人的辛勞與感受。最後強尼學會道歉，並和大家一起修好風箏開心地玩耍。",
+            "key_english_words_heard": [
+              "kite",
+              "newspaper",
+              "sun",
+              "sorry",
+              "friend",
+              "fix",
+              "fly",
+              "shirt"
+            ],
+            "sample_lines_heard": [
+              "Haha! All torn! Your kite is torn and your shirt is torn too!",
+              "Don't cry, Eli. Your handmade sun kite was so beautiful.",
+              "It's okay, Johnny. You said sorry, and I'm not sad anymore."
+            ],
+            "video_main_subject": "empathy and friendship regarding a torn kite",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：男孩 Eli 的風箏是用什麼東西做的？",
+            "funny_point_zh": "看另外一個小男生指著別人笑的淘氣表情，非常生動！",
+            "vocab": [
+              {
+                "word": "kite",
+                "kk": "/kaɪt/",
+                "zh": "風箏",
+                "example": "Fly a kite now.",
+                "example_zh": "現在放風箏。"
+              },
+              {
+                "word": "smile",
+                "kk": "/smaɪl/",
+                "zh": "微笑",
+                "example": "She wears a smile.",
+                "example_zh": "她帶著微笑。"
+              },
+              {
+                "word": "paper",
+                "kk": "/ˈpe.pɚ/",
+                "zh": "紙",
+                "example": "Cut the paper here.",
+                "example_zh": "在這裡剪紙。"
+              },
+              {
+                "word": "wind",
+                "kk": "/wɪnd/",
+                "zh": "風",
+                "example": "The wind blows hard.",
+                "example_zh": "風吹得很強烈。"
+              },
+              {
+                "word": "friend",
+                "kk": "/frɛnd/",
+                "zh": "朋友",
+                "example": "He is my friend.",
+                "example_zh": "他是我的朋友。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "かぜ",
+                "romaji": "kaze",
+                "zh": "風",
+                "emoji": "💨"
+              },
+              {
+                "kana": "そら",
+                "romaji": "sora",
+                "zh": "天空",
+                "emoji": "☁️"
+              },
+              {
+                "kana": "えみ",
+                "romaji": "emi",
+                "zh": "微笑",
+                "emoji": "😊"
+              }
+            ],
+            "pattern": {
+              "en": "Fly a kite with friends.",
+              "zh": "和朋友一起放風箏。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Eli",
+                "en": "Look at my kite.",
+                "zh": "看我的風箏。"
+              },
+              {
+                "speaker": "Lily",
+                "en": "It flies so high.",
+                "zh": "它飛得好高。"
+              },
+              {
+                "speaker": "Eli",
+                "en": "We make it together.",
+                "zh": "我們一起做的。"
+              },
+              {
+                "speaker": "Lily",
+                "en": "Friends are so nice.",
+                "zh": "有朋友真好。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "The kite flies high.",
+                "question_zh": "聽力測驗：這句話在說什麼？",
+                "options": [
+                  "A. 風箏飛得很高。",
+                  "B. 小鳥在天空中飛。",
+                  "C. 太陽高高掛天上。"
+                ],
+                "answer": "A",
+                "explain_zh": "“The kite flies high” 意指風箏飛得很高。",
+                "review_zh": "複習重點：kite 是風箏，high 是高。",
+                "retest": {
+                  "listen_en": "My kite is blue.",
+                  "question_zh": "聽力測驗：這句話的意思是？",
+                  "options": [
+                    "A. 我的風箏是藍色的。",
+                    "B. 我的襯衫是藍色的。",
+                    "C. 我的紙張是藍色的。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“My kite is blue” 表示我的風箏是藍色的。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "She shares a smile.",
+                "question_zh": "聽力測驗：這句話的含意是？",
+                "options": [
+                  "A. 她分享一個微笑。",
+                  "B. 她送一個風箏。",
+                  "C. 她剪了一張紙。"
+                ],
+                "answer": "A",
+                "explain_zh": "“She shares a smile” 代表她展現出微笑。",
+                "review_zh": "複習重點：share 是分享，smile 是微笑。",
+                "retest": {
+                  "listen_en": "He wears a smile.",
+                  "question_zh": "聽力測驗：這句話的意思是？",
+                  "options": [
+                    "A. 他面帶微笑。",
+                    "B. 他穿著新襯衫。",
+                    "C. 他拿著風箏。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“He wears a smile” 指他臉上帶著微笑。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出畫線單字「paper」的正確中文意思：Cut the **paper**.",
+                "options": [
+                  "A. 紙",
+                  "B. 風",
+                  "C. 筆"
+                ],
+                "answer": "A",
+                "explain_zh": "“paper” 中文意思是「紙」。",
+                "review_zh": "複習重點：paper 常見於勞作或紙風箏。",
+                "retest": {
+                  "question": "選出「paper」的正確意思：Use the **paper**.",
+                  "options": [
+                    "A. 紙",
+                    "B. 樹",
+                    "C. 雲"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“paper” 就是紙的意思。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出單字「wind」的正確中文意思：The **wind** blows.",
+                "options": [
+                  "A. 風",
+                  "B. 太陽",
+                  "C. 朋友"
+                ],
+                "answer": "A",
+                "explain_zh": "“wind” 中文意思是「風」。",
+                "review_zh": "複習重點：wind 吹動風箏在天空中飛。",
+                "retest": {
+                  "question": "選出「wind」的中文：Strong **wind** today.",
+                  "options": [
+                    "A. 風",
+                    "B. 樹",
+                    "C. 雨"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“wind” 指的是風。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空：這是一個好風箏。 This is a good k_te.",
+                "answer": "i",
+                "explain_zh": "正確拼字為 kite（風箏）。",
+                "review_zh": "複習重點：kite 拼法為 k-i-t-e。",
+                "retest": {
+                  "question": "中翻英填空：放風箏。 Fly a k_te.",
+                  "answer": "i",
+                  "explain_zh": "正確單字是 kite。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文平假名「かぜ」對應的中文意思是？",
+                "options": [
+                  "A. 風",
+                  "B. 天空",
+                  "C. 微笑"
+                ],
+                "answer": "A",
+                "explain_zh": "“かぜ”（kaze）意思是「風」。",
+                "review_zh": "複習重點：かぜ（kaze）代表自然界的風。",
+                "retest": {
+                  "question": "日文平假名「そら」對應的中文意思是？",
+                  "options": [
+                    "A. 天空",
+                    "B. 風",
+                    "C. 微笑"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“そら”（sora）意思是「天空」。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -3244,6 +3505,528 @@
                   ],
                   "answer": "A",
                   "explain_zh": "こころ (kokoro) 代表心。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-6",
+          "topicIndex": 5,
+          "dayLabel": "第 6 回",
+          "topicName": "聖路易號事件（MS St. Louis, 1939）",
+          "emoji": "🐶",
+          "accent": "emerald",
+          "video": {
+            "videoId": "htfurWYNNgw",
+            "url": "https://www.youtube.com/watch?v=htfurWYNNgw",
+            "title": "SS St. Louis Ted Talk",
+            "channel": "Jeremy Agosto"
+          },
+          "audit": {
+            "duration_mmss": "05:51",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片講述了 1939 年聖路易號（MS St. Louis）猶太難民尋求自由與庇護的悲劇航程。影片探討了乘客在面臨納粹迫害後，前往古巴、美國及加拿大遭拒的絕望歷程。最後，雖然部分乘客悲憤輕生，但歐洲其他國家最終伸出援手並成立了聯合分配委員會協助難民。",
+            "key_english_words_heard": [
+              "refugees",
+              "Adolf Hitler",
+              "tyranny",
+              "concentration camps",
+              "immigration authorities",
+              "SS St. Louis",
+              "Havana",
+              "Cuba",
+              "Canada",
+              "Nazi Germany",
+              "joint distribution committee"
+            ],
+            "sample_lines_heard": [
+              "Hello everybody, welcome to today's TED Talk.",
+              "Today we will be talking about a story of how Jewish refugees sought out citizenship and freedom.",
+              "This took place in the middle of May, specifically May 13th, 1939."
+            ],
+            "video_main_subject": "MS St. Louis 1939 voyage",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：聖路易號在哪一年帶領猶太難民展開這趟旅程？",
+            "funny_point_zh": "講者表情像在演舞台劇，連筆電都快被他當道具揮出去了！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjʊˈdʒiː/",
+                "zh": "難民",
+                "example": "Josef is a refugee.",
+                "example_zh": "約瑟夫是一位難民。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊界",
+                "example": "They crossed the border.",
+                "example_zh": "他們跨越了邊界。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑、逃脫",
+                "example": "He tried to escape.",
+                "example_zh": "他試圖逃跑。"
+              },
+              {
+                "word": "persecution",
+                "kk": "/ˌpɜːrsɪˈkjuːʃən/",
+                "zh": "迫害",
+                "example": "They fled persecution.",
+                "example_zh": "他們逃離迫害。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Hope kept them alive.",
+                "example_zh": "希望讓他們活下去。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "ふね",
+                "romaji": "fune",
+                "zh": "船",
+                "emoji": "🚢"
+              },
+              {
+                "kana": "こころ",
+                "romaji": "kokoro",
+                "zh": "心、希望",
+                "emoji": "❤️"
+              },
+              {
+                "kana": "みち",
+                "romaji": "michi",
+                "zh": "道路、旅程",
+                "emoji": "🛣️"
+              }
+            ],
+            "pattern": {
+              "en": "They had to escape from...",
+              "zh": "他們不得不從……逃跑。"
+            },
+            "dialogue": [
+              {
+                "speaker": "A",
+                "en": "Where did the ship go?",
+                "zh": "船去了哪裡？"
+              },
+              {
+                "speaker": "B",
+                "en": "It sailed to Cuba.",
+                "zh": "它航行到了古巴。"
+              },
+              {
+                "speaker": "A",
+                "en": "Did they let them in?",
+                "zh": "他們讓他們進去了嗎？"
+              },
+              {
+                "speaker": "B",
+                "en": "No, they were denied.",
+                "zh": "沒有，他們被拒絕了。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Many refugees crossed the border.",
+                "question_zh": "聽力測驗：根據語音，誰跨越了邊界？",
+                "options": [
+                  "A. 觀光客",
+                  "B. 難民",
+                  "C. 船長"
+                ],
+                "answer": "B",
+                "explain_zh": "聽到的關鍵字是 refugees（難民），因此選 B。",
+                "review_zh": "複習：refugee 意思是「難民」。",
+                "retest": {
+                  "listen_en": "The refugee found a safe place.",
+                  "question_zh": "聽力測驗：根據語音，誰找到安全的地方？",
+                  "options": [
+                    "A. 難民",
+                    "B. 士兵",
+                    "C. 商人"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "聽到的單字是 refugee，對應中文「難民」。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "They escaped from danger.",
+                "question_zh": "聽力測驗：根據語音，他們從什麼當中逃脫？",
+                "options": [
+                  "A. 學校",
+                  "B. 危險",
+                  "C. 快樂"
+                ],
+                "answer": "B",
+                "explain_zh": "danger 意思是「危險」，與 escape（逃跑）連用指逃離危險。",
+                "review_zh": "複習：escape 意思是「逃跑、逃脫」。",
+                "retest": {
+                  "listen_en": "She escaped from the storm.",
+                  "question_zh": "聽力測驗：根據語音，她從什麼當中逃脫？",
+                  "options": [
+                    "A. 暴風雨",
+                    "B. 房間",
+                    "C. 車子"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "storm 是暴風雨，對應聽到的內容。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "In 1939, Jewish refugees on the MS St. Louis were seeking what?",
+                "options": [
+                  "A. Freedom",
+                  "B. Money",
+                  "C. School"
+                ],
+                "answer": "A",
+                "explain_zh": "影片中提到猶太難民尋求的是 citizen 與 freedom（自由）。",
+                "review_zh": "複習：freedom 意思是「自由」。",
+                "retest": {
+                  "question": "What did the passengers on MS St. Louis want to avoid?",
+                  "options": [
+                    "A. Persecution",
+                    "B. Vacation",
+                    "C. Sailing"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "乘客搭船是為了避免納粹的迫害 persecution。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which countries in Europe finally accepted the refugees from the ship?",
+                "options": [
+                  "A. UK, France, Belgium, Holland",
+                  "B. Germany, Italy, Japan",
+                  "C. Cuba, USA, Canada"
+                ],
+                "answer": "A",
+                "explain_zh": "BBC 報導指出英國、法國、荷蘭與比利時接收了這些難民。",
+                "review_zh": "複習：歐洲部分國家最後伸出援手收容難民。",
+                "retest": {
+                  "question": "Which country denied entry to the refugees first?",
+                  "options": [
+                    "A. Cuba",
+                    "B. Japan",
+                    "C. Australia"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "聖路易號抵達古巴時遭到拒絕入境。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The passengers were looking for f_ _ _ _ _ _ (自由) on their journey.",
+                "answer": "freedom",
+                "explain_zh": "空格內應填入 freedom，代表難民尋求的自由。",
+                "review_zh": "複習：freedom 拼寫為 f-r-e-e-d-o-m。",
+                "retest": {
+                  "question": "They had great h_ _ _ (希望) for a better future.",
+                  "answer": "hope",
+                  "explain_zh": "空格應填入 hope（希望）。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文的「ふね」對應到影片中的主角們搭乘的是什麼？",
+                "options": [
+                  "A. 船",
+                  "B. 飛機",
+                  "C. 火車"
+                ],
+                "answer": "A",
+                "explain_zh": "日文「ふね」（fune）意思是「船」，對應聖路易號。",
+                "review_zh": "複習：ふね 是船的意思。",
+                "retest": {
+                  "question": "日文的「こころ」可以用來形容難民心中保持著什麼？",
+                  "options": [
+                    "A. 希望",
+                    "B. 憤怒",
+                    "C. 恐懼"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "こころ（kokoro）代表心，在艱難旅程中代表對未來的希望。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-7",
+          "topicIndex": 4,
+          "dayLabel": "第 7 回",
+          "topicName": "敘利亞內戰與阿勒坡（Syrian civil war, Aleppo）",
+          "emoji": "🧭",
+          "accent": "indigo",
+          "video": {
+            "videoId": "6FrWOhWS52Q",
+            "url": "https://www.youtube.com/watch?v=6FrWOhWS52Q",
+            "title": "Refugee book review by Alan Gratz",
+            "channel": "Thamara&Books"
+          },
+          "audit": {
+            "duration_mmss": "04:30",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這是一個年輕女孩在海邊介紹暢銷書《Refugee》的影片。書中講述了三個不同時代背景下，孩子們為求生存而成為難民的冒險故事。女孩分享了三個她熱愛這本書的原因，並強調珍惜現有生活的重要性。",
+            "key_english_words_heard": [
+              "refugee",
+              "bestseller",
+              "survive",
+              "adventure",
+              "story"
+            ],
+            "sample_lines_heard": [
+              "Hi everybody, it's Tamara!",
+              "Refugee was written by Alan Gratz.",
+              "This book talks about three kids who go on many adventures."
+            ],
+            "video_main_subject": "Book review of Refugee by Alan Gratz",
+            "matches_topic": false
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中介紹的第三位主角叫什麼名字？",
+            "funny_point_zh": "小女孩激動介紹書本時，手勢豐富得像在指揮交響樂！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrefjuˈdʒiː/",
+                "zh": "難民",
+                "example": "He is a refugee.",
+                "example_zh": "他是一位難民。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊界",
+                "example": "They crossed the border.",
+                "example_zh": "他們跨越了邊界。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑",
+                "example": "They tried to escape.",
+                "example_zh": "他們試圖逃跑。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Hope kept them going.",
+                "example_zh": "希望支撐著他們前進。"
+              },
+              {
+                "word": "journey",
+                "kk": "/ˈdʒɜːrni/",
+                "zh": "旅程",
+                "example": "Life is a journey.",
+                "example_zh": "生命是一段旅程。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "うみ",
+                "romaji": "umi",
+                "zh": "海洋",
+                "emoji": "🌊"
+              },
+              {
+                "kana": "ふね",
+                "romaji": "fune",
+                "zh": "船",
+                "emoji": "🚢"
+              },
+              {
+                "kana": "たび",
+                "romaji": "tabi",
+                "zh": "旅行",
+                "emoji": "🎒"
+              }
+            ],
+            "pattern": {
+              "en": "They had to cross the border.",
+              "zh": "他們不得不跨越邊界。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Tamara",
+                "en": "Did you read Refugee?",
+                "zh": "你有讀《Refugee》嗎？"
+              },
+              {
+                "speaker": "Student",
+                "en": "Yes, it is amazing.",
+                "zh": "有，這書超棒。"
+              },
+              {
+                "speaker": "Tamara",
+                "en": "Who is your favorite?",
+                "zh": "你最喜歡誰？"
+              },
+              {
+                "speaker": "Student",
+                "en": "I like Mahmoud best.",
+                "zh": "我最喜歡馬哈茂德。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "They crossed the border safely.",
+                "question_zh": "聽力測驗：根據語音，他們做了什麼？",
+                "options": [
+                  "A. 他們安全跨越了邊界。",
+                  "B. 他們迷失在森林裡。",
+                  "C. 他們搭乘了飛機離開。"
+                ],
+                "answer": "A",
+                "explain_zh": "listen_en 的意思是『他們安全跨越了邊界』。",
+                "review_zh": "複習單字 border（邊界）。",
+                "retest": {
+                  "listen_en": "He crossed the border yesterday.",
+                  "question_zh": "聽力測驗：根據語音，他做了什麼？",
+                  "options": [
+                    "A. 他昨天跨越了邊界。",
+                    "B. 他昨天買了一艘船。",
+                    "C. 他昨天到達了學校。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句子意思是『他昨天跨越了邊界』。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Hope kept them going.",
+                "question_zh": "聽力測驗：根據語音，是什麼支撐著他們？",
+                "options": [
+                  "A. 金錢",
+                  "B. 希望",
+                  "C. 食物"
+                ],
+                "answer": "B",
+                "explain_zh": "listen_en 的意思是『希望支撐著他們前進』。",
+                "review_zh": "複習單字 hope（希望）。",
+                "retest": {
+                  "listen_en": "Hope gave him strength.",
+                  "question_zh": "聽力測驗：根據語音，什麼給了他力量？",
+                  "options": [
+                    "A. 希望",
+                    "B. 恐懼",
+                    "C. 孤單"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句子意思是『希望給了他力量』。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "小說《Refugee》中，Mahmoud 是來自哪一個國家的男孩？",
+                "options": [
+                  "A. 德國",
+                  "B. 古巴",
+                  "C. 敘利亞"
+                ],
+                "answer": "C",
+                "explain_zh": "影片中提到 Mahmoud 是 2015 年的敘利亞男孩。",
+                "review_zh": "複習背景：Mahmoud 來自敘利亞內戰區。",
+                "retest": {
+                  "question": "小說《Refugee》中，Josef 是來自哪一個國家的男孩？",
+                  "options": [
+                    "A. 德國",
+                    "B. 古巴",
+                    "C. 美國"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Josef 是 1938 年納粹德國的猶太男孩。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "根據影片，主角們踏上旅程的主要原因是什麼？",
+                "options": [
+                  "A. 為了去觀光旅遊",
+                  "B. 為了逃離戰亂與迫害",
+                  "C. 為了參加學校運動會"
+                ],
+                "answer": "B",
+                "explain_zh": "他們是因為戰爭與困境而成為尋求庇護的難民。",
+                "review_zh": "複習單字 refugee（難民）與逃難原因。",
+                "retest": {
+                  "question": "下列哪一個詞最能描述書中角色們面臨的處境？",
+                  "options": [
+                    "A. 冒險與逃難",
+                    "B. 派對與慶祝",
+                    "C. 購物與逛街"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "他們在尋求安全之處的過程中經歷了冒險與危險。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "They tried to e______ from the dangerous country.",
+                "answer": "escape",
+                "explain_zh": "句意為『他們試圖從危險的國家逃跑』，字首為 e，填入 escape。",
+                "review_zh": "複習單字 escape（逃跑）。",
+                "retest": {
+                  "question": "He wanted to e______ the war zone.",
+                  "answer": "escape",
+                  "explain_zh": "句意為『他想要逃離戰區』，填入 escape。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文的「うみ」對應到影片中的哪個元素？",
+                "options": [
+                  "A. 海洋",
+                  "B. 船",
+                  "C. 旅行"
+                ],
+                "answer": "A",
+                "explain_zh": "うみ（umi）的中文意思是「海洋」。",
+                "review_zh": "複習日文單字「うみ」（海洋）與海景背景。",
+                "retest": {
+                  "question": "日文的「たび」中文意思是什麼？",
+                  "options": [
+                    "A. 海洋",
+                    "B. 船",
+                    "C. 旅行"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "たび（tabi）的中文意思是「旅行」。",
                   "type": "ja_mcq"
                 }
               }
@@ -5265,6 +6048,200 @@
             ]
           },
           "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-13",
+          "topicIndex": 8,
+          "dayLabel": "第 13 回・中高級英語",
+          "topicName": "科技與 AI 趨勢",
+          "emoji": "🚀",
+          "accent": "indigo",
+          "video": {
+            "videoId": "-T__YWoq45I",
+            "url": "https://www.youtube.com/watch?v=-T__YWoq45I",
+            "title": "Is AI the most important technology of the century?",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "05:20",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片探討人類歷史上最重要的世紀，聚焦於 21 世紀科技突飛猛進帶來的機遇與挑戰。人工智慧等新技術可能大幅改變人類生活，但也伴隨著生存風險與價值對齊的倫理難題。最終呼籲我們應謹慎面對未來，因為當今的決策將深遠影響人類的命運。",
+            "key_english_words_heard": [
+              "existential risk",
+              "century",
+              "artificial general intelligence",
+              "technology",
+              "humanity"
+            ],
+            "sample_lines_heard": [
+              "Our approach to existential risks cannot be one of trial-and-error.",
+              "What's the most important century in human history?",
+              "The twenty-first century has already proven to be a period of rapid technological growth."
+            ],
+            "video_main_subject": "Existential risks and the 21st century",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中提到，科學家粗估核子冬天與氣候變遷造成人類滅絕的機率大約是多少？",
+            "funny_point_zh": "影片用精緻的黏土動畫把幾千年的人類歷史、工業革命到 AI 發展串聯起來，視覺風格非常獨特又帶點神祕感。",
+            "vocab": [
+              {
+                "word": "existential risk",
+                "kk": "/ˌɛɡzɪˈstɛnʃəl rɪsk/",
+                "zh": "存在風險；生存危機",
+                "example": "Climate change poses a major existential risk to humanity.",
+                "example_zh": "氣候變遷對人類構成了重大的生存危機。"
+              },
+              {
+                "word": "codify",
+                "kk": "/ˈkɒdɪfaɪ/",
+                "zh": "成文法規；編纂；使系統化",
+                "example": "The treaty helped codify international trade rules.",
+                "example_zh": "該條約有助於將國際貿易規則系統化。"
+              },
+              {
+                "word": "unprecedented",
+                "kk": "/ʌnˈprɛsɪdɛntɪd/",
+                "zh": "前所未有的",
+                "example": "Technological growth has brought unprecedented changes.",
+                "example_zh": "科技的成長帶來了前所未有的改變。"
+              },
+              {
+                "word": "outpace",
+                "kk": "/aʊtˈpeɪs/",
+                "zh": "超越；跑得比…快",
+                "example": "AI development might outpace human regulation soon.",
+                "example_zh": "人工智慧的發展可能很快就會超越人類的監管。"
+              },
+              {
+                "word": "hegemonic",
+                "kk": "/ˌhɛdʒɪˈmɒnɪk/",
+                "zh": "霸權的；支配的",
+                "example": "The company gained hegemonic control over the market.",
+                "example_zh": "該公司取得了對市場的霸權控制。"
+              },
+              {
+                "word": "moot",
+                "kk": "/muːt/",
+                "zh": "無實質意義的；存疑的",
+                "example": "That question is now moot due to new evidence.",
+                "example_zh": "由於有了新證據，那個問題現在已經沒有實質意義了。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "Our approach to ___ cannot be one of ___.",
+                "zh": "我們對於……的方法不能是……的方式。",
+                "explain": "這句引用自尼克·博斯特倫的名言，非常適合用在嚴肅的簡報中，強調某個重大議題不能採取隨便或試錯的態度。",
+                "example_en": "Our approach to cybersecurity cannot be one of trial and error.",
+                "example_zh": "我們對於網路安全的方法不能是試錯的方式。"
+              },
+              {
+                "pattern": "It's possible that ___ could see the rise of ___.",
+                "zh": "很有可能……會見證……的興起。",
+                "explain": "用來在談論未來趨勢或科技發展時，表達對某個時代變化的預測與假設。",
+                "example_en": "It's possible that this century could see the rise of quantum computing.",
+                "example_zh": "很有可能這個世紀會見證量子計算的興起。"
+              }
+            ],
+            "pattern": {
+              "en": "It is imperative that ___ align with ___.",
+              "zh": "……與……保持一致是至關重要的。"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Our approach to existential risks cannot be one of trial and error.",
+                "question_zh": "根據影片一開始的引言，我們面對生存風險時不能採取什麼態度？",
+                "options": [
+                  "A. 試錯與盲目嘗試",
+                  "B. 過度謹慎與遲疑",
+                  "C. 依靠人工智慧來決定"
+                ],
+                "answer": "A",
+                "explain_zh": "影片開頭引述尼克·博斯特倫的話：「Our approach to existential risks cannot be one of trial-and-error.」意即我們不能用試錯的方式來處理生存風險。",
+                "review_zh": "這句話提醒我們面對重大風險時沒有試錯的空間。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Our approach to existential risks cannot be one of trial and error.",
+                  "question_zh": "演說中強調我們面對生存危機時，絕不能採取哪種方式？",
+                  "options": [
+                    "A. 試錯的方法",
+                    "B. 緩慢的步調",
+                    "C. 集體討論"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "原句明確指出不能是 trial-and-error（試錯）的方式。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What does the term 'AGI' stand for in the context of artificial intelligence?",
+                "options": [
+                  "A. Advanced General Information",
+                  "B. Artificial General Intelligence",
+                  "C. Automated Growth Integration"
+                ],
+                "answer": "B",
+                "explain_zh": "在人工智慧領域中，AGI 指的是 Artificial General Intelligence（人工通用智慧）。",
+                "review_zh": "AGI 代表能夠執行多種任務並快速超越人類的通用人工智慧。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "In AI discussions, what does AGI refer to?",
+                  "options": [
+                    "A. Artificial General Intelligence",
+                    "B. Automated Global Industry",
+                    "C. Advanced Graphic Interface"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "AGI 全名為 Artificial General Intelligence。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "According to the video, what major risk did the invention of the atomic bomb mark?",
+                "options": [
+                  "A. A major rise in existential risk",
+                  "B. The end of global commerce",
+                  "C. A permanent limit on economic growth"
+                ],
+                "answer": "A",
+                "explain_zh": "影片提到原子彈的發明標誌著存在風險（existential risk）的重大上升。",
+                "review_zh": "原子彈的發明大幅拉高了人類面臨的生存風險。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What did the creation of the atomic bomb significantly increase?",
+                  "options": [
+                    "A. Existential risk",
+                    "B. Industrial efficiency",
+                    "C. Global communication"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "原子彈的發明讓人類面臨的 existential risk（存在風險）顯著提升。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "科技的發展速度有可能超越人類的監管。（提示：o___）",
+                "answer": "outpace",
+                "explain_zh": "「超越」的英文動詞是 outpace，常用於描述某事物的發展速度快過另一方。",
+                "review_zh": "outpace 用來形容速度或發展超越對手或現狀。",
+                "retest": {
+                  "type": "fill",
+                  "question": "人工智慧的發展可能會超越人類的預期。（提示：o___）",
+                  "answer": "outpace",
+                  "explain_zh": "outpace 意指在速度上領先或超越。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
