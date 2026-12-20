@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 51,
-  "dateLabel": "2026-12-19",
+  "dateLabel": "2026-12-20",
   "tracks": [
     {
       "id": "a2-junior",
@@ -6242,6 +6242,148 @@
             ]
           },
           "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-14",
+          "topicIndex": 9,
+          "dayLabel": "第 14 回・極簡零基礎日語",
+          "topicName": "用日語自我介紹",
+          "emoji": "😊",
+          "accent": "amber",
+          "video": {
+            "videoId": "OlZx_o60qAs",
+            "url": "https://www.youtube.com/watch?v=OlZx_o60qAs",
+            "title": "Japanese Podcast for beginners / Ep1 Self-introduction (Genki 1 level)",
+            "channel": "Japanese with Shun"
+          },
+          "audit": {
+            "duration_mmss": "05:08",
+            "cefr_level": "A1",
+            "speech_speed": "slow",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "這是一集專為日語初學者設計的Podcast節目，主持人Shun進行了詳細的自我介紹。他在節目中分享了自己的名字、國籍、年齡、喜愛的食物與飲料，以及他的興趣和職業。最後，主持人鼓勵聽眾練習用日語進行自我介紹，並期待在下一集中相見。",
+            "key_english_words_heard": [
+              "Japanese podcast",
+              "self introduction",
+              "beginners"
+            ],
+            "sample_lines_heard": [
+              "Shun to nihongo podcast ichi.",
+              "Hajimemashite, konnichiwa.",
+              "Watashi no namae wa Shun desu."
+            ],
+            "video_main_subject": "self-introduction in Japanese",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽自我介紹裡主角最喜歡的食物是什麼？",
+            "funny_point_zh": "學會用日語說自己的名字和興趣，出國或交朋友馬上派上用場！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "しゅん",
+                "romaji": "shu-n",
+                "zh": "舜（名字）",
+                "emoji": "🧑"
+              },
+              {
+                "kana": "ラーメン",
+                "romaji": "ra-men",
+                "zh": "拉麵",
+                "emoji": "🍜"
+              },
+              {
+                "kana": "コーヒー",
+                "romaji": "ko-hi-",
+                "zh": "咖啡",
+                "emoji": "☕"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "はじめまして、こんにちは。",
+                "romaji": "hajimemashite konnichiwa",
+                "zh": "初次見面，你好。（適用於第一次見到日本朋友時）"
+              },
+              {
+                "kana": "どうぞよろしくおねがいします。",
+                "romaji": "douzo yoroshiku onegaishimasu",
+                "zh": "請多指教。（自我介紹結尾的必備禮貌用語）"
+              }
+            ],
+            "ja_tip": "日語自我介紹時，先說「はじめまして」打招呼，再說「～です」就是「我是……」，超級簡單好記！",
+            "ja_kana": [
+              {
+                "char": "し",
+                "romaji": "shi",
+                "from_word": "しゅん",
+                "mnemonic": "像是一根釣魚竿（fish hook）的形狀。"
+              },
+              {
+                "char": "か",
+                "romaji": "ka",
+                "from_word": "こんにちは",
+                "mnemonic": "想像是一把剪刀（cut）在剪東西的形狀。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "影片中主角自我介紹時，說自己喜歡的食物是什麼？",
+                "options": [
+                  "A. 壽司與拉麵",
+                  "B. 漢堡與薯條",
+                  "C. 水果與沙拉"
+                ],
+                "answer": "A",
+                "explain_zh": "影片中主角提到自己最喜歡的食物是拉麵和壽司（ラーメンと寿司）。",
+                "review_zh": "學習自我介紹時，常會順便分享自己喜歡的食物（好きな食べ物）。",
+                "retest": {
+                  "question": "影片中主角提到自己喜歡的飲料是什麼？",
+                  "options": [
+                    "A. 紅茶",
+                    "B. 咖啡",
+                    "C. 果汁"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "主角在影片中提到自己喜歡的飲料是咖啡（コーヒー）。",
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日語自我介紹結尾時，最常用的禮貌客套句是哪一句？",
+                "options": [
+                  "A. はじめまして",
+                  "B. どうぞよろしくおねがいします",
+                  "C. こんにちは"
+                ],
+                "answer": "B",
+                "explain_zh": "「どうぞよろしくおねがいします」意思是「請多指教」，是自我介紹結尾的標準用語。",
+                "review_zh": "記得自我介紹完一定要加上「請多指教」才夠禮貌喔！",
+                "retest": {
+                  "question": "日語見面時的「初次見面」應該說哪一句？",
+                  "options": [
+                    "A. はじめまして",
+                    "B. さようなら",
+                    "C. ありがとう"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「はじめまして」就是中文的「初次見面」。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
