@@ -6384,6 +6384,353 @@
             ]
           },
           "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-15",
+          "topicIndex": 7,
+          "dayLabel": "第 15 回・中高級英語",
+          "topicName": "求職面試英語",
+          "emoji": "✨",
+          "accent": "indigo",
+          "video": {
+            "videoId": "KN2jyw6D1ak",
+            "url": "https://www.youtube.com/watch?v=KN2jyw6D1ak",
+            "title": "How to prepare for an interview - 01 - English at Work has the answers",
+            "channel": "BBC Learning English"
+          },
+          "audit": {
+            "duration_mmss": "04:32",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "本影片透過動畫短劇介紹求職面試時的英文用語與技巧。主角安娜去一家快速成長的公司面試，展現了自信與給予適當範例的重要性。同時也穿插了搞笑情節，例如經理不小心把茶水灑在履歷上。",
+            "key_english_words_heard": [
+              "interview",
+              "sales executive",
+              "CV",
+              "qualifications",
+              "team working",
+              "timekeeping"
+            ],
+            "sample_lines_heard": [
+              "This is Anna, on a bus going to an interview for a job as a sales executive at Tip Top Trading.",
+              "A good example that comes to mind...",
+              "I'm particularly proud of..."
+            ],
+            "video_main_subject": "English language for job interviews",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：面試官 Paul 提到 Anna 的什麼能力給他留下深刻印象？",
+            "funny_point_zh": "面試中途同事 Denise 兩度進來送茶跟餅乾，甚至還不小心把茶灑在 Anna 的履歷上，十分搞笑！",
+            "vocab": [
+              {
+                "word": "executive",
+                "kk": "/ɪɡˈzɛkjʊtɪv/",
+                "zh": "主管、經理級人員",
+                "example": "She works as a sales executive at a tech company.",
+                "example_zh": "她在一家科技公司擔任業務主管。"
+              },
+              {
+                "word": "qualification",
+                "kk": "/ˌkwɒlɪfɪˈkeɪʃən/",
+                "zh": "資格、學經歷",
+                "example": "His strong qualifications impressed the hiring manager.",
+                "example_zh": "他強大的資歷讓招募經理留下深刻印象。"
+              },
+              {
+                "word": "punctuality",
+                "kk": "/ˌpʌŋktʃuˈælɪti/",
+                "zh": "守時",
+                "example": "Punctuality is essential for all team members.",
+                "example_zh": "守時對所有團隊成員來說都是基本的。"
+              },
+              {
+                "word": "campaign",
+                "kk": "/kæmˈpeɪn/",
+                "zh": "活動、宣傳活動",
+                "example": "The marketing campaign boosted our online sales.",
+                "example_zh": "行銷活動提升了我們的線上銷售額。"
+              },
+              {
+                "word": "budget",
+                "kk": "/ˈbʌdʒɪt/",
+                "zh": "預算",
+                "example": "We need to manage the project within a tight budget.",
+                "example_zh": "我們需要在緊湊的預算內管理這個專案。"
+              },
+              {
+                "word": "nervous",
+                "kk": "/ˈnɜːvəs/",
+                "zh": "緊張的",
+                "example": "It is completely normal to feel nervous before a job interview.",
+                "example_zh": "面試前感到緊張是完全正常的。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "A good example that comes to mind is ___",
+                "zh": "我腦中浮現的一個好例子是……",
+                "explain": "在面試中被要求舉例時，可用這句型引導回答，展現條理與自信。",
+                "example_en": "A good example that comes to mind is when I led a student project.",
+                "example_zh": "我腦中浮現的一個好例子是我帶領學生專案的時候。"
+              },
+              {
+                "pattern": "I'm particularly proud of ___",
+                "zh": "我特別引以為傲的是……",
+                "explain": "這句型能適度展現個人成就，語氣積極卻不會顯得過度自滿。",
+                "example_en": "I'm particularly proud of improving the sales by twenty percent.",
+                "example_zh": "我特別引以為傲的是將業績提升了百分之二十。"
+              }
+            ],
+            "pattern": {
+              "en": "I'm particularly proud of ___",
+              "zh": "我特別引以為傲的是……"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Timekeeping is important to me.",
+                "question_zh": "聽力測驗：求職者 Anna 強調了哪一個個人特質？",
+                "options": [
+                  "A. 守時與時間管理重要性",
+                  "B. 團隊合作的領導能力",
+                  "C. 危機處理與應變能力"
+                ],
+                "answer": "A",
+                "explain_zh": "Anna 在面試中提到 \"Timekeeping is important to me.\"，強調守時與時間管理的重要性。",
+                "review_zh": "複習：面試時表達守時觀念常用 timekeeping 或 punctuality。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Punctuality is important to me.",
+                  "question_zh": "聽力測驗：面試中提到的另一個同義概念是什麼？",
+                  "options": [
+                    "A. 守時與準時",
+                    "B. 創意與彈性",
+                    "C. 成本與預算"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Punctuality 意指守時，與 timekeeping 意思相近。",
+                  "review_zh": "複習：punctuality 是商務英文中常使用的守時單字。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "面試時如果要引導回答並舉例，下列哪一個片語最道地？",
+                "options": [
+                  "A. A good example that comes to mind",
+                  "B. What I want to say is bad",
+                  "C. I don't have any experience"
+                ],
+                "answer": "A",
+                "explain_zh": "\"A good example that comes to mind\" 是面試中爭取思考時間並切入舉例的實用句型。",
+                "review_zh": "複習：用 A good example that comes to mind... 來自然地帶出你的實例。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "當你想展現自信而不傲慢地表達成就時，可用哪個句型？",
+                  "options": [
+                    "A. I'm the best person ever",
+                    "B. I'm particularly proud of...",
+                    "C. Everyone else is terrible"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "\"I'm particularly proud of...\" 能展現個人正面成就但又不會過度自誇。",
+                  "review_zh": "複習：表達成就時可用 I'm particularly proud of...",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "片語 \"sales executive\" 在影片中指的是什麼職位？",
+                "options": [
+                  "A. 業務主管",
+                  "B. 會計經理",
+                  "C. 顧客客服"
+                ],
+                "answer": "A",
+                "explain_zh": "Sales executive 意指「業務主管」，正是 Anna 此次前往面試的職缺。",
+                "review_zh": "複習：executive 通常指公司裡的主管或高階管理人員。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "影片中面試官 Paul 提到 Anna 的什麼資料不小心被茶弄濕了？",
+                  "options": [
+                    "A. 履歷 (CV)",
+                    "B. 學位證書",
+                    "C. 身分證件"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Paul 不小心把茶灑在 Anna 的 CV（履歷）上。",
+                  "review_zh": "複習：CV 即 Curriculum Vitae，也就是履歷。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "fill",
+                "question": "請填入適當單字：P__________ is very important for all employees in our company.",
+                "answer": "Punctuality",
+                "explain_zh": "句意為「守時對我們公司的所有員工來說非常重要。」，首字母大寫 P 開頭的名詞為 Punctuality。",
+                "review_zh": "複習：punctuality 是表示「守時、準時」的名詞。",
+                "retest": {
+                  "type": "fill",
+                  "question": "請填入適當單字：Time_______ is very important when managing a busy project.",
+                  "answer": "keeping",
+                  "explain_zh": "句意為「在管理繁忙的專案時，時間掌控非常重要。」，搭配字為 timekeeping。",
+                  "review_zh": "複習：timekeeping 意指時間掌控與守時。",
+                  "retest": null
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-16",
+          "topicIndex": 10,
+          "dayLabel": "第 16 回・極簡零基礎日語",
+          "topicName": "時間與日期",
+          "emoji": "⏰",
+          "accent": "amber",
+          "video": {
+            "videoId": "R-fls0ZASe4",
+            "url": "https://www.youtube.com/watch?v=R-fls0ZASe4",
+            "title": "Learning How to Count Days in Japanese! #japanese #japaneselearning #japaneselanguage",
+            "channel": "Luke in the Making"
+          },
+          "audit": {
+            "duration_mmss": "02:08",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這部影片記錄了一位年輕人在車內練習用日文數日子的過程。他解釋了日文中數日子的規則與挑戰，並透過計時器實際示範了從初一到二十的念法。最後，他分享了自己使用Anki學習卡片的進度與心得。",
+            "key_english_words_heard": [
+              "counting days",
+              "Japanese",
+              "timer",
+              "Anki deck",
+              "flashcards"
+            ],
+            "sample_lines_heard": [
+              "Okay, so I promised a video in exactly a week from my last one.",
+              "Counting days says its own thing, and I knew it was going to take me a little while.",
+              "I'm going to work on getting up to 31."
+            ],
+            "video_main_subject": "counting days in Japanese",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡是怎麼唸「1號」的？",
+            "funny_point_zh": "學會日文數日期，去日本飯店 Check-in 報日子超實用！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "ついたち",
+                "romaji": "tsu-i-ta-chi",
+                "zh": "1號",
+                "emoji": "1️⃣"
+              },
+              {
+                "kana": "ふつか",
+                "romaji": "fu-tsu-ka",
+                "zh": "2號",
+                "emoji": "2️⃣"
+              },
+              {
+                "kana": "みっか",
+                "romaji": "mi-kka",
+                "zh": "3號",
+                "emoji": "3️⃣"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "ついたちです",
+                "romaji": "tsu-i-ta-chi de-su",
+                "zh": "是 1 號。（用來確認日期）"
+              },
+              {
+                "kana": "なんにちですか",
+                "romaji": "na-n-ni-chi de-su-ka",
+                "zh": "請問幾號？（櫃檯或問朋友時好用）"
+              }
+            ],
+            "ja_tip": "日文數日期（1到10號）有獨特的唸法，跟平常的數字（1、2、3）很不一樣，先死背前幾天最重要！",
+            "ja_kana": [
+              {
+                "char": "つ",
+                "romaji": "tsu",
+                "from_word": "ついたち",
+                "mnemonic": "形狀像一個大鉤子，就像「勾」住 1 號。"
+              },
+              {
+                "char": "ふ",
+                "romaji": "fu",
+                "from_word": "ふつか",
+                "mnemonic": "長得像 H 缺了一角，唸作 fu。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "日文的「1號」要怎麼唸？",
+                "options": [
+                  "A. いちにつち",
+                  "B. ついたち",
+                  "C. ふつか"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中 1 號唸作 ついたち（tsu-i-ta-chi）。",
+                "review_zh": "1 號是獨特的「ついたち」，要特別記住喔！",
+                "retest": {
+                  "question": "日文的「2號」要怎麼唸？",
+                  "options": [
+                    "A. ふつか",
+                    "B. みっか",
+                    "C. ついたち"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "2 號唸作 ふつか（fu-tsu-ka）。",
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文的「3號」要怎麼唸？",
+                "options": [
+                  "A. よっか",
+                  "B. みっか",
+                  "C. ふつか"
+                ],
+                "answer": "B",
+                "explain_zh": "3 號唸作 みっか（mi-kka）。",
+                "review_zh": "3 號是「みっか」，促音要唸得短促有力！",
+                "retest": {
+                  "question": "日文的「1號」要怎麼唸？",
+                  "options": [
+                    "A. みっか",
+                    "B. ふつか",
+                    "C. ついたち"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "1 號唸作 ついたち（tsu-i-ta-chi）。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
