@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from google import genai
@@ -67,6 +68,19 @@ def verify_youtube_oembed(url: str):
             return {"videoId": vid, "url": clean_url, "title": title, "channel": channel}
     except Exception:
         return None
+
+
+def video_still_available(vid: str) -> bool:
+    """影片是否還能在網頁裡播放：oEmbed 回 401/403/404 代表被下架、設成私人或禁止嵌入；網路錯誤當成還在（不誤判）"""
+    url = "https://www.youtube.com/oembed?url=" + urllib.parse.quote(f"https://www.youtube.com/watch?v={vid}", safe="") + "&format=json"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10):
+            return True
+    except urllib.error.HTTPError as e:
+        return e.code not in (401, 403, 404)
+    except Exception:
+        return True
 
 
 def parse_json_response(text: str):
@@ -533,9 +547,15 @@ def main():
         prev_track = existing_tracks.get(tid, {})
         prev_lessons = list(prev_track.get("lessons", []))
         prev_pool = list(prev_track.get("autoPool", []))
+        # 影片被下架的課標成 retired（不刪，課號才不會重複）；網頁不再拿它，補課也不把它算成存貨
+        for l_ in prev_lessons + prev_pool:
+            vid_ = (l_.get("video") or {}).get("videoId")
+            if vid_ and not l_.get("retired") and not video_still_available(vid_):
+                l_["retired"] = True
+                print(f"[{tid}] video gone, retiring {l_.get('id')} ({vid_})")
 
         if event_name == "schedule":
-            unused = [l for l in prev_pool if l.get("id") not in (used_ids or set())]
+            unused = [l for l in prev_pool if l.get("id") not in (used_ids or set()) and not l.get("retired")]
             # 存貨不足時一次補到「未解鎖 ≥ daily_min_unused_pool」，每次最多 daily_max_new_per_track 課
             clones = CLONES_PENDING.get(tid, 0)
             shortfall = max(0, int(cfg.get("daily_min_unused_pool", 2)) + clones - len(unused))

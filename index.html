@@ -769,6 +769,12 @@
             const all = [...(t.lessons || []), ...(t.autoPool || [])];
             TRACK_TOPIC_STATS[t.id] = { count: all.length, used: new Set(all.map(l => l && l.topicName).filter(Boolean)) };
           });
+          // 影片被 YouTube 下架的課（每日補課檢查後標成 retired）：不再從存貨拿出來
+          RETIRED_LESSON_IDS = new Set();
+          data.tracks.forEach(t => {
+            [...(t.lessons || []), ...(t.autoPool || [])].forEach(l => { if (l && l.retired) RETIRED_LESSON_IDS.add(l.id); });
+            if (Array.isArray(t.autoPool)) t.autoPool = t.autoPool.filter(l => l && !l.retired);
+          });
           loadTopicConfig();
         } else if (data && Array.isArray(data.lessons) && data.lessons.length > 0) {
           TRACKS = [{ id: "default", name: "預設英語課程", badge: "A2", lessons: data.lessons }];
@@ -796,6 +802,7 @@
             if (kept.length > 0) t.lessons = kept;
           }
         });
+        dropRetiredLessons();
         upgradeClonesWithPool();
         repairMisgradedAnswers();
         ACTIVE_ISO_WEEK = Number(data.isoWeek) || 50;
@@ -1212,6 +1219,30 @@
       return changed;
     }
 
+    // 影片已下架、孩子還沒開始做的課 → 從清單拿掉（之後由存貨補上）；已經作答過的保留，紀錄不受影響
+    function dropRetiredLessons() {
+      if (!RETIRED_LESSON_IDS.size) return false;
+      let changed = false;
+      const started = l => Object.keys(toAnswerMap(state.quizAnswers[l.id])).length > 0 || (state.bestScores[l.id] || 0) > 0;
+      TRACKS.forEach(t => {
+        if (!Array.isArray(t.lessons)) return;
+        const drop = t.lessons.filter(l => l && RETIRED_LESSON_IDS.has(l.id) && !started(l));
+        if (!drop.length) return;
+        const ids = new Set(drop.map(l => l.id));
+        t.lessons = t.lessons.filter(l => !ids.has(l.id));
+        const raw = state.generatedLessonsByTrack[t.id];
+        state.generatedLessonsByTrack[t.id] = (Array.isArray(raw) ? raw : (raw && typeof raw === "object" ? Object.values(raw) : [])).filter(l => l && !ids.has(l.id));
+        ids.forEach(id => { state.removedLessonIds[id] = true; });
+        Object.keys(state.generatedNextFor || {}).forEach(k => {
+          if (ids.has(state.generatedNextFor[k])) delete state.generatedNextFor[k];
+        });
+        if (ids.has(state.activeLessonId)) state.activeLessonId = t.lessons[0] ? t.lessons[0].id : "";
+        changed = true;
+      });
+      if (changed) saveState();
+      return changed;
+    }
+
     function isCloneLesson(l) {
       return !!(l && /-auto-r\d+$/.test(l.id));
     }
@@ -1240,6 +1271,7 @@
           if (kept.length > 0) t.lessons = kept;
         }
       });
+      dropRetiredLessons();
       upgradeClonesWithPool();
       repairMisgradedAnswers();
       const curTrack = TRACKS.find(t => t.id === ACTIVE_TRACK_ID) || TRACKS[0];
@@ -3092,6 +3124,7 @@
 
     // ===== 各班主題表（資料來自 config.json，與自動補課用的是同一份清單）=====
     let TRACK_TOPIC_STATS = {};
+    let RETIRED_LESSON_IDS = new Set();
     let TOPIC_CONFIG = null;
     let ROADMAP_TRACK_ID = null;
 

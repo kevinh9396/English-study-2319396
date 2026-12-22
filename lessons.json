@@ -1305,7 +1305,8 @@
                 }
               }
             ]
-          }
+          },
+          "retired": true
         },
         {
           "id": "a2-junior-gen-6",
@@ -1564,7 +1565,8 @@
                 }
               }
             ]
-          }
+          },
+          "retired": true
         },
         {
           "id": "a2-junior-gen-7",
@@ -2085,7 +2087,8 @@
                 }
               }
             ]
-          }
+          },
+          "retired": true
         },
         {
           "id": "a2-junior-gen-9",
