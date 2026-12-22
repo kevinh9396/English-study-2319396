@@ -1115,6 +1115,14 @@
       if (c.pattern.en == null) c.pattern.en = "";
       if (c.pattern.zh == null) c.pattern.zh = "";
       ["watch_task_zh", "funny_point_zh"].forEach(k => { if (c[k] == null) c[k] = ""; });
+      // 出題程式存的是 ja_kana（char）與 ja_tip；畫面讀 kana_spotlight（kana）與 ja_tip_zh
+      if (!Array.isArray(c.kana_spotlight)) c.kana_spotlight = (c.kana_spotlight && typeof c.kana_spotlight === "object") ? Object.values(c.kana_spotlight) : [];
+      if (!c.kana_spotlight.length && c.ja_kana.length) {
+        c.kana_spotlight = c.ja_kana.filter(k => k && typeof k === "object").map(k => ({
+          kana: k.char || k.kana || "", romaji: k.romaji || "", from_word: k.from_word || "", mnemonic: k.mnemonic || ""
+        }));
+      }
+      if (!c.ja_tip_zh && typeof c.ja_tip === "string") c.ja_tip_zh = c.ja_tip;
       c.quiz.forEach(q => {
         if (q && !Array.isArray(q.options) && q.options && typeof q.options === "object") q.options = Object.values(q.options);
         if (q && q.retest && !Array.isArray(q.retest.options) && q.retest.options && typeof q.retest.options === "object") q.retest.options = Object.values(q.retest.options);
@@ -3104,9 +3112,11 @@
       if (cfg.en_profile) {
         const sub = nextNum % 2 === 1 ? "en" : "ja";
         const en = cfg.en_topics || fallback, ja = cfg.ja_topics || fallback;
+        const jaStart = Number(cfg.ja_topic_start_at) || 0;
+        const jaIdx = ja.length ? ((Math.floor((nextNum - jaStart) / 2) % ja.length) + ja.length) % ja.length : -1;
         return [
           { title: "英文課（單數回）", topics: en, nextIdx: sub === "en" && en.length ? Math.floor(nextNum / 2) % en.length : -1 },
-          { title: "日文課（雙數回）", topics: ja, nextIdx: sub === "ja" && ja.length ? Math.floor(nextNum / 2) % ja.length : -1 }
+          { title: "日文課（雙數回）", topics: ja, nextIdx: sub === "ja" ? jaIdx : -1 }
         ];
       }
       const topics = cfg.topics || fallback;

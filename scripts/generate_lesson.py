@@ -107,8 +107,9 @@ def search_candidates(client, topic_name: str, track: dict, queries_override=Non
         channels = chmap[topic_name] if topic_name in chmap else track.get("en_channels", ["TED-Ed", "BBC Learning English"])
         fallback = f"{topic_name} English lesson TED-Ed"
     elif sub == "ja":
-        want = (f"very slow Japanese lessons for absolute beginners (2-4 minutes) about '{topic_name}', "
-                f"taught in English")
+        want = (f"very slow Japanese lessons for absolute beginners (2-5 minutes) about '{topic_name}', "
+                f"taught in English (for kana topics: videos that teach how to read and write those exact "
+                f"hiragana/katakana characters, e.g. 'learn hiragana ka ki ku ke ko')")
         channels = (track.get("ja_topic_channels", {}) or {}).get(topic_name) or track.get("ja_channels", [])
         fallback = f"{topic_name} Japanese for beginners slow"
     elif track.get("search_want"):
@@ -324,6 +325,11 @@ JSON 必須包含：
 
 
 def generate_kevin_ja_course(client, video: dict, topic_name: str, track: dict):
+    if "假名" in topic_name or "濁音" in topic_name or "長音" in topic_name:
+        kana_rule = (f"這是五十音課：ja_kana 要涵蓋主題「{topic_name}」裡的每一個假名（通常 5 個，最多 8 個），"
+                     "japanese 的單字盡量只用這一課與前面學過的假名。")
+    else:
+        kana_rule = "這是生活主題課：ja_kana 挑 3 個本課單字裡的假名，順便複習五十音。"
     prompt = f"""
 你是一位專教台灣成人的日語老師。請根據這支影片與主題「{topic_name}」，只回傳合法 JSON。
 學習者：{track.get("ja_profile", "極簡零基礎日語")}
@@ -333,14 +339,20 @@ JSON 必須包含：
 - watch_task_zh: 一句「注意聽」問題
 - funny_point_zh: 一句學了馬上能用的亮點
 - vocab: []（空陣列）
-- japanese: 3 個 2–3 個平假名的超基本詞（盡量取自影片），每項含 kana, romaji（用 - 分音節）, zh, emoji
-- ja_phrases: 2 句極短萬用句，每項含 kana, romaji, zh（附使用情境）
-- ja_tip: 一句白話文法或使用提醒（字串）
-- ja_kana: 2 個五十音圖形記憶，每項含 char, romaji, from_word, mnemonic（中文聯想口訣）
+- japanese: 3 個 2–3 個假名的超基本詞（盡量取自影片），每項含 kana, romaji（用 - 分音節）, zh, emoji
+- ja_phrases: 1 句極短萬用句（不超過 6 個假名），每項含 kana, romaji, zh（附使用情境）
+- ja_tip: 一句白話提醒（字串，例如字形容易搞混的地方）
+- ja_kana: 五十音記憶卡，每項含 char, romaji, from_word（用這個假名的簡單單字，附中文）, mnemonic（中文圖形聯想口訣）
 - grammar_notes: []（空陣列）
 - pattern: {{"en": "", "zh": ""}}
 - dialogue: []（空陣列）
-- quiz: 2 題 type="ja_mcq"，每題含 question, options（A./B./C. 中文選項）, answer, explain_zh, review_zh, retest；{RETEST_RULE}
+- quiz: 3 題 type="ja_mcq"，每題含 question, options（A./B./C.）, answer（只寫字母 A/B/C）, explain_zh, review_zh, retest；{RETEST_RULE}
+
+難度規則（一定要遵守）：
+- 不可出現任何漢字。單字、短句、題目裡的日文一律用平假名；只有片假名課或外來語才用片假名。
+- 不教文法、不用敬語長句，只教看得懂、唸得出來的假名與單字。
+- {kana_rule}
+- 測驗以「看假名選讀音」「聽讀音選假名」「這個單字是什麼意思」為主，選項不可含漢字。
 """
     resp = gemini_call(client, 
         model=MODEL_NAME,
@@ -354,6 +366,15 @@ JSON 必須包含：
     course["pattern"] = {"en": "", "zh": ""}
     assert len(course.get("japanese", [])) >= 2, "japanese must have >= 2 items"
     assert len(course.get("quiz", [])) >= 1, "quiz required"
+    assert len(course.get("ja_kana", [])) >= 2, "ja_kana must have >= 2 items"
+    # 網頁讀的欄位名稱是 kana_spotlight（kana）與 ja_tip_zh，兩種都存，舊網頁也看得到
+    course["kana_spotlight"] = [
+        {"kana": k.get("char") or k.get("kana", ""), "romaji": k.get("romaji", ""),
+         "from_word": k.get("from_word", ""), "mnemonic": k.get("mnemonic", "")}
+        for k in course.get("ja_kana", []) if isinstance(k, dict)
+    ]
+    if course.get("ja_tip") and not course.get("ja_tip_zh"):
+        course["ja_tip_zh"] = course["ja_tip"]
     return course
 
 
@@ -536,7 +557,9 @@ def main():
                 sub = "en" if next_num % 2 == 1 else "ja"
                 gen_track["_kevin_sub"] = sub
                 topics = track.get(f"{sub}_topics") or topics_12
-                t_idx = (next_num // 2) % len(topics)
+                # ja_topic_start_at：日語主題清單從第幾回開始從第 1 個主題輪（英語不受影響）
+                start = int(track.get("ja_topic_start_at", 0)) if sub == "ja" else 0
+                t_idx = ((next_num - start) // 2) % len(topics)
                 t_name = topics[t_idx]
             else:
                 sub = None
