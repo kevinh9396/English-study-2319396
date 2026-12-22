@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 52,
-  "dateLabel": "2026-12-21",
+  "dateLabel": "2026-12-22",
   "tracks": [
     {
       "id": "a2-junior",
@@ -2082,6 +2082,269 @@
                   "answer": "A",
                   "explain_zh": "“そら”（sora）意思是「天空」。",
                   "type": "ja_mcq"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-junior-gen-9",
+          "topicIndex": 10,
+          "dayLabel": "第 9 回",
+          "topicName": "數字時間與日常作息",
+          "emoji": "⏰",
+          "accent": "emerald",
+          "video": {
+            "videoId": "tilYI-6Ji8s",
+            "url": "https://www.youtube.com/watch?v=tilYI-6Ji8s",
+            "title": "Tom's Morning Was a TOTAL DISASTER... Anna Had Everything Ready! 😱 | English Story (A2)",
+            "channel": "HM Slow English"
+          },
+          "audit": {
+            "duration_mmss": "07:15",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "本影片透過可愛的動畫故事，對比了熬夜打遊戲的湯姆與作息正常的安娜，在早晨起床、刷牙與吃早餐時截然不同的狀況。透過生動的情境與對話，引導觀眾學習如何用英文詢問與表達時間和日常作息。最後湯姆學乖了，和家人一起享受早晨運動與健康的飲食，強調健康作息的重要性。",
+            "key_english_words_heard": [
+              "sleepy",
+              "potato chips",
+              "video game",
+              "coloring pages",
+              "toothbrush",
+              "toothpaste",
+              "breakfast",
+              "daily schedule",
+              "morning exercise",
+              "superhero"
+            ],
+            "sample_lines_heard": [
+              "I feel a little bit sleepy now.",
+              "Tom, it is already 9:00 o'clock at night.",
+              "Brushing my teeth every night keeps my smile bright."
+            ],
+            "video_main_subject": "Daily routines and telling time",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡 Tom 幾點鐘起床？",
+            "funny_point_zh": "Tom 太想睡覺，竟然拿牙膏當成髮刷！",
+            "vocab": [
+              {
+                "word": "sleepy",
+                "kk": "/ˈsliːpi/",
+                "zh": "想睡的",
+                "example": "Tom feels very sleepy.",
+                "example_zh": "湯姆覺得很想睡。"
+              },
+              {
+                "word": "crunchy",
+                "kk": "/ˈkrʌntʃi/",
+                "zh": "酥脆的",
+                "example": "Chips are nice and crunchy.",
+                "example_zh": "洋芋片又香又脆。"
+              },
+              {
+                "word": "brush",
+                "kk": "/brʌʃ/",
+                "zh": "刷；梳",
+                "example": "Anna brushes her teeth.",
+                "example_zh": "安娜刷牙。"
+              },
+              {
+                "word": "breakfast",
+                "kk": "/ˈbrɛkfəst/",
+                "zh": "早餐",
+                "example": "We eat a big breakfast.",
+                "example_zh": "我們吃豐盛的早餐。"
+              },
+              {
+                "word": "schedule",
+                "kk": "/ˈskɛdʒuːl/",
+                "zh": "行程表",
+                "example": "Follow the daily schedule.",
+                "example_zh": "遵守日常作息表。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "おはよう",
+                "romaji": "ohayou",
+                "zh": "早安",
+                "emoji": "🌅"
+              },
+              {
+                "kana": "おやすみ",
+                "romaji": "oyasumi",
+                "zh": "晚安",
+                "emoji": "🌙"
+              },
+              {
+                "kana": "ごはん",
+                "romaji": "gohan",
+                "zh": "飯 / 料理",
+                "emoji": "🍚"
+              }
+            ],
+            "pattern": {
+              "en": "What time does Tom wake up?",
+              "zh": "湯姆幾點起床？"
+            },
+            "dialogue": [
+              {
+                "speaker": "Tom",
+                "en": "I am so sleepy.",
+                "zh": "我好想睡。"
+              },
+              {
+                "speaker": "Anna",
+                "en": "Eat healthy food daily.",
+                "zh": "每天吃健康食物。"
+              },
+              {
+                "speaker": "Dad",
+                "en": "Wake up early today.",
+                "zh": "今天早點起床。"
+              },
+              {
+                "speaker": "Mom",
+                "en": "Turn off the game.",
+                "zh": "把遊戲關掉。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Tom feels very sleepy.",
+                "question_zh": "聽音檔，選出正確的中文意思：",
+                "options": [
+                  "A. 湯姆覺得很想睡。",
+                  "B. 湯姆正在吃早餐。",
+                  "C. 湯姆在公園踢球。"
+                ],
+                "answer": "A",
+                "explain_zh": "feel sleepy 意思是「覺得想睡覺」。",
+                "review_zh": "複習：sleepy 是「想睡的」。",
+                "retest": {
+                  "listen_en": "Anna feels very happy.",
+                  "question_zh": "聽音檔，選出正確的中文意思：",
+                  "options": [
+                    "A. 安娜感到非常快樂。",
+                    "B. 安娜覺得有點累。",
+                    "C. 安娜正在刷牙。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "happy 意思是「快樂的」。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Chips are nice and crunchy.",
+                "question_zh": "聽音檔，選出正確的中文意思：",
+                "options": [
+                  "A. 洋芋片又香又脆。",
+                  "B. 牛奶喝起來很甜。",
+                  "C. 蘋果吃起來很酸。"
+                ],
+                "answer": "A",
+                "explain_zh": "crunchy 意思是「酥脆的」。",
+                "review_zh": "複習：crunchy 指食物口感酥脆。",
+                "retest": {
+                  "listen_en": "Apples are fresh and sweet.",
+                  "question_zh": "聽音檔，選出正確的中文意思：",
+                  "options": [
+                    "A. 蘋果新鮮又香甜。",
+                    "B. 餅乾又乾又硬。",
+                    "C. 早餐非常鹹。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "fresh and sweet 意思是「新鮮且香甜的」。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「早餐」的正確英文單字：",
+                "options": [
+                  "A. breakfast",
+                  "B. schedule",
+                  "C. crunchy"
+                ],
+                "answer": "A",
+                "explain_zh": "breakfast 是「早餐」，schedule 是「行程表」。",
+                "review_zh": "複習：早晨吃的餐點是 breakfast。",
+                "retest": {
+                  "question": "選出「行程表」的正確英文單字：",
+                  "options": [
+                    "A. schedule",
+                    "B. breakfast",
+                    "C. sleepy"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "schedule 意思是「行程表、計畫表」。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「刷牙」的正確動詞片語：",
+                "options": [
+                  "A. brush teeth",
+                  "B. make bed",
+                  "C. eat fruit"
+                ],
+                "answer": "A",
+                "explain_zh": "brush teeth 是「刷牙」。",
+                "review_zh": "複習：用牙刷清潔牙齒是 brush teeth。",
+                "retest": {
+                  "question": "選出「整理床鋪」的正確動詞片語：",
+                  "options": [
+                    "A. make bed",
+                    "B. brush teeth",
+                    "C. wash face"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "make bed 是「整理床鋪」。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Tom eats a healthy b _ _ _ k f a s t.",
+                "answer": "r",
+                "explain_zh": "單字為 breakfast（早餐），缺空的字母是 r。",
+                "review_zh": "複習：breakfast 的拼法為 b-r-e-a-k-f-a-s-t。",
+                "retest": {
+                  "question": "Anna follows a daily s c _ e d u l e.",
+                  "answer": "h",
+                  "explain_zh": "單字為 schedule（行程表），缺空的字母是 h。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「おはよう」是什麼意思？",
+                "options": [
+                  "A. 早安",
+                  "B. 晚安",
+                  "C. 飯"
+                ],
+                "answer": "A",
+                "explain_zh": "「おはよう」意思是早安。",
+                "review_zh": "複習：早安的日文是おはよう。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "日文「おやすみ」是什麼意思？",
+                  "options": [
+                    "A. 晚安",
+                    "B. 早安",
+                    "C. 水"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「おやすみ」意思是晚安。"
                 }
               }
             ]
