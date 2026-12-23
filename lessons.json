@@ -2648,6 +2648,538 @@
               }
             ]
           }
+        },
+        {
+          "id": "a2-junior-gen-11",
+          "topicIndex": 12,
+          "dayLabel": "第 11 回",
+          "topicName": "購物與金錢",
+          "emoji": "👋",
+          "accent": "amber",
+          "video": {
+            "videoId": "gQWOK67L9VM",
+            "url": "https://www.youtube.com/watch?v=gQWOK67L9VM",
+            "title": "Christmas Gift Shopping – Easy English Listening Story for Beginners (A2 Level)",
+            "channel": "Anna Easy English"
+          },
+          "audit": {
+            "duration_mmss": "06:00",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "Anna和Peter在辦公室討論聖誕節即將到來，但Peter還沒想好要買什麼禮物。兩人決定下班後一起去街上逛街挑選禮物送給家人。透過互相討論與建議，他們順利挑選了適合父母、祖父母和兄弟姊妹的聖誕禮物。",
+            "key_english_words_heard": [
+              "Christmas",
+              "gift",
+              "shopping",
+              "parents",
+              "grandparents",
+              "siblings",
+              "wallet",
+              "watch",
+              "handbag",
+              "perfume"
+            ],
+            "sample_lines_heard": [
+              "Anna, can I ask you something?",
+              "Christmas is very close, and I still have no gift ideas.",
+              "Okay. After work, let's go shopping together."
+            ],
+            "video_main_subject": "Christmas gift shopping",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Peter 想幫媽媽買什麼樣的包包？",
+            "funny_point_zh": "男生挑禮物時一頭霧水的表情真的很真實，趕快看他們怎麼過關！",
+            "vocab": [
+              {
+                "word": "gift",
+                "kk": "/ɡɪft/",
+                "zh": "禮物",
+                "example": "He buys a gift.",
+                "example_zh": "他買了一份禮物。"
+              },
+              {
+                "word": "shop",
+                "kk": "/ʃɑp/",
+                "zh": "商店",
+                "example": "The shop is big.",
+                "example_zh": "這間商店很大。"
+              },
+              {
+                "word": "wallet",
+                "kk": "/ˈwɑlɪt/",
+                "zh": "皮夾",
+                "example": "This wallet is nice.",
+                "example_zh": "這個皮夾很好看。"
+              },
+              {
+                "word": "watch",
+                "kk": "/wɑtʃ/",
+                "zh": "手錶",
+                "example": "The watch is clean.",
+                "example_zh": "這支手錶很乾淨。"
+              },
+              {
+                "word": "perfume",
+                "kk": "/pərˈfjuːm/",
+                "zh": "香水",
+                "example": "She likes perfume.",
+                "example_zh": "她喜歡香水。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "かね",
+                "romaji": "kane",
+                "zh": "錢",
+                "emoji": "💴"
+              },
+              {
+                "kana": "みせ",
+                "romaji": "mise",
+                "zh": "店",
+                "emoji": "🏬"
+              },
+              {
+                "kana": "かい",
+                "romaji": "kai",
+                "zh": "買",
+                "emoji": "🛍️"
+              }
+            ],
+            "pattern": {
+              "en": "I want to buy a wallet for my dad.",
+              "zh": "我想為我爸爸買一個皮夾。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Anna",
+                "en": "What do you want?",
+                "zh": "你想要什麼？"
+              },
+              {
+                "speaker": "Peter",
+                "en": "I want a new gift.",
+                "zh": "我想要一個新禮物。"
+              },
+              {
+                "speaker": "Anna",
+                "en": "Let us go shopping now.",
+                "zh": "我們現在去逛街吧。"
+              },
+              {
+                "speaker": "Peter",
+                "en": "That sounds very great.",
+                "zh": "那聽起來很棒。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "He buys a gift.",
+                "question_zh": "聽完這句英文，主角正在做什麼？",
+                "options": [
+                  "A. 他買了一份禮物。",
+                  "B. 他吃了一顆蘋果。",
+                  "C. 他畫了一張畫。"
+                ],
+                "answer": "A",
+                "explain_zh": "buy 是買，gift 是禮物，所以意思是「他買了一份禮物」。",
+                "review_zh": "複習：gift 的意思是禮物。",
+                "retest": {
+                  "listen_en": "She buys a gift.",
+                  "question_zh": "聽完這句英文，主角正在做什麼？",
+                  "options": [
+                    "A. 她買了一份禮物。",
+                    "B. 她寫了一封信。",
+                    "C. 她喝了一杯茶。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "She buys a gift 表示她買了一份禮物。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "The shop is big.",
+                "question_zh": "聽完這句英文，這家店怎麼樣？",
+                "options": [
+                  "A. 這間商店很小。",
+                  "B. 這間商店很大。",
+                  "C. 這間商店很舊。"
+                ],
+                "answer": "B",
+                "explain_zh": "shop 是商店，big 是大的，所以意思是「這間商店很大」。",
+                "review_zh": "複習：shop 的意思是商店。",
+                "retest": {
+                  "listen_en": "The shop is new.",
+                  "question_zh": "聽完這句英文，這家店怎麼樣？",
+                  "options": [
+                    "A. 這間商店很舊。",
+                    "B. 這間商店很遠。",
+                    "C. 這間商店很新。"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "new 的意思是新的。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "句意對應：「我想為我爸爸買一個皮夾。」的正確英文是？",
+                "options": [
+                  "A. I want to buy a wallet for my dad.",
+                  "B. I want to buy a watch for my mom.",
+                  "C. I want to buy a gift for my sister."
+                ],
+                "answer": "A",
+                "explain_zh": "wallet 是皮夾，dad 是爸爸，故選 A。",
+                "review_zh": "複習：wallet 是皮夾。",
+                "retest": {
+                  "question": "句意對應：「我想為我媽媽買一隻手錶。」的正確英文是？",
+                  "options": [
+                    "A. I want to buy a watch for my mom.",
+                    "B. I want to buy a wallet for my dad.",
+                    "C. I want to buy a bag for my sister."
+                  ],
+                  "answer": "A",
+                  "explain_zh": "watch 是手錶，mom 是媽媽。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "下列哪個單字的意思是「香水」？",
+                "options": [
+                  "A. gift",
+                  "B. perfume",
+                  "C. shop"
+                ],
+                "answer": "B",
+                "explain_zh": "perfume 的中文是香水。",
+                "review_zh": "複習：perfume 是香水。",
+                "retest": {
+                  "question": "下列哪個單字的意思是「禮物」？",
+                  "options": [
+                    "A. gift",
+                    "B. wallet",
+                    "C. watch"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "gift 的中文是禮物。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "I like this _____ very much. (我非常喜歡這個皮夾。)",
+                "answer": "wallet",
+                "explain_zh": "句意需要「皮夾」這個單字，拼法為 w-a-l-l-e-t。",
+                "review_zh": "複習：wallet 是皮夾。",
+                "retest": {
+                  "question": "I like this _____ very much. (我非常喜歡這隻手錶。)",
+                  "answer": "watch",
+                  "explain_zh": "句意需要「手錶」這個單字，拼法為 w-a-t-c-h。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「かね (kane)」的中文意思是？",
+                "options": [
+                  "A. 店",
+                  "B. 錢",
+                  "C. 買"
+                ],
+                "answer": "B",
+                "explain_zh": "かね (kane) 的意思是錢。",
+                "review_zh": "複習：かね 是錢。",
+                "retest": {
+                  "question": "日文「みせ (mise)」的中文意思是？",
+                  "options": [
+                    "A. 買",
+                    "B. 錢",
+                    "C. 店"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "みせ (mise) 的意思是店。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-junior-gen-12",
+          "topicIndex": 12,
+          "dayLabel": "第 12 回",
+          "topicName": "購物與金錢",
+          "emoji": "👋",
+          "accent": "emerald",
+          "video": {
+            "videoId": "MtUhvw_JmJ0",
+            "url": "https://www.youtube.com/watch?v=MtUhvw_JmJ0",
+            "title": "A Fun Supermarket Day!丨Easy English Conversation丨Learn English with Anna & Kelly",
+            "channel": "Anna Daily English"
+          },
+          "audit": {
+            "duration_mmss": "06:51",
+            "cefr_level": "A1",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這部影片透過一對母女一起前往超市購物的溫馨日常故事，展現了生動的親子互動。媽媽帶著小女孩凱莉挑選新鮮的水果、蔬菜、麵包以及牛奶等日常用品，並在結帳時教導她購物與付費的相關知識。最後，母女倆一起開心地散步回家，並分工合作將買回來的食材整齊收納。",
+            "key_english_words_heard": [
+              "shopping",
+              "supermarket",
+              "fruit",
+              "vegetables",
+              "bread",
+              "milk",
+              "basket",
+              "apples",
+              "cookies",
+              "receipt"
+            ],
+            "sample_lines_heard": [
+              "Kelly, we need to go shopping today.",
+              "First, we go to the fruit section.",
+              "Can we buy cookies?"
+            ],
+            "video_main_subject": "A mother and daughter going grocery shopping together",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：媽媽和凱莉總共花了多少錢？",
+            "funny_point_zh": "凱莉一聽到要買生菜，立刻擺出超搞笑的生氣臉，真的超可愛！",
+            "vocab": [
+              {
+                "word": "supermarket",
+                "kk": "/ˈsupɚˌmɑrkɪt/",
+                "zh": "超級市場",
+                "example": "We go to supermarket.",
+                "example_zh": "我們去超級市場。"
+              },
+              {
+                "word": "vegetable",
+                "kk": "/ˈvɛdʒətəbəl/",
+                "zh": "蔬菜",
+                "example": "Eat fresh vegetables daily.",
+                "example_zh": "每天吃新鮮蔬菜。"
+              },
+              {
+                "word": "fresh",
+                "kk": "/frɛʃ/",
+                "zh": "新鮮的",
+                "example": "Apples are very fresh.",
+                "example_zh": "蘋果非常新鮮。"
+              },
+              {
+                "word": "delicious",
+                "kk": "/dɪˈlɪʃəs/",
+                "zh": "好吃的",
+                "example": "Chicken is delicious food.",
+                "example_zh": "雞肉是好吃的食物。"
+              },
+              {
+                "word": "receipt",
+                "kk": "/rɪˈsit/",
+                "zh": "收據",
+                "example": "Take the store receipt.",
+                "example_zh": "拿好店家的收據。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "りんご",
+                "romaji": "ringo",
+                "zh": "蘋果",
+                "emoji": "🍎"
+              },
+              {
+                "kana": "パン",
+                "romaji": "pan",
+                "zh": "麵包",
+                "emoji": "🍞"
+              },
+              {
+                "kana": "ミルク",
+                "romaji": "miruku",
+                "zh": "牛奶",
+                "emoji": "🥛"
+              }
+            ],
+            "pattern": {
+              "en": "How much is it?",
+              "zh": "這個多少錢？"
+            },
+            "dialogue": [
+              {
+                "speaker": "Mom",
+                "en": "How much is it?",
+                "zh": "這個多少錢？"
+              },
+              {
+                "speaker": "Cashier",
+                "en": "It is thirty dollars.",
+                "zh": "這是三十元。"
+              },
+              {
+                "speaker": "Mom",
+                "en": "I pay by card.",
+                "zh": "我用刷卡付錢。"
+              },
+              {
+                "speaker": "Kelly",
+                "en": "Thank you so much!",
+                "zh": "非常謝謝你！"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Apples are very fresh.",
+                "question_zh": "聽力測驗：根據語音，水果狀態如何？",
+                "options": [
+                  "A. 蘋果非常新鮮。",
+                  "B. 蘋果已經壞了。",
+                  "C. 蘋果非常甜。"
+                ],
+                "answer": "A",
+                "explain_zh": "句子 'Apples are very fresh.' 意指蘋果非常新鮮。",
+                "review_zh": "複習單字：fresh（新鮮的）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Apples are very fresh.",
+                  "question_zh": "聽力測驗（再測）：根據語音，蘋果的狀態是什麼？",
+                  "options": [
+                    "A. 蘋果非常新鮮。",
+                    "B. 蘋果很酸。",
+                    "C. 蘋果很大顆。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔說 Apples are very fresh，即蘋果非常新鮮。",
+                  "review_zh": "複習單字：fresh。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Take the store receipt.",
+                "question_zh": "聽力測驗：收銀員最後給了顧客什麼？",
+                "options": [
+                  "A. 一張折價券",
+                  "B. 一張店家的收據",
+                  "C. 一張會員卡"
+                ],
+                "answer": "B",
+                "explain_zh": "句子 'Take the store receipt.' 意指拿好店家的收據。",
+                "review_zh": "複習單字：receipt（收據）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Take the store receipt.",
+                  "question_zh": "聽力測驗（再測）：店員請顧客拿好什麼？",
+                  "options": [
+                    "A. 收據",
+                    "B. 購物袋",
+                    "C. 零錢"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "音檔說 Take the store receipt，即拿收據。",
+                  "review_zh": "複習單字：receipt。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出意思為「超級市場」的單字：",
+                "options": [
+                  "A. supermarket",
+                  "B. vegetable",
+                  "C. delicious"
+                ],
+                "answer": "A",
+                "explain_zh": "supermarket 是超級市場，vegetable 是蔬菜，delicious 是好吃的。",
+                "review_zh": "複習單字：supermarket（超級市場）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "下列何者是「超級市場」的英文？",
+                  "options": [
+                    "A. market",
+                    "B. supermarket",
+                    "C. department store"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "supermarket 表示超級市場。",
+                  "review_zh": "複習單字：supermarket。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "句型問價錢「這個多少錢？」的英文是：",
+                "options": [
+                  "A. How many are they?",
+                  "B. How much is it?",
+                  "C. What is this?"
+                ],
+                "answer": "B",
+                "explain_zh": "詢問單一物品價格的標準句型為 'How much is it?'。",
+                "review_zh": "複習核心句型：How much is it?（這個多少錢？）",
+                "retest": {
+                  "type": "mcq",
+                  "question": "詢問價格「這個多少錢？」應該說：",
+                  "options": [
+                    "A. How much is it?",
+                    "B. How old are you?",
+                    "C. What time is it?"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "How much is it? 用來詢問價格。",
+                  "review_zh": "複習核心句型：How much is it?"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Chicken is _____ food. (雞肉是好吃的食物。)",
+                "answer": "delicious",
+                "explain_zh": "句意為雞肉是美味/好吃的食物，故填入 delicious。",
+                "review_zh": "複習單字：delicious（好吃的）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Chicken is _____ food. (雞肉是好吃的食物。)",
+                  "answer": "delicious",
+                  "explain_zh": "delicious 意指好吃的、美味的。",
+                  "review_zh": "複習單字：delicious。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「りんご」的中文意思是？",
+                "options": [
+                  "A. 蘋果",
+                  "B. 麵包",
+                  "C. 牛奶"
+                ],
+                "answer": "A",
+                "explain_zh": "「りんご」讀作 ringo，意思是蘋果。",
+                "review_zh": "複習日文基本詞：りんご（蘋果）。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "日文片假名或平假名「りんご」代表什麼水果？",
+                  "options": [
+                    "A. 橘子",
+                    "B. 蘋果",
+                    "C. 香蕉"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "りんご就是蘋果的意思。",
+                  "review_zh": "複習日文基本詞：りんご。"
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -7738,6 +8270,192 @@
             ]
           },
           "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-20",
+          "topicIndex": 1,
+          "dayLabel": "第 20 回・極簡零基礎日語",
+          "topicName": "平假名 か行（かきくけこ）",
+          "emoji": "🏫",
+          "accent": "amber",
+          "video": {
+            "videoId": "X5muAbdK9O0",
+            "url": "https://www.youtube.com/watch?v=X5muAbdK9O0",
+            "title": "Learn Hiragana Ka Ki Ku Ke Ko",
+            "channel": "KCP NihonGO!"
+          },
+          "audit": {
+            "duration_mmss": "03:10",
+            "cefr_level": "A1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片為日語平假名教學系列的第二課，重點介紹か行（か、き、く、け、こ）五個字元的筆順與寫法。透過逐步拆解說明，幫助學習者掌握書寫規則。最後結合先前學過的母音，示範多個由這些字元組成的基礎日語單字。",
+            "key_english_words_heard": [
+              "Hiragana",
+              "Writing System",
+              "Vowels",
+              "Conjugation",
+              "Seashell",
+              "Face",
+              "Voice",
+              "Here"
+            ],
+            "sample_lines_heard": [
+              "Welcome to Hiragana writing series.",
+              "Our goal is to help you master the Hiragana Writing System.",
+              "Now it is very important for you to memorize the order of a-i-u-e-o."
+            ],
+            "video_main_subject": "Hiragana Ka-row Writing Lesson",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡是怎麼教か行的。",
+            "funny_point_zh": "學完這五個假名，馬上就能組合出「貝殼」和「臉」的單字！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "かい",
+                "romaji": "ka-i",
+                "zh": "貝殼",
+                "emoji": "🐚"
+              },
+              {
+                "kana": "かお",
+                "romaji": "ka-o",
+                "zh": "臉",
+                "emoji": "😊"
+              },
+              {
+                "kana": "ここ",
+                "romaji": "ko-ko",
+                "zh": "這裡",
+                "emoji": "📍"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "ここです",
+                "romaji": "ko-ko-de-su",
+                "zh": "在這裡（指著某個位置時使用）"
+              }
+            ],
+            "ja_tip": "寫か的時候，橫線要先寫，然後注意起筆與轉折的流暢度。",
+            "ja_kana": [
+              {
+                "char": "か",
+                "romaji": "ka",
+                "from_word": "かい（貝殼）",
+                "mnemonic": "像一把刀「卡」住的形狀"
+              },
+              {
+                "char": "き",
+                "romaji": "ki",
+                "from_word": "き（木頭）",
+                "mnemonic": "像一把「鑰匙」（key）的形狀"
+              },
+              {
+                "char": "く",
+                "romaji": "ku",
+                "from_word": "くち（嘴巴）",
+                "mnemonic": "像一隻張開的鳥嘴（哭哭的嘴）"
+              },
+              {
+                "char": "け",
+                "romaji": "ke",
+                "from_word": "け（毛）",
+                "mnemonic": "像一個「K」字的草寫"
+              },
+              {
+                "char": "こ",
+                "romaji": "ko",
+                "from_word": "こめ（米）",
+                "mnemonic": "像兩條橫槓，上面短下面長"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "請問「かお」的正確讀音是什麼？",
+                "options": [
+                  "A. kai",
+                  "B. kao",
+                  "C. koko"
+                ],
+                "answer": "B",
+                "explain_zh": "「かお」對應的羅馬字是 kao，意思是臉。",
+                "review_zh": "か是 ka，お是 o，合起來就是 kao。",
+                "retest": "請問「かい」的正確讀音是什麼？ (A) kai (B) kao (C) koko"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問「ここ」是什麼意思？",
+                "options": [
+                  "A. 貝殼",
+                  "B. 臉",
+                  "C. 這裡"
+                ],
+                "answer": "C",
+                "explain_zh": "「ここ」的意思是這裡。",
+                "review_zh": "ここ是由兩個こ組成的單字，意思是這裡。",
+                "retest": "請問「かお」是什麼意思？ (A) 貝殼 (B) 臉 (C) 這裡"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問日文「貝殼」的平假名怎麼寫？",
+                "options": [
+                  "A. かい",
+                  "B. かお",
+                  "C. ここ"
+                ],
+                "answer": "A",
+                "explain_zh": "「貝殼」的日文是「かい」。",
+                "review_zh": "か加上い就是かい（貝殼）。",
+                "retest": "請問日文「臉」的平假名怎麼寫？ (A) かい (B) かお (C) ここ"
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "か",
+                "romaji": "ka",
+                "from_word": "かい（貝殼）",
+                "mnemonic": "像一把刀「卡」住的形狀"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki",
+                "from_word": "き（木頭）",
+                "mnemonic": "像一把「鑰匙」（key）的形狀"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku",
+                "from_word": "くち（嘴巴）",
+                "mnemonic": "像一隻張開的鳥嘴（哭哭的嘴）"
+              },
+              {
+                "kana": "け",
+                "romaji": "ke",
+                "from_word": "け（毛）",
+                "mnemonic": "像一個「K」字的草寫"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko",
+                "from_word": "こめ（米）",
+                "mnemonic": "像兩條橫槓，上面短下面長"
+              }
+            ],
+            "ja_tip_zh": "寫か的時候，橫線要先寫，然後注意起筆與轉折的流暢度。"
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
