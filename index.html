@@ -130,6 +130,9 @@
     <!-- Level / Track Switcher -->
     <div id="track-switcher-bar" class="flex flex-wrap items-center gap-2"></div>
 
+    <!-- 第四班：一年讀經一遍（內容由 bible.js 產生） -->
+    <div id="bible-root" hidden></div>
+
     <!-- Weekly Banner & 3-Topic Selector -->
     <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-5 border-b border-slate-100">
@@ -611,6 +614,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-lg"></div>
 
+  <script src="./bible.js?v=1"></script>
   <script>
     // =========================================================
     // 1. 12-Topic Weekly Rotation Data (Step 1) & Question Types
@@ -707,6 +711,7 @@
     }
 
     function selectTrack(trackId) {
+      if (window.BibleTrack) window.BibleTrack.hide();
       const track = TRACKS.find(t => t.id === trackId) || TRACKS[0];
       if (!track) return;
       ACTIVE_TRACK_ID = track.id;
@@ -739,7 +744,7 @@
       if (!bar) return;
       bar.innerHTML = "";
       TRACKS.forEach((t) => {
-        const active = t.id === ACTIVE_TRACK_ID;
+        const active = t.id === ACTIVE_TRACK_ID && !(window.BibleTrack && window.BibleTrack.isActive());
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = `inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition ${
@@ -751,6 +756,22 @@
         btn.addEventListener("click", () => selectTrack(t.id));
         bar.appendChild(btn);
       });
+      // 第四班：一年讀經一遍（獨立模組 bible.js）
+      if (window.BibleTrack) {
+        const on = window.BibleTrack.isActive();
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = `inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition ${on ? "bg-slate-900 text-white border-slate-900 shadow-sm" : "bg-white text-slate-600 border-slate-200 hover:border-indigo-300 hover:text-indigo-700"}`;
+        b.textContent = "📖 一年讀經一遍";
+        b.addEventListener("click", openBibleTrack);
+        bar.appendChild(b);
+      }
+    }
+
+    function openBibleTrack() {
+      if (!window.BibleTrack || window.BibleTrack.isActive()) return;
+      window.BibleTrack.show();
+      renderTrackSwitcher();
     }
 
     async function loadLessonsFromJson() {
@@ -815,6 +836,7 @@
         updateMonthlyStatusUI();
         applyGateVisibility();
         selectTrack(TRACKS[0].id);
+        if (location.hash === "#bible") openBibleTrack();
         if (cloudConfig.firebaseDbUrl) {
           pullFromCloud(true);
         }
@@ -952,6 +974,7 @@
         monthlyReviewAnswers: state.monthlyReviewAnswers,
         monthlyReviewUnlocked: state.monthlyReviewUnlocked,
         gradingFixes: state.gradingFixes || {},
+        bible: state.bible || null,
         updatedAt: state.updatedAt || Date.now()
       };
     }
@@ -990,6 +1013,7 @@
         });
       }
 
+      if (window.BibleTrack && (remote.bible || state.bible)) state.bible = window.BibleTrack.merge(state.bible, remote.bible);
       state.masteredVocab = Object.assign({}, state.masteredVocab, remote.masteredVocab || {});
       const localFixes = state.gradingFixes || {};
       state.gradingFixes = Object.assign({}, localFixes, remote.gradingFixes || {});
@@ -1368,6 +1392,7 @@
           applyGeneratedAndRemovedToTracks();
           updateMonthlyStatusUI();
           if (WEEKLY_LESSONS.length > 0) renderAll();
+          if (window.BibleTrack) window.BibleTrack.refresh();
         }
         cloudStatus.connected = true;
         cloudStatus.syncing = false;
@@ -1478,6 +1503,7 @@
             state.generatedNextFor = parsed.generatedNextFor || {};
             state.removedLessonIds = parsed.removedLessonIds || {};
             state.gradingFixes = (parsed.gradingFixes && typeof parsed.gradingFixes === "object") ? parsed.gradingFixes : {};
+            state.bible = window.BibleTrack ? window.BibleTrack.normalize(parsed.bible) : (parsed.bible || null);
             state.monthlyWrongBank = parsed.monthlyWrongBank || {};
             state.monthlyReviewAnswers = parsed.monthlyReviewAnswers || {};
             state.monthlyReviewUnlocked = parsed.monthlyReviewUnlocked || {};
