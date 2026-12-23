@@ -264,6 +264,12 @@ def audit_video(client, video: dict, track: dict, topic_name: str = ""):
 def generate_course(client, video: dict, topic_name: str, track: dict):
     """步驟 4 & 5：根據 config.json 的程度設定產出課程 JSON（含錯題複習與類似題再測）"""
     max_w = track.get("max_sentence_words", 6)
+    with_ja = bool(track.get("include_japanese", True))
+    n_quiz = 6 if with_ja else 5
+    ja_line = (f'- japanese: {track.get("japanese_rule", "3 個 2-3 字純平假名基本詞")}，每項含 kana, romaji, zh, emoji'
+               if with_ja else "- japanese: []（空陣列；本班是純英文課，任何欄位都不可出現日文）")
+    ja_quiz = ('\n  - 第 6 題: type="ja_mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest'
+               if with_ja else "")
     prompt = f"""
 你是一位專業台灣國中英文老師。請根據這支影片與主題「{topic_name}」，只回傳合法 JSON。
 學生設定：{track.get("student_profile", "台灣國一基礎")}
@@ -274,14 +280,13 @@ JSON 必須包含：
 - watch_task_zh: 一句「注意聽」問題（答案在影片裡聽得到）
 - funny_point_zh: 一句好笑看點（不劇透太多）
 - vocab: 5 個英文單字（盡量取自影片），每項含 word, kk（KK 音標）, zh, example（<= {max_w} 字原創例句）, example_zh
-- japanese: {track.get("japanese_rule", "3 個 2-3 字純平假名基本詞")}，每項含 kana, romaji, zh, emoji
+{ja_line}
 - pattern: {{"en": "...", "zh": "..."}}
 - dialogue: 4 句原創簡短對話，每項含 speaker, en（<= {max_w} 字）, zh
-- quiz: 6 題，每題都必須包含 review_zh（一句簡單複習）和 retest（同題型類似題，結構與原題相同，供答錯時再測 1 次）：
+- quiz: {n_quiz} 題，每題都必須包含 review_zh（一句簡單複習）和 retest（同題型類似題，結構與原題相同，供答錯時再測 1 次）：
   - 第 1-2 題: type="listening", listen_en（3-{max_w} 字，與 vocab 例句不同）, question_zh（不可出現英文原句）, options（三個中文選項 A./B./C.）, answer（"A"/"B"/"C"）, explain_zh, review_zh, retest
   - 第 3-4 題: type="mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest
-  - 第 5 題: type="fill", question（中翻英填空只缺 1 字）, answer（1 個英文單字）, explain_zh, review_zh, retest
-  - 第 6 題: type="ja_mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest
+  - 第 5 題: type="fill", question（中翻英填空只缺 1 字）, answer（1 個英文單字）, explain_zh, review_zh, retest{ja_quiz}
 """
     resp = gemini_call(client, 
         model=MODEL_NAME,
@@ -290,9 +295,13 @@ JSON 必須包含：
     )
     course = parse_json_response(resp.text)
     assert len(course.get("vocab", [])) == 5, "vocab must have 5 items"
-    assert len(course.get("japanese", [])) == 3, "japanese must have 3 items"
+    if with_ja:
+        assert len(course.get("japanese", [])) == 3, "japanese must have 3 items"
+    else:
+        course["japanese"] = []
+        course["quiz"] = [q for q in course.get("quiz", []) if q.get("type") != "ja_mcq"]
     assert len(course.get("dialogue", [])) == 4, "dialogue must have 4 lines"
-    assert len(course.get("quiz", [])) == 6, "quiz must have 6 questions"
+    assert len(course.get("quiz", [])) == n_quiz, f"quiz must have {n_quiz} questions"
     return course
 
 

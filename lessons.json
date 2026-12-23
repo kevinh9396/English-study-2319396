@@ -3323,26 +3323,7 @@
                 "example_zh": "希望使他們堅強。"
               }
             ],
-            "japanese": [
-              {
-                "kana": "にげみず",
-                "romaji": "nigemizu",
-                "zh": "逃生用水",
-                "emoji": "💧"
-              },
-              {
-                "kana": "あんぜん",
-                "romaji": "anzen",
-                "zh": "安全",
-                "emoji": "🛡️"
-              },
-              {
-                "kana": "かぞく",
-                "romaji": "kazoku",
-                "zh": "家人",
-                "emoji": "👨‍👩‍👧‍👦"
-              }
-            ],
+            "japanese": [],
             "pattern": {
               "en": "They had no choice but to flee.",
               "zh": "他們別無選擇，只能逃跑。"
@@ -3479,32 +3460,11 @@
                   "review_zh": "複習：f-l-e-e 拼寫為 flee（逃離）。",
                   "type": "fill"
                 }
-              },
-              {
-                "type": "ja_mcq",
-                "question": "在日文生活中，用來表示「安全」的單字「あんぜん (anzen)」對應的漢字與意思是什麼？",
-                "options": [
-                  "A. 安全",
-                  "B. 安定",
-                  "C. 安心"
-                ],
-                "answer": "A",
-                "explain_zh": "「あんぜん」對應漢字為「安全」，意思是安全。",
-                "review_zh": "複習：あんぜん (anzen) 代表安全。",
-                "retest": {
-                  "question": "日文「かぞく (kazoku)」的意思是什麼？",
-                  "options": [
-                    "A. 朋友",
-                    "B. 家人",
-                    "C. 老師"
-                  ],
-                  "answer": "B",
-                  "explain_zh": "「かぞく」對應漢字「家族」，意思是家人。",
-                  "type": "ja_mcq"
-                }
               }
             ]
-          }
+          },
+          "retired": true,
+          "deleted": true
         },
         {
           "id": "b1-next-gen-4",
@@ -3587,26 +3547,7 @@
                 "example_zh": "這是一趟漫長的旅程。"
               }
             ],
-            "japanese": [
-              {
-                "kana": "きぼう",
-                "romaji": "kibou",
-                "zh": "希望",
-                "emoji": "🌟"
-              },
-              {
-                "kana": "たび",
-                "romaji": "tabi",
-                "zh": "旅程、旅行",
-                "emoji": "🚢"
-              },
-              {
-                "kana": "かぞく",
-                "romaji": "kazoku",
-                "zh": "家人",
-                "emoji": "👨‍👩‍👧‍👦"
-              }
-            ],
+            "japanese": [],
             "pattern": {
               "en": "They had to leave their home to find safety.",
               "zh": "他們不得不離開家園以尋找安全。"
@@ -3747,30 +3688,6 @@
                   "review_zh": "複習代表「希望」的名詞是 hope。",
                   "type": "fill"
                 }
-              },
-              {
-                "type": "ja_mcq",
-                "question": "日文的「きぼう (kibou)」對應到英文和小說主題，中文是什麼意思？",
-                "options": [
-                  "A. 希望",
-                  "B. 恐懼",
-                  "C. 悲傷"
-                ],
-                "answer": "A",
-                "explain_zh": "「きぼう (kibou)」漢字寫作「希望」，象徵難民在艱難旅程中堅持下去的力量。",
-                "review_zh": "複習日文「きぼう」就是中文的「希望」。",
-                "retest": {
-                  "question": "日文的「かぞく (kazoku)」對應到小說中角色們重視的核心，中文是什麼意思？",
-                  "options": [
-                    "A. 朋友",
-                    "B. 家人",
-                    "C. 老師"
-                  ],
-                  "answer": "B",
-                  "explain_zh": "「かぞく (kazoku)」意思是「家人」，三位主角都是為了保護家人而踏上逃亡之旅。",
-                  "review_zh": "複習日文「かぞく」即為「家人」。",
-                  "type": "ja_mcq"
-                }
               }
             ]
           }
@@ -3854,26 +3771,7 @@
                 "example_zh": "保持希望活下去。"
               }
             ],
-            "japanese": [
-              {
-                "kana": "ひきみ",
-                "romaji": "hikimi",
-                "zh": "避難",
-                "emoji": "🏃"
-              },
-              {
-                "kana": "こころ",
-                "romaji": "kokoro",
-                "zh": "心",
-                "emoji": "❤️"
-              },
-              {
-                "kana": "いえ",
-                "romaji": "ie",
-                "zh": "家",
-                "emoji": "🏠"
-              }
-            ],
+            "japanese": [],
             "pattern": {
               "en": "Many refugees have left to escape conflict.",
               "zh": "許多難民離開以逃避衝突。"
@@ -4009,29 +3907,6 @@
                   "explain_zh": "完整單字為 border，意思是邊界。",
                   "type": "fill"
                 }
-              },
-              {
-                "type": "ja_mcq",
-                "question": "日文「ひきみ (hikimi)」對應到影片的主題是什麼意思？",
-                "options": [
-                  "A. 避難",
-                  "B. 快樂",
-                  "C. 學校"
-                ],
-                "answer": "A",
-                "explain_zh": "ひきみ (hikimi) 呼應難民避難的概念。",
-                "review_zh": "複習：ひきみ 是避難的意思。",
-                "retest": {
-                  "question": "日文「こころ (kokoro)」的中文意思是？",
-                  "options": [
-                    "A. 心",
-                    "B. 筆",
-                    "C. 車"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "こころ (kokoro) 代表心。",
-                  "type": "ja_mcq"
-                }
               }
             ]
           }
@@ -4118,26 +3993,7 @@
                 "example_zh": "希望讓他們活下去。"
               }
             ],
-            "japanese": [
-              {
-                "kana": "ふね",
-                "romaji": "fune",
-                "zh": "船",
-                "emoji": "🚢"
-              },
-              {
-                "kana": "こころ",
-                "romaji": "kokoro",
-                "zh": "心、希望",
-                "emoji": "❤️"
-              },
-              {
-                "kana": "みち",
-                "romaji": "michi",
-                "zh": "道路、旅程",
-                "emoji": "🛣️"
-              }
-            ],
+            "japanese": [],
             "pattern": {
               "en": "They had to escape from...",
               "zh": "他們不得不從……逃跑。"
@@ -4273,29 +4129,6 @@
                   "explain_zh": "空格應填入 hope（希望）。",
                   "type": "fill"
                 }
-              },
-              {
-                "type": "ja_mcq",
-                "question": "日文的「ふね」對應到影片中的主角們搭乘的是什麼？",
-                "options": [
-                  "A. 船",
-                  "B. 飛機",
-                  "C. 火車"
-                ],
-                "answer": "A",
-                "explain_zh": "日文「ふね」（fune）意思是「船」，對應聖路易號。",
-                "review_zh": "複習：ふね 是船的意思。",
-                "retest": {
-                  "question": "日文的「こころ」可以用來形容難民心中保持著什麼？",
-                  "options": [
-                    "A. 希望",
-                    "B. 憤怒",
-                    "C. 恐懼"
-                  ],
-                  "answer": "A",
-                  "explain_zh": "こころ（kokoro）代表心，在艱難旅程中代表對未來的希望。",
-                  "type": "ja_mcq"
-                }
               }
             ]
           }
@@ -4376,26 +4209,7 @@
                 "example_zh": "生命是一段旅程。"
               }
             ],
-            "japanese": [
-              {
-                "kana": "うみ",
-                "romaji": "umi",
-                "zh": "海洋",
-                "emoji": "🌊"
-              },
-              {
-                "kana": "ふね",
-                "romaji": "fune",
-                "zh": "船",
-                "emoji": "🚢"
-              },
-              {
-                "kana": "たび",
-                "romaji": "tabi",
-                "zh": "旅行",
-                "emoji": "🎒"
-              }
-            ],
+            "japanese": [],
             "pattern": {
               "en": "They had to cross the border.",
               "zh": "他們不得不跨越邊界。"
@@ -4530,29 +4344,6 @@
                   "answer": "escape",
                   "explain_zh": "句意為『他想要逃離戰區』，填入 escape。",
                   "type": "fill"
-                }
-              },
-              {
-                "type": "ja_mcq",
-                "question": "日文的「うみ」對應到影片中的哪個元素？",
-                "options": [
-                  "A. 海洋",
-                  "B. 船",
-                  "C. 旅行"
-                ],
-                "answer": "A",
-                "explain_zh": "うみ（umi）的中文意思是「海洋」。",
-                "review_zh": "複習日文單字「うみ」（海洋）與海景背景。",
-                "retest": {
-                  "question": "日文的「たび」中文意思是什麼？",
-                  "options": [
-                    "A. 海洋",
-                    "B. 船",
-                    "C. 旅行"
-                  ],
-                  "answer": "C",
-                  "explain_zh": "たび（tabi）的中文意思是「旅行」。",
-                  "type": "ja_mcq"
                 }
               }
             ]

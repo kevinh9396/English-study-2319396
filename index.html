@@ -360,7 +360,7 @@
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-100 pb-4">
           <div>
             <h2 class="text-lg sm:text-xl font-extrabold text-slate-900"><span id="quiz-section-title">✍️ 互動小測驗（共 6 題）</span></h2>
-            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">第 1–2 題聽力、第 3–4 題單字句型、第 5 題中翻英填空、第 6 題日語詞意。有錯題會自動提供簡單複習與類似題再測 1 次！</p>
+            <p class="text-xs sm:text-sm text-slate-500 mt-0.5">有錯題會自動提供簡單複習與類似題再測 1 次！</p>
           </div>
           <div class="flex items-center gap-3">
             <div class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-slate-800 text-sm font-extrabold">
@@ -771,8 +771,9 @@
           });
           // 影片被 YouTube 下架的課（每日補課檢查後標成 retired）：不再從存貨拿出來
           RETIRED_LESSON_IDS = new Set();
+          DELETED_LESSON_IDS = new Set();
           data.tracks.forEach(t => {
-            [...(t.lessons || []), ...(t.autoPool || [])].forEach(l => { if (l && l.retired) RETIRED_LESSON_IDS.add(l.id); });
+            [...(t.lessons || []), ...(t.autoPool || [])].forEach(l => { if (l && l.retired) RETIRED_LESSON_IDS.add(l.id); if (l && l.retired && l.deleted) DELETED_LESSON_IDS.add(l.id); });
             if (Array.isArray(t.autoPool)) t.autoPool = t.autoPool.filter(l => l && !l.retired);
           });
           loadTopicConfig();
@@ -1118,6 +1119,11 @@
       ["vocab", "japanese", "dialogue", "grammar_notes", "quiz", "ja_phrases", "ja_kana"].forEach(k => {
         if (!Array.isArray(c[k])) c[k] = (c[k] && typeof c[k] === "object") ? Object.values(c[k]) : [];
       });
+      // 《Refugee》班是純英文課：拿掉日文單字與日文題（日文題都在最後一題，不影響前面的作答紀錄）
+      if (/^(b1-next|refugee)-/.test(String(l.id || ""))) {
+        c.japanese = [];
+        c.quiz = c.quiz.filter(q => q && q.type !== "ja_mcq");
+      }
       if (!c.pattern || typeof c.pattern !== "object") c.pattern = { en: "", zh: "" };
       if (c.pattern.en == null) c.pattern.en = "";
       if (c.pattern.zh == null) c.pattern.zh = "";
@@ -1226,7 +1232,7 @@
       const started = l => Object.keys(toAnswerMap(state.quizAnswers[l.id])).length > 0 || (state.bestScores[l.id] || 0) > 0;
       TRACKS.forEach(t => {
         if (!Array.isArray(t.lessons)) return;
-        const drop = t.lessons.filter(l => l && RETIRED_LESSON_IDS.has(l.id) && !started(l));
+        const drop = t.lessons.filter(l => l && RETIRED_LESSON_IDS.has(l.id) && (DELETED_LESSON_IDS.has(l.id) || !started(l)));
         if (!drop.length) return;
         const ids = new Set(drop.map(l => l.id));
         t.lessons = t.lessons.filter(l => !ids.has(l.id));
@@ -3125,6 +3131,7 @@
     // ===== 各班主題表（資料來自 config.json，與自動補課用的是同一份清單）=====
     let TRACK_TOPIC_STATS = {};
     let RETIRED_LESSON_IDS = new Set();
+    let DELETED_LESSON_IDS = new Set(); // 家長指定刪除的課：作答過也從清單拿掉（作答與錯題紀錄保留）
     let TOPIC_CONFIG = null;
     let ROADMAP_TRACK_ID = null;
 
