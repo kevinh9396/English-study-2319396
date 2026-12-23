@@ -286,7 +286,7 @@ JSON 必須包含：
 - quiz: {n_quiz} 題，每題都必須包含 review_zh（一句簡單複習）和 retest（同題型類似題，結構與原題相同，供答錯時再測 1 次）：
   - 第 1-2 題: type="listening", listen_en（3-{max_w} 字，與 vocab 例句不同）, question_zh（不可出現英文原句）, options（三個中文選項 A./B./C.）, answer（"A"/"B"/"C"）, explain_zh, review_zh, retest
   - 第 3-4 題: type="mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest
-  - 第 5 題: type="fill", question（中翻英填空只缺 1 字）, answer（1 個英文單字）, explain_zh, review_zh, retest{ja_quiz}
+  - 第 5 題: type="fill", question（附中文意思的英文句子，整個單字用一段 _____ 代替，不可只挖掉單字裡的幾個字母）, answer（1 個完整的英文單字，不可只寫缺的字母）, explain_zh, review_zh, retest{ja_quiz}
 """
     resp = gemini_call(client, 
         model=MODEL_NAME,
@@ -325,7 +325,7 @@ JSON 必須包含：
 - quiz: 4 題，{RETEST_RULE}：
   - 第 1 題: type="listening", listen_en（8–16 字）, question_zh（不可出現英文原句）, options（三個中文選項 A./B./C.）, answer（"A"/"B"/"C"）, explain_zh, review_zh, retest
   - 第 2-3 題: type="mcq", question, options（A./B./C.）, answer, explain_zh, review_zh, retest
-  - 第 4 題: type="fill", question（中翻英填空只缺 1 字）, answer（1 個英文單字）, explain_zh, review_zh, retest
+  - 第 4 題: type="fill", question（附中文意思的英文句子，整個單字用一段 _____ 代替，不可只挖掉單字裡的幾個字母）, answer（1 個完整的英文單字，不可只寫缺的字母）, explain_zh, review_zh, retest
 """
     resp = gemini_call(client, 
         model=MODEL_NAME,
@@ -420,6 +420,56 @@ def fix_choice_answer(q):
             return
 
 
+def fix_fill_answer(q) -> bool:
+    """填空題答案一律存成完整單字；題目有給部分字母（例如 c_ean）時，只填缺的字母也算對（accept）。
+    答案和題目對不起來時回傳 False。"""
+    if not isinstance(q, dict) or q.get("type") != "fill":
+        return True
+    ans = str(q.get("answer") or "").strip()
+    if not ans:
+        return False
+    # 「b _ _ d _ r」這種逐字母分開的寫法先併成「b__d_r」
+    # （句子裡單獨的冠詞 a 或 I 不算單字的一部分）
+    text = re.sub(r"(?<![A-Za-z_])(?![aAI] )(?:[A-Za-z]_|[A-Za-z_])(?: [A-Za-z_](?![A-Za-z_]))+",
+                  lambda m: m.group(0).replace(" ", "") if "_" in m.group(0) else m.group(0), str(q.get("question") or ""))
+    tokens = [t for t in re.findall(r"[A-Za-z_]+", text) if "_" in t]
+    token = next((t for t in tokens if re.search("[A-Za-z]", t)), None)
+    if not token:
+        return True  # 整個單字都挖空，答案本來就是完整單字
+    pattern = re.compile("".join("([A-Za-z]+)" if part.startswith("_") else re.escape(part)
+                                 for part in re.findall(r"_+|[A-Za-z]+", token)), re.I)
+    prefix = re.match(r"[A-Za-z]*", token).group(0)
+    suffix = re.search(r"[A-Za-z]*$", token).group(0)
+    candidates = [(ans, True)] + [(w, False) for w in (prefix + ans + suffix, prefix + ans, ans + suffix)]
+    for word, as_is in candidates:
+        m = pattern.fullmatch(word)
+        # 拼回去的單字：字尾有給字母時長度要和題目一致，避免把缺漏的答案拼成錯字
+        if not m or (not as_is and suffix and len(word) != len(token)):
+            continue
+        q["answer"] = word
+        q["accept"] = sorted({"".join(m.groups()), ans} - {word})
+        return True
+    return False
+
+
+def drop_bad_fills(course):
+    """答案救不回來的填空題不放進課程；只有再測題壞掉時，用原題當再測題"""
+    keep = []
+    for q in course.get("quiz", []) or []:
+        if not fix_fill_answer(q):
+            continue
+        rt = q.get("retest")
+        if isinstance(rt, dict) and not fix_fill_answer(rt):
+            q["retest"] = {k: v for k, v in q.items() if k != "retest"}
+        keep.append(q)
+    course["quiz"] = keep
+    return course
+
+
+def has_bad_fill(course) -> bool:
+    return any(not fix_fill_answer(x) for q in course.get("quiz", []) or [] for x in (q, q.get("retest") or {}))
+
+
 def normalize_course_quiz(course):
     for q in (course or {}).get("quiz", []) or []:
         fix_choice_answer(q)
@@ -460,12 +510,13 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
         print(f"[{track.get('id')}] No on-topic candidate for '{topic_name}'; skipping this round.")
         return None
     sub = track.get("_kevin_sub")
-    if sub == "en":
-        course = generate_kevin_en_course(client, chosen_video, topic_name, track)
-    elif sub == "ja":
-        course = generate_kevin_ja_course(client, chosen_video, topic_name, track)
-    else:
-        course = generate_course(client, chosen_video, topic_name, track)
+    make_course = {"en": generate_kevin_en_course, "ja": generate_kevin_ja_course}.get(sub, generate_course)
+    for attempt in range(3):
+        course = normalize_course_quiz(make_course(client, chosen_video, topic_name, track))
+        if not has_bad_fill(course):
+            break
+        print(f"[{track.get('id')}] fill answer does not match its question, attempt {attempt + 1}/3")
+    course = drop_bad_fills(course)
     lesson = {
         "id": f"lesson-{slot_idx + 1}",
         "topicIndex": topic_idx,
@@ -475,7 +526,7 @@ def build_lesson_for_slot(client, slot_idx: int, topic_idx: int, topic_name: str
         "accent": ACCENTS[slot_idx % len(ACCENTS)],
         "video": chosen_video,
         "audit": chosen_audit,
-        "course": normalize_course_quiz(course),
+        "course": course,
     }
     if sub in ("en", "ja"):
         lesson["mode"] = f"kevin_{sub}"

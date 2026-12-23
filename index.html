@@ -772,7 +772,9 @@
           // 影片被 YouTube 下架的課（每日補課檢查後標成 retired）：不再從存貨拿出來
           RETIRED_LESSON_IDS = new Set();
           DELETED_LESSON_IDS = new Set();
+          SOURCE_QUIZ = {};
           data.tracks.forEach(t => {
+            [...(t.lessons || []), ...(t.autoPool || [])].forEach(l => { if (l && l.course && Array.isArray(l.course.quiz)) SOURCE_QUIZ[l.id] = JSON.parse(JSON.stringify(l.course.quiz)); });
             [...(t.lessons || []), ...(t.autoPool || [])].forEach(l => { if (l && l.retired) RETIRED_LESSON_IDS.add(l.id); if (l && l.retired && l.deleted) DELETED_LESSON_IDS.add(l.id); });
             if (Array.isArray(t.autoPool)) t.autoPool = t.autoPool.filter(l => l && !l.retired);
           });
@@ -989,7 +991,9 @@
       }
 
       state.masteredVocab = Object.assign({}, state.masteredVocab, remote.masteredVocab || {});
-      state.gradingFixes = Object.assign({}, state.gradingFixes || {}, remote.gradingFixes || {});
+      const localFixes = state.gradingFixes || {};
+      state.gradingFixes = Object.assign({}, localFixes, remote.gradingFixes || {});
+      Object.keys(localFixes).forEach(k => { if (localFixes[k] === "cleared") state.gradingFixes[k] = "cleared"; });
       state.removedLessonIds = Object.assign({}, state.removedLessonIds, remote.removedLessonIds || {});
       state.generatedNextFor = Object.assign({}, state.generatedNextFor, remote.generatedNextFor || {});
       state.monthlyReviewUnlocked = Object.assign({}, state.monthlyReviewUnlocked, remote.monthlyReviewUnlocked || {});
@@ -1057,6 +1061,39 @@
       return idx >= 0 ? "ABCD"[idx] : null;
     }
 
+    // 填空題判分：完整單字算對；題目有給部分字母時，只填缺的字母也算對（q.accept）
+    function isFillCorrect(q, raw) {
+      const norm = x => String(x == null ? "" : x).trim().toLowerCase();
+      const v = norm(raw);
+      if (!q || !v) return false;
+      const accept = Array.isArray(q.accept) ? q.accept : Object.values(q.accept || {});
+      return [q.answer, ...accept].some(a => norm(a) === v);
+    }
+
+    // 雲端存的課是當時的副本：填空題答案在 lessons.json 修正後，依相同題目更新副本
+    function refreshSavedFillAnswers() {
+      const copy = (dst, src) => {
+        if (!dst || !src || src.type !== "fill" || dst.question !== src.question) return;
+        dst.answer = src.answer;
+        if (src.accept) dst.accept = src.accept.slice(); else delete dst.accept;
+      };
+      const patch = l => {
+        const src = l && SOURCE_QUIZ[l.id];
+        if (!src || !l.course || !Array.isArray(l.course.quiz)) return;
+        l.course.quiz.forEach(q => {
+          const s = q && src.find(x => x.type === "fill" && x.question === q.question);
+          if (!s) return;
+          copy(q, s);
+          copy(q.retest, s.retest);
+        });
+      };
+      TRACKS.forEach(t => {
+        (t.lessons || []).forEach(patch);
+        const raw = state.generatedLessonsByTrack[t.id];
+        (Array.isArray(raw) ? raw : Object.values(raw || {})).forEach(patch);
+      });
+    }
+
     function fixChoiceAnswer(q) {
       const letter = letterOfChoice(q);
       if (letter && q.answer !== letter) q.answer = letter;
@@ -1068,6 +1105,7 @@
       let changed = false;
       if (!state.gradingFixes || typeof state.gradingFixes !== "object") state.gradingFixes = {};
       const fixes = state.gradingFixes;
+      refreshSavedFillAnswers();
       Object.keys(state.monthlyWrongBank || {}).forEach(mk => {
         const lst = state.monthlyWrongBank[mk];
         if (!Array.isArray(lst)) return;
@@ -1084,21 +1122,30 @@
           if (!quiz.length) return;
           const flip = (map, key, qq, statType, markKey) => {
             const rec = map[key];
-            if (!rec || rec.correct || !qq || !Array.isArray(qq.options) || !qq.options.length) return;
-            if (String(rec.picked) !== String(qq.answer)) return;
+            if (!rec || rec.correct || !qq) return;
+            if (statType === "fill") {
+              if (!isFillCorrect(qq, rec.picked)) return;
+            } else {
+              if (!Array.isArray(qq.options) || !qq.options.length) return;
+              if (String(rec.picked) !== String(qq.answer)) return;
+            }
             rec.correct = true;
             changed = true;
             const fk = `${l.id}::${markKey}`;
             if (!fixes[fk]) {
-              fixes[fk] = true;
-              const st = state.errorStatsByTrack[t.id];
-              if (st && st[statType] && st[statType].errors > 0) st[statType].errors -= 1;
+              // 只記下「這一次是誤判」，顯示統計時再扣（getShownErrorStats）；直接改次數會被其他裝置的舊紀錄同步蓋回來
+              fixes[fk] = `${t.id}|${statType}`;
             }
           };
           if (state.quizAnswers[l.id]) {
             const ans = toAnswerMap(state.quizAnswers[l.id]);
             quiz.forEach((q, i) => flip(ans, String(i), q, q.type, String(i)));
             state.quizAnswers[l.id] = ans;
+            const right = quiz.filter((q, i) => ans[i] && ans[i].correct).length;
+            if (quiz.some((q, i) => fixes[`${l.id}::${i}`]) && right > (state.bestScores[l.id] || 0)) {
+              state.bestScores[l.id] = right;
+              changed = true;
+            }
           }
           const rs = state.retestState[l.id];
           if (rs && rs.answers) {
@@ -1107,6 +1154,19 @@
             rs.answers = ra;
           }
         });
+      });
+      // 填空題已改判答對 → 從錯題庫移除（其他裝置同步回來的舊紀錄也一併清掉）
+      Object.keys(state.monthlyWrongBank || {}).forEach(mk => {
+        const lst = state.monthlyWrongBank[mk];
+        if (!Array.isArray(lst)) return;
+        const kept = lst.filter(it => {
+          const m = it && it.type === "fill" && String(it.uid || "").match(/^.+?::(.+)::(\d+)(-retest)?$/);
+          if (!m || !fixes[`${m[1]}::${m[2]}${m[3] || ""}`]) return true;
+          const rs = state.retestState[m[1]];
+          const rec = toAnswerMap(m[3] ? (rs && rs.answers) : state.quizAnswers[m[1]])[m[2]];
+          return !(rec && rec.correct);
+        });
+        if (kept.length !== lst.length) { state.monthlyWrongBank[mk] = kept; changed = true; }
       });
       if (changed) saveState();
       return changed;
@@ -1366,6 +1426,28 @@
         state.errorStatsByTrack[tid] = createEmptyErrorStats();
       }
       return state.errorStatsByTrack[tid];
+    }
+
+    // 顯示用的錯題統計：原始次數扣掉已改判答對的誤判題
+    function getShownErrorStats(trackId) {
+      const tid = trackId || ACTIVE_TRACK_ID || "default";
+      const out = JSON.parse(JSON.stringify(getTrackErrorStats(tid)));
+      Object.keys(state.gradingFixes || {}).forEach(fk => {
+        // 舊版標記是 true，當時只有 Kevin 班第 8 回的日語題
+        const v = state.gradingFixes[fk] === true ? "kevin-en-ja|ja_mcq" : String(state.gradingFixes[fk]);
+        const [t, type] = v.split("|");
+        if (t === tid && out[type]) out[type].errors = Math.max(0, (out[type].errors || 0) - 1);
+      });
+      return out;
+    }
+
+    // 清除統計時，之前的誤判標記也不再扣，否則會少算之後真正的錯題
+    function clearTrackErrorStats(tid) {
+      state.errorStatsByTrack[tid] = createEmptyErrorStats();
+      Object.keys(state.gradingFixes || {}).forEach(fk => {
+        const v = state.gradingFixes[fk] === true ? "kevin-en-ja|ja_mcq" : String(state.gradingFixes[fk]);
+        if (v.split("|")[0] === tid) state.gradingFixes[fk] = "cleared";
+      });
     }
 
     function getTrackQuestionTypes(trackId) {
@@ -2140,7 +2222,7 @@
         titleEl.textContent = `📊 錯誤題型與錯誤率（${activeTrack.name}）`;
       }
       const qTypes = getTrackQuestionTypes(ACTIVE_TRACK_ID);
-      const trackStats = getTrackErrorStats(ACTIVE_TRACK_ID);
+      const trackStats = getShownErrorStats(ACTIVE_TRACK_ID);
       const container = document.getElementById("inline-error-stats");
       container.className = qTypes.length === 3 ? "grid grid-cols-1 sm:grid-cols-3 gap-2.5" : "grid grid-cols-2 lg:grid-cols-4 gap-2.5";
       container.innerHTML = "";
@@ -2291,7 +2373,7 @@
               showToast("請先輸入英文單字再送出！");
               return;
             }
-            const isCorrect = raw.toLowerCase() === q.answer.toLowerCase();
+            const isCorrect = isFillCorrect(q, raw);
             submitQuizAnswer(lesson, idx, raw, isCorrect);
           };
           checkFillBtn.addEventListener("click", handleFill);
@@ -2726,7 +2808,7 @@
             fillBtn.addEventListener("click", () => {
               const raw = fillInput.value.trim();
               if (!raw) return;
-              const isCorrect = raw.toLowerCase() === String(q.answer).trim().toLowerCase();
+              const isCorrect = isFillCorrect(q, raw);
               if (!state.monthlyReviewAnswers[info.monthKey]) state.monthlyReviewAnswers[info.monthKey] = {};
               state.monthlyReviewAnswers[info.monthKey][item.uid] = { picked: raw, correct: isCorrect };
               saveState();
@@ -2973,7 +3055,7 @@
               showToast("請先輸入英文單字再送出！");
               return;
             }
-            const isCorrect = raw.toLowerCase() === rq.answer.toLowerCase();
+            const isCorrect = isFillCorrect(rq, raw);
             submitRetestAnswer(lesson, origIdx, raw, isCorrect);
           };
           fillBtn.addEventListener("click", handleFill);
@@ -3048,7 +3130,7 @@
         tabsEl.innerHTML = "";
         TRACKS.forEach(t => {
           const isSel = t.id === state.errorModalTrackId;
-          const tStats = getTrackErrorStats(t.id);
+          const tStats = getShownErrorStats(t.id);
           const qTypes = getTrackQuestionTypes(t.id);
           const tErrs = qTypes.reduce((sum, qt) => sum + ((tStats[qt.key] && tStats[qt.key].errors) || 0), 0);
           const btn = document.createElement("button");
@@ -3066,7 +3148,7 @@
 
       const curTrack = TRACKS.find(t => t.id === state.errorModalTrackId) || { name: "目前專案" };
       const qTypes = getTrackQuestionTypes(state.errorModalTrackId);
-      const trackStats = getTrackErrorStats(state.errorModalTrackId);
+      const trackStats = getShownErrorStats(state.errorModalTrackId);
 
       let totalAttempts = 0;
       let totalErrors = 0;
@@ -3130,6 +3212,7 @@
 
     // ===== 各班主題表（資料來自 config.json，與自動補課用的是同一份清單）=====
     let TRACK_TOPIC_STATS = {};
+    let SOURCE_QUIZ = {}; // lessons.json 裡每課的題目，用來更新雲端副本的填空題答案
     let RETIRED_LESSON_IDS = new Set();
     let DELETED_LESSON_IDS = new Set(); // 家長指定刪除的課：作答過也從清單拿掉（作答與錯題紀錄保留）
     let TOPIC_CONFIG = null;
@@ -3359,7 +3442,7 @@
       });
 
       document.getElementById("btn-clear-stats").addEventListener("click", () => {
-        state.errorStatsByTrack[ACTIVE_TRACK_ID] = createEmptyErrorStats();
+        clearTrackErrorStats(ACTIVE_TRACK_ID);
         saveState();
         renderErrorAnalyticsStrip();
         showToast("已清除目前專案的錯題統計紀錄。");
@@ -3369,7 +3452,7 @@
       if (modalClearBtn) {
         modalClearBtn.addEventListener("click", () => {
           const tid = state.errorModalTrackId || ACTIVE_TRACK_ID;
-          state.errorStatsByTrack[tid] = createEmptyErrorStats();
+          clearTrackErrorStats(tid);
           saveState();
           renderErrorAnalyticsStrip();
           renderErrorReportModal(tid);

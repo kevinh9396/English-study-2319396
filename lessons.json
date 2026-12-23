@@ -1267,17 +1267,23 @@
               {
                 "type": "fill",
                 "question": "Keep the plate c_ean.",
-                "answer": "l",
+                "answer": "clean",
                 "explain_zh": "拼字練習：clean（乾淨的）中間缺 l。",
                 "review_zh": "複習：clean 的拼法是 c-l-e-a-n。",
                 "retest": {
                   "question": "The table is d_rty.",
-                  "answer": "i",
+                  "answer": "dirty",
                   "explain_zh": "拼字練習：dirty（髒的）中間缺 i。",
                   "review_zh": "複習：dirty 的拼法是 d-i-r-t-y。",
                   "retest": null,
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "i"
+                  ]
+                },
+                "accept": [
+                  "l"
+                ]
               },
               {
                 "type": "ja_mcq",
@@ -1531,15 +1537,21 @@
               {
                 "type": "fill",
                 "question": "The w______ is nice today.",
-                "answer": "eather",
+                "answer": "weather",
                 "explain_zh": "句子缺少 weather（天氣）這個字。",
                 "review_zh": "複習：weather 是天氣的意思。",
                 "retest": {
                   "question": "Spring is a green s______.",
-                  "answer": "eason",
+                  "answer": "season",
                   "explain_zh": "句子缺少 season（季節）這個字。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "eason"
+                  ]
+                },
+                "accept": [
+                  "eather"
+                ]
               },
               {
                 "type": "ja_mcq",
@@ -1799,8 +1811,14 @@
                   "question": "He loves modern d____n. (請填入正確單字)",
                   "answer": "design",
                   "explain_zh": "d-e-s-i-g-n 意思是設計。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "esig"
+                  ]
+                },
+                "accept": [
+                  "rchi"
+                ]
               },
               {
                 "type": "ja_mcq",
@@ -2053,15 +2071,21 @@
               {
                 "type": "fill",
                 "question": "中翻英填空：這是一個好風箏。 This is a good k_te.",
-                "answer": "i",
+                "answer": "kite",
                 "explain_zh": "正確拼字為 kite（風箏）。",
                 "review_zh": "複習重點：kite 拼法為 k-i-t-e。",
                 "retest": {
                   "question": "中翻英填空：放風箏。 Fly a k_te.",
-                  "answer": "i",
+                  "answer": "kite",
                   "explain_zh": "正確單字是 kite。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "i"
+                  ]
+                },
+                "accept": [
+                  "i"
+                ]
               },
               {
                 "type": "ja_mcq",
@@ -2317,15 +2341,22 @@
               {
                 "type": "fill",
                 "question": "Tom eats a healthy b _ _ _ k f a s t.",
-                "answer": "r",
+                "answer": "breakfast",
                 "explain_zh": "單字為 breakfast（早餐），缺空的字母是 r。",
                 "review_zh": "複習：breakfast 的拼法為 b-r-e-a-k-f-a-s-t。",
                 "retest": {
                   "question": "Anna follows a daily s c _ e d u l e.",
-                  "answer": "h",
+                  "answer": "schedule",
                   "explain_zh": "單字為 schedule（行程表），缺空的字母是 h。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "h"
+                  ]
+                },
+                "accept": [
+                  "r",
+                  "rea"
+                ]
               },
               {
                 "type": "ja_mcq",
@@ -2583,8 +2614,14 @@
                   "question": "中翻英填空：狗睡著了 -> The dog is a_____.",
                   "answer": "asleep",
                   "explain_zh": "asleep 是「睡著的」。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "sleep"
+                  ]
+                },
+                "accept": [
+                  "outine"
+                ]
               },
               {
                 "type": "ja_mcq",
@@ -3458,8 +3495,14 @@
                   "answer": "flee",
                   "explain_zh": "句意為「戰爭使他們從家鄉逃離」。flee 是逃跑的意思。",
                   "review_zh": "複習：f-l-e-e 拼寫為 flee（逃離）。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "lee"
+                  ]
+                },
+                "accept": [
+                  "order"
+                ]
               }
             ]
           },
@@ -3686,8 +3729,14 @@
                   "answer": "hope",
                   "explain_zh": "句意為「即使在黑暗的時刻，他們也從未失去希望。」首字母 h 開頭的名詞是 hope。",
                   "review_zh": "複習代表「希望」的名詞是 hope。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "ope"
+                  ]
+                },
+                "accept": [
+                  "scape"
+                ]
               }
             ]
           }
@@ -3898,15 +3947,23 @@
               {
                 "type": "fill",
                 "question": "They want to e _ _ _ p e from war. (請填入正確單字拼寫)",
-                "answer": "scape",
+                "answer": "escape",
                 "explain_zh": "完整單字為 escape，意思是逃跑。",
                 "review_zh": "複習：escape 是逃跑的意思。",
                 "retest": {
                   "question": "They crossed the b _ _ d _ r safely. (請填入正確單字拼寫)",
-                  "answer": "or",
+                  "answer": "border",
                   "explain_zh": "完整單字為 border，意思是邊界。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "or",
+                    "ore"
+                  ]
+                },
+                "accept": [
+                  "sca",
+                  "scape"
+                ]
               }
             ]
           }
@@ -4127,8 +4184,14 @@
                   "question": "They had great h_ _ _ (希望) for a better future.",
                   "answer": "hope",
                   "explain_zh": "空格應填入 hope（希望）。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "ope"
+                  ]
+                },
+                "accept": [
+                  "reedom"
+                ]
               }
             ]
           }
@@ -4343,8 +4406,14 @@
                   "question": "He wanted to e______ the war zone.",
                   "answer": "escape",
                   "explain_zh": "句意為『他想要逃離戰區』，填入 escape。",
-                  "type": "fill"
-                }
+                  "type": "fill",
+                  "accept": [
+                    "scape"
+                  ]
+                },
+                "accept": [
+                  "scape"
+                ]
               }
             ]
           }
@@ -6552,8 +6621,14 @@
                   "type": "fill",
                   "question": "人工智慧的發展可能會超越人類的預期。（提示：o___）",
                   "answer": "outpace",
-                  "explain_zh": "outpace 意指在速度上領先或超越。"
-                }
+                  "explain_zh": "outpace 意指在速度上領先或超越。",
+                  "accept": [
+                    "utpace"
+                  ]
+                },
+                "accept": [
+                  "utpace"
+                ]
               }
             ]
           },
@@ -6894,11 +6969,17 @@
                 "retest": {
                   "type": "fill",
                   "question": "請填入適當單字：Time_______ is very important when managing a busy project.",
-                  "answer": "keeping",
+                  "answer": "Timekeeping",
                   "explain_zh": "句意為「在管理繁忙的專案時，時間掌控非常重要。」，搭配字為 timekeeping。",
                   "review_zh": "複習：timekeeping 意指時間掌控與守時。",
-                  "retest": null
-                }
+                  "retest": null,
+                  "accept": [
+                    "keeping"
+                  ]
+                },
+                "accept": [
+                  "unctuality"
+                ]
               }
             ]
           },
