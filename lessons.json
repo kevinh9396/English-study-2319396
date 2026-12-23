@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 52,
-  "dateLabel": "2026-12-22",
+  "dateLabel": "2026-12-23",
   "tracks": [
     {
       "id": "a2-junior",
@@ -2348,6 +2348,265 @@
                   ],
                   "answer": "A",
                   "explain_zh": "「おやすみ」意思是晚安。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-junior-gen-10",
+          "topicIndex": 10,
+          "dayLabel": "第 10 回",
+          "topicName": "數字時間與日常作息",
+          "emoji": "⏰",
+          "accent": "indigo",
+          "video": {
+            "videoId": "HGSQugAarH4",
+            "url": "https://www.youtube.com/watch?v=HGSQugAarH4",
+            "title": "BEGINNER ENGLISH STORY 👧 Sophie's Daily Routine 👧 A2 - B1 | Level 4 | English Listening Practice",
+            "channel": "Lovely English Stories"
+          },
+          "audit": {
+            "duration_mmss": "09:28",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "這部影片是一則專為A2級別英語初學者設計的短篇故事，講述主角蘇菲（Sophie）的日常作息。影片透過生動的朗讀與精美圖片，帶領學習者認識日常生活的相關英文單字。最後還詳細解說了故事中出現的多個實用單字與片語，幫助學習者有效擴充字彙量。",
+            "key_english_words_heard": [
+              "routine",
+              "breakfast",
+              "school",
+              "homework",
+              "shower",
+              "cereal"
+            ],
+            "sample_lines_heard": [
+              "Sophie is 16 years old and is in her final year of school.",
+              "Every morning, Sophie wakes up at 7 o'clock.",
+              "At school, Sophie studies different subjects like English, Maths, Science, and History."
+            ],
+            "video_main_subject": "A2 Beginner English Story about daily routine",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：蘇菲每天早上幾點起床？",
+            "funny_point_zh": "影片裡介紹單字的方式很有趣，甚至連「歷史」和「故事」的差別都特別說明了呢！",
+            "vocab": [
+              {
+                "word": "routine",
+                "kk": "/ruˈtin/",
+                "zh": "日常作息",
+                "example": "My routine is busy.",
+                "example_zh": "我的日常作息很忙。"
+              },
+              {
+                "word": "cereal",
+                "kk": "/ˈsɪriəl/",
+                "zh": "麥片",
+                "example": "He eats cereal daily.",
+                "example_zh": "他每天吃麥片。"
+              },
+              {
+                "word": "customers",
+                "kk": "/ˈkʌstəmərz/",
+                "zh": "顧客",
+                "example": "She helps customers.",
+                "example_zh": "她幫助顧客。"
+              },
+              {
+                "word": "asleep",
+                "kk": "/əˈslip/",
+                "zh": "睡著的",
+                "example": "The dog is asleep.",
+                "example_zh": "狗睡著了。"
+              },
+              {
+                "word": "relax",
+                "kk": "/rɪˈlæks/",
+                "zh": "放鬆",
+                "example": "They relax at home.",
+                "example_zh": "他們在家放鬆。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "いぬ",
+                "romaji": "inu",
+                "zh": "狗",
+                "emoji": "🐶"
+              },
+              {
+                "kana": "ねこ",
+                "romaji": "neko",
+                "zh": "貓",
+                "emoji": "🐱"
+              },
+              {
+                "kana": "あさ",
+                "romaji": "asa",
+                "zh": "早晨",
+                "emoji": "🌅"
+              }
+            ],
+            "pattern": {
+              "en": "She wakes up at seven o'clock every morning.",
+              "zh": "她每天早上七點醒來。"
+            },
+            "dialogue": [
+              {
+                "speaker": "A",
+                "en": "What time is it?",
+                "zh": "幾點了？"
+              },
+              {
+                "speaker": "B",
+                "en": "It is seven o'clock.",
+                "zh": "現在七點。"
+              },
+              {
+                "speaker": "A",
+                "en": "Do you eat cereal?",
+                "zh": "你吃麥片嗎？"
+              },
+              {
+                "speaker": "B",
+                "en": "Yes, I do.",
+                "zh": "是的，我吃。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "My routine is busy.",
+                "question_zh": "聽力測驗：這句話是什麼意思？",
+                "options": [
+                  "A. 我的日常作息很忙。",
+                  "B. 我的貓在睡覺。",
+                  "C. 她喜歡吃麥片。"
+                ],
+                "answer": "A",
+                "explain_zh": "My routine is busy 意思是「我的日常作息很忙」。",
+                "review_zh": "複習：routine 指的是日常作息。",
+                "retest": {
+                  "listen_en": "He eats cereal daily.",
+                  "question_zh": "聽力測驗：這句話是什麼意思？",
+                  "options": [
+                    "A. 他每天吃麥片。",
+                    "B. 他幫忙顧客。",
+                    "C. 他在商店放鬆。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "He eats cereal daily 意思是「他每天吃麥片」。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "She helps customers.",
+                "question_zh": "聽力測驗：這句話是什麼意思？",
+                "options": [
+                  "A. 她吃麥片。",
+                  "B. 她幫助顧客。",
+                  "C. 她在房間睡覺。"
+                ],
+                "answer": "B",
+                "explain_zh": "She helps customers 意思是「她幫助顧客」。",
+                "review_zh": "複習：customer 是指顧客。",
+                "retest": {
+                  "listen_en": "The dog is asleep.",
+                  "question_zh": "聽力測驗：這句話是什麼意思？",
+                  "options": [
+                    "A. 狗睡著了。",
+                    "B. 貓在吃東西。",
+                    "C. 狗很忙。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "The dog is asleep 意思是「狗睡著了」。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「放鬆」的英文單字：",
+                "options": [
+                  "A. relax",
+                  "B. asleep",
+                  "C. cereal"
+                ],
+                "answer": "A",
+                "explain_zh": "relax 是「放鬆」，asleep 是「睡著的」，cereal 是「麥片」。",
+                "review_zh": "複習：relax 代表休息與放鬆。",
+                "retest": {
+                  "question": "選出「麥片」的英文單字：",
+                  "options": [
+                    "A. routine",
+                    "B. cereal",
+                    "C. customer"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "cereal 是「麥片」。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「睡著的」的英文單字：",
+                "options": [
+                  "A. asleep",
+                  "B. routine",
+                  "C. relax"
+                ],
+                "answer": "A",
+                "explain_zh": "asleep 表示「睡著的」。",
+                "review_zh": "複習：asleep 形容進入睡眠狀態。",
+                "retest": {
+                  "question": "選出「日常作息」的英文單字：",
+                  "options": [
+                    "A. relax",
+                    "B. routine",
+                    "C. asleep"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "routine 指「日常作息」。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "中翻英填空：我的日常作息很忙 -> My r______ is busy.",
+                "answer": "routine",
+                "explain_zh": "routine 是「日常作息」。",
+                "review_zh": "複習：routine 拼法為 r-o-u-t-i-n-e。",
+                "retest": {
+                  "question": "中翻英填空：狗睡著了 -> The dog is a_____.",
+                  "answer": "asleep",
+                  "explain_zh": "asleep 是「睡著的」。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「いぬ」是什麼意思？",
+                "options": [
+                  "A. 貓",
+                  "B. 狗",
+                  "C. 早晨"
+                ],
+                "answer": "B",
+                "explain_zh": "いぬ (inu) 的意思是「狗」。",
+                "review_zh": "複習：いぬ對應到狗狗 🐶。",
+                "retest": {
+                  "question": "日文「ねこ」是什麼意思？",
+                  "options": [
+                    "A. 貓",
+                    "B. 狗",
+                    "C. 早晨"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "ねこ (neko) 的意思是「貓」。",
+                  "type": "ja_mcq"
                 }
               }
             ]
@@ -6997,6 +7256,616 @@
             ]
           },
           "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-17",
+          "topicIndex": 8,
+          "dayLabel": "第 17 回・中高級英語",
+          "topicName": "科技與 AI 趨勢",
+          "emoji": "🚀",
+          "accent": "indigo",
+          "video": {
+            "videoId": "RzkD_rTEBYs",
+            "url": "https://www.youtube.com/watch?v=RzkD_rTEBYs",
+            "title": "How will AI change the world?",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "05:57",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "本影片探討人工智慧的發展及其對人類社會與經濟帶來的潛在影響。講者指出，若AI系統擁有固定目標卻缺乏人類對宏觀道德的理解，可能引發災難性後果。最後，影片反思了當我們過度依賴機器時，如何確保人類文明的持續性與價值。",
+            "key_english_words_heard": [
+              "artificial intelligence",
+              "objective",
+              "algorithm",
+              "technological unemployment",
+              "General Purpose AI"
+            ],
+            "sample_lines_heard": [
+              "In the coming years artificial intelligence is probably going to change your life.",
+              "There's a big difference between asking a human to do something and giving that as the objective to an AI system.",
+              "The actual date of arrival of general purpose AI, you're not going to be able to pinpoint."
+            ],
+            "video_main_subject": "AI development and its impact on society and employment",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：AI 專家 Stuart Russell 提到，當人類要求機器執行任務時，最常出現的根本問題是什麼？",
+            "funny_point_zh": "影片用幽默的比喻說明：如果 AI 的目標是泡咖啡，它可能會為了完成任務而把全台灣的咖啡館都毀掉，諷刺 AI 缺乏人類的常識與彈性。",
+            "vocab": [
+              {
+                "word": "artificial intelligence",
+                "kk": "/ˌɑːrtɪˈfɪʃəl ɪnˈtelɪdʒəns/",
+                "zh": "人工智慧",
+                "example": "Artificial intelligence is changing the way we work.",
+                "example_zh": "人工智慧正在改變我們的工作方式。"
+              },
+              {
+                "word": "technological unemployment",
+                "kk": "/ˌteknəˈlɑːdʒɪkəl ˌʌnɪmˈplɔɪmənt/",
+                "zh": "科技性失業",
+                "example": "Technological unemployment worries many modern workers today.",
+                "example_zh": "科技性失業讓許多現代勞工感到擔憂。"
+              },
+              {
+                "word": "general-purpose AI",
+                "kk": "/ˈdʒenrəl ˈpɜːrpəs eɪ aɪ/",
+                "zh": "通用人工智慧",
+                "example": "General-purpose AI can perform many different tasks.",
+                "example_zh": "通用人工智慧能夠執行許多不同的任務。"
+              },
+              {
+                "word": "objective",
+                "kk": "/əbˈdʒektɪv/",
+                "zh": "目標、目的",
+                "example": "We need to clearly define the project objective first.",
+                "example_zh": "我們需要先清楚定義專案目標。"
+              },
+              {
+                "word": "uncertainty",
+                "kk": "/ʌnˈsɜːrtnti/",
+                "zh": "不確定性",
+                "example": "Market uncertainty makes investors feel very cautious.",
+                "example_zh": "市場的不確定性讓投資人感到十分謹慎。"
+              },
+              {
+                "word": "automate",
+                "kk": "/ˈɔːtəmeɪt/",
+                "zh": "自動化",
+                "example": "The company plans to automate its warehouse operations.",
+                "example_zh": "公司計畫將其倉庫作業自動化。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "There is a big difference between ___ and ___",
+                "zh": "……與……之間有很大的差異",
+                "explain": "可用於商業簡報或正式討論中，對比兩個概念或做法的不同。",
+                "example_en": "There is a big difference between asking someone to help and giving that as a strict rule.",
+                "example_zh": "要求某人幫忙與將其作為嚴格規定之間有很大的差異。"
+              },
+              {
+                "pattern": "The problem with ___ is that ___",
+                "zh": "……的問題在於……",
+                "explain": "常用於分析問題核心，點出某個系統或方案的盲點。",
+                "example_en": "The problem with current AI systems is that they have fixed objectives.",
+                "example_zh": "目前 AI 系統的問題在於它們擁有固定的目標。"
+              }
+            ],
+            "pattern": {
+              "en": "There is a big difference between ___ and ___",
+              "zh": "……與……之間有很大的差異"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "There is a big difference between asking a human and giving that as an objective.",
+                "question_zh": "根據影片，要求人類做事與給予 AI 目標之間的最大差異是什麼？",
+                "options": [
+                  "A. 人類通常知道自己不知道所有事，而目前 AI 具有固定的目標設定",
+                  "B. AI 的工作速度比人類快好幾倍",
+                  "C. 人類需要更高的薪水來完成任務"
+                ],
+                "answer": "A",
+                "explain_zh": "影片提到人類知道自己有盲點，而傳統 AI 系統被賦予了固定且唯一的目標，缺乏人類的彈性與常識。",
+                "review_zh": "複習重點：人類懂得質疑，但傳統 AI 只有固定目標。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Humans often know that they do not know all the things we care about.",
+                  "question_zh": "講者提到人類相較於 AI 的特點是什麼？",
+                  "options": [
+                    "A. 人類知道自己無法掌握所有關心的事",
+                    "B. 人類永遠不會犯錯",
+                    "C. 人類可以同時執行無限個任務"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "講者指出人類通常知道自己並不知道所有我們在乎的事，因此會有懷疑與調整的彈性。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What did John McCarthy suggest about general-purpose AI?",
+                "options": [
+                  "A. It will arrive in less than a year.",
+                  "B. It will need several Einsteins and 5 to 500 years.",
+                  "C. It will never be invented."
+                ],
+                "answer": "B",
+                "explain_zh": "人工智慧先驅約翰·麥卡錫（John McCarthy）認為需要 5 到 500 年以及好幾位愛因斯坦才能實現通用 AI。",
+                "review_zh": "複習重點：AI 先驅評估通用 AI 需要數百年與多位愛因斯坦。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "According to John McCarthy, when might general-purpose AI arrive?",
+                  "options": [
+                    "A. Between 5 and 500 years",
+                    "B. Next decade",
+                    "C. Tomorrow"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "約翰·麥卡錫預估時間點大約在 5 到 500 年之間。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What is the main theme of E.M. Forster's 'The Machine Stops' mentioned in the video?",
+                "options": [
+                  "A. Machines will help humans travel faster in space.",
+                  "B. Handing over civilization to machines makes humans lose the incentive to understand it.",
+                  "C. Machines will replace all animals on Earth."
+                ],
+                "answer": "B",
+                "explain_zh": "小說《機器停運》探討當人類把文明交給機器管理後，就會失去理解與傳承文明的動力。",
+                "review_zh": "複習重點：過度依賴機器會讓人們喪失理解文明的動力。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What happens when humans hand over civilization to machines, according to the video?",
+                  "options": [
+                    "A. Humans lose the incentive to understand it themselves",
+                    "B. Humans become much smarter",
+                    "C. Society becomes completely peaceful immediately"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片強調當文明交給機器後，人類便失去親自理解與教導下一代的動力。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The problem with the way we build AI systems now is that we give them a fixed ___.",
+                "answer": "objective",
+                "explain_zh": "句型與原意：目前建立 AI 系統的問題在於我們給了它們固定的「目標（objective）」。",
+                "review_zh": "複習重點：固定目標（fixed objective）是目前 AI 設計的盲點。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Algorithms require us to specify everything in the ___.",
+                  "answer": "objective",
+                  "explain_zh": "演算法要求我們在目標（objective）中詳細指定一切。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-18",
+          "topicIndex": 0,
+          "dayLabel": "第 18 回・極簡零基礎日語",
+          "topicName": "平假名 あ行（あいうえお）",
+          "emoji": "👋",
+          "accent": "amber",
+          "video": {
+            "videoId": "LhI5LNl22gs",
+            "url": "https://www.youtube.com/watch?v=LhI5LNl22gs",
+            "title": "Hiragana Lesson 1 - A I U E O",
+            "channel": "JapanSocietyNYC"
+          },
+          "audit": {
+            "duration_mmss": "01:36",
+            "cefr_level": "A1",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片為日語平假名教學第一課，介紹了「あいうえお」五個基本母音。每ㄧ個字都搭配相關的單字、圖片以及筆順說明。最後進行了綜合複習，幫助初學者加深印象。",
+            "key_english_words_heard": [
+              "Hiragana",
+              "Lesson",
+              "Rain",
+              "Strawberry",
+              "Rabbit",
+              "Pencil",
+              "Dessert"
+            ],
+            "sample_lines_heard": [
+              "Hiragana Lesson 1",
+              "Ame, rain",
+              "Ichigo, strawberry"
+            ],
+            "video_main_subject": "Hiragana Lesson 1 - あいうえお",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡是怎麼唸「あ」「い」「う」「え」「お」這五個聲音的。",
+            "funny_point_zh": "學會這五個母音，日文的發音就已經掌握一半囉！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "あめ",
+                "romaji": "a-me",
+                "zh": "雨",
+                "emoji": "🌧️"
+              },
+              {
+                "kana": "いちご",
+                "romaji": "i-chi-go",
+                "zh": "草莓",
+                "emoji": "🍓"
+              },
+              {
+                "kana": "うさぎ",
+                "romaji": "u-sa-gi",
+                "zh": "兔子",
+                "emoji": "🐰"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "あめだ",
+                "romaji": "a-me-da",
+                "zh": "下雨了（看到下雨時的日常短句）"
+              }
+            ],
+            "ja_tip": "寫「あ」和「お」時要注意筆畫順序，多練習幾次就不會寫反囉！",
+            "ja_kana": [
+              {
+                "char": "あ",
+                "romaji": "a",
+                "from_word": "あめ（雨）",
+                "mnemonic": "像一個『安』字被簡化，念做「ㄚ」。"
+              },
+              {
+                "char": "い",
+                "romaji": "i",
+                "from_word": "いちご（草莓）",
+                "mnemonic": "像兩個人站在一起，念做「一」。"
+              },
+              {
+                "char": "う",
+                "romaji": "u",
+                "from_word": "うさぎ（兔子）",
+                "mnemonic": "像一個勾子，念做「ㄨ」。"
+              },
+              {
+                "char": "え",
+                "romaji": "e",
+                "from_word": "えんぴつ（鉛筆）",
+                "mnemonic": "像曲折的樓梯，念做「ㄝ」。"
+              },
+              {
+                "char": "お",
+                "romaji": "o",
+                "from_word": "おかし（點心）",
+                "mnemonic": "像一個人戴著帽子，念做「ㄛ」。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "請選出平假名「あ」的正確讀音：",
+                "options": [
+                  "A. a",
+                  "B. i",
+                  "C. u"
+                ],
+                "answer": "A",
+                "explain_zh": "「あ」對應的羅馬字與讀音是「a」。",
+                "review_zh": "「あ」就像「ㄚ」的聲音，例如雨「あめ」。",
+                "retest": {
+                  "question": "請問平假名「あ」的讀音是什麼？",
+                  "options": [
+                    "A. i",
+                    "B. a",
+                    "C. o"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "「あ」是あ行第一個字，唸作「a」。",
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請選出平假名「い」的正確讀音：",
+                "options": [
+                  "A. e",
+                  "B. u",
+                  "C. i"
+                ],
+                "answer": "C",
+                "explain_zh": "「い」對應的羅馬字與讀音是「i」。",
+                "review_zh": "「い」的聲音像「一」，例如草莓「いちご」。",
+                "retest": {
+                  "question": "請問平假名「い」的讀音是什麼？",
+                  "options": [
+                    "A. i",
+                    "B. a",
+                    "C. e"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「い」唸作「i」。",
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請選出平假名「う」的正確讀音：",
+                "options": [
+                  "A. o",
+                  "B. u",
+                  "C. a"
+                ],
+                "answer": "B",
+                "explain_zh": "「う」對應的羅馬字與讀音是「u」。",
+                "review_zh": "「う」的聲音像「ㄨ」，例如兔子「うさぎ」。",
+                "retest": {
+                  "question": "請問平假名「う」的讀音是什麼？",
+                  "options": [
+                    "A. u",
+                    "B. i",
+                    "C. o"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「う」唸作「u」。",
+                  "type": "ja_mcq"
+                }
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "あ",
+                "romaji": "a",
+                "from_word": "あめ（雨）",
+                "mnemonic": "像一個『安』字被簡化，念做「ㄚ」。"
+              },
+              {
+                "kana": "い",
+                "romaji": "i",
+                "from_word": "いちご（草莓）",
+                "mnemonic": "像兩個人站在一起，念做「一」。"
+              },
+              {
+                "kana": "う",
+                "romaji": "u",
+                "from_word": "うさぎ（兔子）",
+                "mnemonic": "像一個勾子，念做「ㄨ」。"
+              },
+              {
+                "kana": "え",
+                "romaji": "e",
+                "from_word": "えんぴつ（鉛筆）",
+                "mnemonic": "像曲折的樓梯，念做「ㄝ」。"
+              },
+              {
+                "kana": "お",
+                "romaji": "o",
+                "from_word": "おかし（點心）",
+                "mnemonic": "像一個人戴著帽子，念做「ㄛ」。"
+              }
+            ],
+            "ja_tip_zh": "寫「あ」和「お」時要注意筆畫順序，多練習幾次就不會寫反囉！"
+          },
+          "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-19",
+          "topicIndex": 10,
+          "dayLabel": "第 19 回・中高級英語",
+          "topicName": "健康與心理",
+          "emoji": "⏰",
+          "accent": "indigo",
+          "video": {
+            "videoId": "LpSDuDIaBGk",
+            "url": "https://www.youtube.com/watch?v=LpSDuDIaBGk",
+            "title": "Why Social Health Is Key to Happiness and Longevity | Kasley Killam | TED",
+            "channel": "TED"
+          },
+          "audit": {
+            "duration_mmss": "09:35",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "講者Kasley Killam在演講中探討了社會健康（social health）的重要性，指出人際關係對健康和壽命的深遠影響。她分享了全球孤獨危機的現狀，強調建立社交連結對於身心健康不可或缺。最後，她提出了「5-3-1原則」，鼓勵大家積極主動地維護並加強人際關係。",
+            "key_english_words_heard": [
+              "social health",
+              "dementia",
+              "lonely",
+              "relationships",
+              "longevity",
+              "community",
+              "connection",
+              "guideline"
+            ],
+            "sample_lines_heard": [
+              "So, a couple years ago, a woman I know who I'll call Maya went through a lot of big changes in a short amount of time.",
+              "Social health is the missing pillar.",
+              "So if you're not sure where to start, try the 5-3-1 guideline from my book."
+            ],
+            "video_main_subject": "social health and human connection",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：講者提到全球有多少比例的人口感覺孤獨？",
+            "funny_point_zh": "講者在尾聲自爆她口中的「瑪雅」其實就是她本人，巧妙轉折令人驚喜！",
+            "vocab": [
+              {
+                "word": "resilient",
+                "kk": "/rɪˈzɪliənt/",
+                "zh": "有彈性的，有復原力的",
+                "example": "She stayed mentally resilient despite facing daily stress and challenges.",
+                "example_zh": "儘管面臨日常壓力和挑戰，她依然保持心理韌性。"
+              },
+              {
+                "word": "overlook",
+                "kk": "/ˌoʊvərˈlʊk/",
+                "zh": "忽略，沒注意到",
+                "example": "Many busy professionals tend to overlook the importance of regular breaks.",
+                "example_zh": "許多忙碌的專業人士往往會忽略定期休息的重要性。"
+              },
+              {
+                "word": "subsile",
+                "kk": "/səbˈsaɪd/",
+                "zh": "消退，減弱",
+                "example": "Public awareness can help this crisis subside over the next few years.",
+                "example_zh": "大眾意識有助於這場危機在未來幾年內消退。"
+              },
+              {
+                "word": "proactive",
+                "kk": "/ˌproʊˈæktɪv/",
+                "zh": "積極主動的",
+                "example": "You need to be proactive about building strong and healthy relationships.",
+                "example_zh": "你需要積極主動建立強大且健康的關係。"
+              },
+              {
+                "word": "taboo",
+                "kk": "/təˈbuː/",
+                "zh": "禁忌的",
+                "example": "Mental health used to be a major taboo in many traditional workplaces.",
+                "example_zh": "心理健康過去在許多傳統職場中是一個重大禁忌。"
+              },
+              {
+                "word": "nurture",
+                "kk": "/ˈnɜːrtʃər/",
+                "zh": "培養，滋養",
+                "example": "Take time each day to nurture your personal relationships and friendships.",
+                "example_zh": "每天花時間滋養你的個人關係與友誼。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "What if I told you that ___?",
+                "zh": "如果我告訴你……會怎麼樣？",
+                "explain": "用於演講或對話中引人入勝的假設語氣，能有效吸引聽眾注意接下來的重要事實。",
+                "example_en": "What if I told you that social health is just as important as physical health?",
+                "example_zh": "如果我告訴你社交健康跟身體健康一樣重要，會怎麼樣？"
+              },
+              {
+                "pattern": "Instead of ___, ___.",
+                "zh": "與其……，不如……。",
+                "explain": "用於提出更積極、健康的替代方案，對比兩者做法。",
+                "example_en": "Instead of scrolling on social media, text a friend.",
+                "example_zh": "與其滑社群媒體，不如傳訊息給朋友。"
+              }
+            ],
+            "pattern": {
+              "en": "___ is essential for ___.",
+              "zh": "……對……至關重要。"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Globally, one in four people feel lonely.",
+                "question_zh": "根據影片，全球有多少比例的人口感覺孤獨？",
+                "options": [
+                  "A. 十分之一",
+                  "B. 四分之一",
+                  "C. 三分之一"
+                ],
+                "answer": "B",
+                "explain_zh": "講者在影片中明確指出：「Globally, one in four people feel lonely.」（全球有四分之一的人口感覺孤獨。）",
+                "review_zh": "記得這項重要統計數據：one in four（四分之一）。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Twenty percent of adults worldwide have no one to rely on.",
+                  "question_zh": "全球有多少比例的成人覺得沒有人可以依靠？",
+                  "options": [
+                    "A. 百分之十",
+                    "B. 百分之十五",
+                    "C. 百分之二十"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "講者提到 20% 的成人世界各地都沒有人可以尋求支持。",
+                  "review_zh": "複習數據：20% 相當於 5 人中就有 1 人感到孤立。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What does Kasley Killam propose as the missing pillar of health alongside physical and mental health?",
+                "options": [
+                  "A. Nutritional health",
+                  "B. Social health",
+                  "C. Financial health"
+                ],
+                "answer": "B",
+                "explain_zh": "講者提出除了生理健康與心理健康之外，被長期忽略的第三大支柱是「社交健康（social health）」。",
+                "review_zh": "Social health is about our relationships and connection.",
+                "retest": {
+                  "type": "mcq",
+                  "question": "According to the talk, social health is primarily about our what?",
+                  "options": [
+                    "A. Daily diet and exercise routines",
+                    "B. Career achievements and status",
+                    "C. Relationships and connections"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "社交健康的定義就是關於我們的關係（relationships）與連結（connections）。",
+                  "review_zh": "Social health is about relationships."
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What is the second step in the '5-3-1 Guideline' mentioned in the talk?",
+                "options": [
+                  "A. Strengthen at least 3 close relationships overall",
+                  "B. Spend 3 hours a day with friends",
+                  "C. Talk to 3 strangers every day"
+                ],
+                "answer": "A",
+                "explain_zh": "5-3-1 指南中的「3」代表要深化至少 3 個親密的整體關係（strengthen at least 3 close relationships overall）。",
+                "review_zh": "5-3-1 規則中的 3 代表 3 個 close relationships。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What does the '1' stand for in the 5-3-1 Guideline?",
+                  "options": [
+                    "A. One hour of connection per day",
+                    "B. One phone call every week",
+                    "C. One new friend per month"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "5-3-1 指南中的「1」代表每天花 1 小時進行有意義的連結（one hour of connection per day）。",
+                  "review_zh": "1 代表每日 1 小時的連結時間。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Social health is the missing ______.",
+                "answer": "pillar",
+                "explain_zh": "原句為「Social health is the missing pillar.」（社交健康是那根失落的支柱。）",
+                "review_zh": "pillar 指的是支柱。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Social health is essential for ______.",
+                  "answer": "longevity",
+                  "explain_zh": "原句為「Social health is essential for longevity.」（社交健康對長壽至關重要。）",
+                  "review_zh": "longevity 指的是長壽。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
