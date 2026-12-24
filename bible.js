@@ -98,7 +98,8 @@
     }
     return w;
   }
-  const WORD = /([A-Za-z]+(?:[-’'][A-Za-z]+)*)/;
+  const WORD = /([A-Za-zÀ-ɏ]+(?:[-’'][A-Za-zÀ-ɏ]+)*)/;
+  const AMBI = /^(?:On|No|So|Put|Sin|Ed)$/;   // 也是普通字的地名：句首大寫時不當成名字
   function pickVocab(v) {
     const key = "d" + v.d, sv = S().voc[key];
     if (sv && sv.src === v.src) return sv.w.split(",");
@@ -120,7 +121,7 @@
   const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   function namesIn(v) {
     const txt = v.ch.map(c => c.en.join(" ")).join(" ");
-    return v.names.map(([ens, zh, k, ref]) => ({ en: ens.find(e => new RegExp("\\b" + esc(e) + "(?:s|es)?\\b").test(txt)) || ens[0], zh, k, ref }));
+    return v.names.map(([ens, zh, k, ref]) => ({ en: ens.find(e => new RegExp("(?:^|[^A-Za-zÀ-ɏ])" + esc(e) + "(?:s|es)?(?![A-Za-zÀ-ɏ])").test(txt)) || ens[0], zh, k, ref }));
   }
   function meaning(w) { const n = view && view.nameMap.get(w); return n || (has(dict.d, w) ? dict.d[w][1] : "字典裡沒有這個字"); }
   const phon = w => (has(dict.d, w) && dict.d[w][0]) ? "/" + dict.d[w][0] + "/" : "";
@@ -263,7 +264,7 @@
       c.en.forEach((t, i) => {
         if (!t) return; const k = flat.length, p = el("p"); p.id = "bv" + k; flat.push({ c: c.c, v: i + 1, t });
         const b = btn(i + 1, "v", () => { idx = k; play(); }); b.setAttribute("aria-label", `從第 ${i + 1} 節開始唸`); p.append(b);
-        t.split(WORD).forEach((s, j) => { if (!(j % 2)) return p.append(s); const nm = v.nameMap.has(s.toLowerCase()) && /^[A-Z]/.test(s), w = el("span", "w", s); w.dataset.w = nm ? s.toLowerCase() : lemma(s); if (nm) w.classList.add("nm"); else if (vs.has(w.dataset.w)) w.classList.add("voc"); w.tabIndex = 0; w.setAttribute("role", "button"); p.append(w); });
+        t.split(WORD).forEach((s, j, a) => { if (!(j % 2)) return p.append(s); const nm = v.nameMap.has(s.toLowerCase()) && /^[A-ZÀ-Þ]/.test(s) && !(AMBI.test(s) && (j === 1 || /[.?!:;“"‘]\s*$/.test(a[j - 1]))), w = el("span", "w", s); w.dataset.w = nm ? s.toLowerCase() : lemma(s); if (nm) w.classList.add("nm"); else if (vs.has(w.dataset.w)) w.classList.add("voc"); w.tabIndex = 0; w.setAttribute("role", "button"); p.append(w); });
         eb.append(p);
       });
       c.zh.forEach((t, i) => { if (!t) return; const p = el("p"); p.append(el("span", "v", i + 1), t); zb.append(p); });
