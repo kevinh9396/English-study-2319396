@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 52,
-  "dateLabel": "2026-12-23",
+  "dateLabel": "2026-12-24",
   "tracks": [
     {
       "id": "a2-junior",
@@ -3180,6 +3180,276 @@
               }
             ]
           }
+        },
+        {
+          "id": "a2-junior-gen-13",
+          "topicIndex": 14,
+          "dayLabel": "第 13 回",
+          "topicName": "動物與大自然",
+          "emoji": "🍱",
+          "accent": "indigo",
+          "video": {
+            "videoId": "B_PgnuiPLi8",
+            "url": "https://www.youtube.com/watch?v=B_PgnuiPLi8",
+            "title": "A Wonderful Day at the Zoo | Simple English Listening Story",
+            "channel": "Amelia Daily English"
+          },
+          "audit": {
+            "duration_mmss": "09:12",
+            "cefr_level": "A1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "這部動畫短片講述了一個家庭帶兩個小孩去城市動物園參觀的歡樂過程。孩子們在動物園裡看到了獅子、大象、長頸鹿和猴子等各種動物，並興奮地模仿牠們的叫聲。最後，一家人度過了一個美好且充滿知識的動物園探險日。",
+            "key_english_words_heard": [
+              "lion",
+              "elephant",
+              "giraffe",
+              "monkey",
+              "zoo"
+            ],
+            "sample_lines_heard": [
+              "Look Yummy, My Lion Is The King Of The Jungle",
+              "What Is Going On In Here?",
+              "Mom We're Playing Zoo"
+            ],
+            "video_main_subject": "visiting the city zoo with family",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽，爸爸買了幾張動物園門票？",
+            "funny_point_zh": "爸爸學長頸鹿脖子長，結果好好笑！",
+            "vocab": [
+              {
+                "word": "lion",
+                "kk": "/ˈlaɪ.ən/",
+                "zh": "獅子",
+                "example": "The lion sleeps now.",
+                "example_zh": "獅子現在在睡覺。"
+              },
+              {
+                "word": "elephant",
+                "kk": "/ˈɛl.ə.fənt/",
+                "zh": "大象",
+                "example": "Elephants are big.",
+                "example_zh": "大象很大。"
+              },
+              {
+                "word": "giraffe",
+                "kk": "/dʒɪˈræf/",
+                "zh": "長頸鹿",
+                "example": "Giraffes eat leaves.",
+                "example_zh": "長頸鹿吃樹葉。"
+              },
+              {
+                "word": "monkey",
+                "kk": "/ˈmʌŋ.ki/",
+                "zh": "猴子",
+                "example": "Monkeys jump around.",
+                "example_zh": "猴子到處跳。"
+              },
+              {
+                "word": "zoo",
+                "kk": "/zu/",
+                "zh": "動物園",
+                "example": "We love the zoo.",
+                "example_zh": "我們喜愛動物園。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "いぬ",
+                "romaji": "inu",
+                "zh": "狗",
+                "emoji": "🐶"
+              },
+              {
+                "kana": "ねこ",
+                "romaji": "neko",
+                "zh": "貓",
+                "emoji": "🐱"
+              },
+              {
+                "kana": "とり",
+                "romaji": "tori",
+                "zh": "鳥",
+                "emoji": "🐦"
+              }
+            ],
+            "pattern": {
+              "en": "I want to see the lion.",
+              "zh": "我想看獅子。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Mom",
+                "en": "Let's go to the zoo.",
+                "zh": "我們去動物園吧。"
+              },
+              {
+                "speaker": "Boy",
+                "en": "I want the lion.",
+                "zh": "我想要看獅子。"
+              },
+              {
+                "speaker": "Girl",
+                "en": "I love the elephant.",
+                "zh": "我好喜歡大象。"
+              },
+              {
+                "speaker": "Dad",
+                "en": "Here are four tickets.",
+                "zh": "這裡有四張票。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Lions sleep all day.",
+                "question_zh": "請問這句話的意思是什麼？",
+                "options": [
+                  "A. 獅子整天都在睡覺。",
+                  "B. 獅子整天都在跑步。",
+                  "C. 獅子整天都在吼叫。"
+                ],
+                "answer": "A",
+                "explain_zh": "sleep 是睡覺，all day 是整天。",
+                "review_zh": "複習：lion 是獅子，sleep 是睡覺。",
+                "retest": {
+                  "listen_en": "Monkeys jump around trees.",
+                  "question_zh": "請問這句話的意思是什麼？",
+                  "options": [
+                    "A. 猴子在樹周圍跳。",
+                    "B. 猴子在樹上吃香蕉。",
+                    "C. 猴子在樹下睡觉。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "monkey 是猴子，jump 是跳。",
+                  "review_zh": "複習：monkey 是猴子。",
+                  "retest": null,
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Elephants have long trunks.",
+                "question_zh": "請問這句話的意思是什麼？",
+                "options": [
+                  "A. 大象有長長的鼻子。",
+                  "B. 大象有短短的尾巴。",
+                  "C. 大象有巨大的耳朵。"
+                ],
+                "answer": "A",
+                "explain_zh": "elephant 是大象，trunk 是鼻子。",
+                "review_zh": "複習：elephant 是大象。",
+                "retest": {
+                  "listen_en": "Giraffes have long necks.",
+                  "question_zh": "請問這句話的意思是什麼？",
+                  "options": [
+                    "A. 長頸鹿有長長的脖子。",
+                    "B. 長頸鹿有短短的腿。",
+                    "C. 長頸鹿有高高的樹。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "giraffe 是長頸鹿，neck 是脖子。",
+                  "review_zh": "複習：giraffe 是長頸鹿。",
+                  "retest": null,
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which animal is known as the king of the jungle?",
+                "options": [
+                  "A. Lion",
+                  "B. Elephant",
+                  "C. Giraffe"
+                ],
+                "answer": "A",
+                "explain_zh": "獅子（lion）通常被稱為叢林之王。",
+                "review_zh": "複習：lion 是獅子。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "Which animal has a very long neck?",
+                  "options": [
+                    "A. Giraffe",
+                    "B. Monkey",
+                    "C. Lion"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "長頸鹿（giraffe）有很長的脖子。",
+                  "review_zh": "複習：giraffe 是長頸鹿。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What do we call the place where many wild animals live together for people to see?",
+                "options": [
+                  "A. Zoo",
+                  "B. School",
+                  "C. Kitchen"
+                ],
+                "answer": "A",
+                "explain_zh": "Zoo 是動物園的意思。",
+                "review_zh": "複習：zoo 是動物園。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "Which animal is very big and has a trunk?",
+                  "options": [
+                    "A. Elephant",
+                    "B. Cat",
+                    "C. Dog"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "大象（elephant）有長鼻子。",
+                  "review_zh": "複習：elephant 是大象。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "fill",
+                "question": "We go to the _____ to see animals. (動物園)",
+                "answer": "zoo",
+                "explain_zh": "句意為「我們去動物園看動物」，填入 zoo。",
+                "review_zh": "複習：zoo 是動物園。",
+                "retest": {
+                  "type": "fill",
+                  "question": "The _____ is the king of the jungle. (獅子)",
+                  "answer": "lion",
+                  "explain_zh": "句意為「獅子是叢林之王」，填入 lion。",
+                  "review_zh": "複習：lion 是獅子。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問日文「いぬ」是什麼動物？",
+                "options": [
+                  "A. 狗",
+                  "B. 貓",
+                  "C. 鳥"
+                ],
+                "answer": "A",
+                "explain_zh": "「いぬ」對應的漢字是「犬」，意思是狗。",
+                "review_zh": "複習：いぬ 是狗。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "請問日文「ねこ」是什麼動物？",
+                  "options": [
+                    "A. 貓",
+                    "B. 狗",
+                    "C. 鳥"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「ねこ」對應的漢字是「猫」，意思是貓。",
+                  "review_zh": "複習：ねこ 是貓。",
+                  "retest": null
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -4946,6 +5216,232 @@
                 "accept": [
                   "scape"
                 ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-8",
+          "topicIndex": 7,
+          "dayLabel": "第 8 回",
+          "topicName": "2015 年敘利亞難民走向歐洲的路線",
+          "emoji": "✨",
+          "accent": "amber",
+          "video": {
+            "videoId": "RgyqLIEx9Ss",
+            "url": "https://www.youtube.com/watch?v=RgyqLIEx9Ss",
+            "title": "A Refugee's Journey",
+            "channel": "International Refugee Assistance Project"
+          },
+          "audit": {
+            "duration_mmss": "03:24",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片透過動畫呈現難民在戰爭與衝突後面臨被迫逃離家園的困境，以及他們在申請庇護與法律援助過程中的重重挑戰。影片強調國際難民援助組織（IRAP）如何協助難民爭取合法權益，促成家庭團聚。最後呼籲每個人都應該享有安全的居住環境與獲得庇護的權利。",
+            "key_english_words_heard": [
+              "home",
+              "flee",
+              "impossible",
+              "legal assistance",
+              "refugee"
+            ],
+            "sample_lines_heard": [
+              "No one flees their home until life has become impossible.",
+              "IRAP provides legal aid to thousands of individuals every year...",
+              "Everyone should have a safe place to live and a safe way to get there."
+            ],
+            "video_main_subject": "refugee legal assistance and family reunification by IRAP",
+            "matches_topic": false
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中媽媽從哪個國家的家鄉帶著女兒逃離？",
+            "funny_point_zh": "熊娃娃也跟著一起背上背包去旅行！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjuˈdʒiː/",
+                "zh": "難民",
+                "example": "Many refugees escape war.",
+                "example_zh": "許多難民逃離戰爭。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊界",
+                "example": "They crossed the border.",
+                "example_zh": "他們跨越了邊界。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑",
+                "example": "They escaped from danger.",
+                "example_zh": "他們從危險中逃脫。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Hope keeps them moving.",
+                "example_zh": "希望使他們繼續前進。"
+              },
+              {
+                "word": "legal",
+                "kk": "/ˈliːɡəl/",
+                "zh": "合法的",
+                "example": "They need legal help.",
+                "example_zh": "他們需要法律協助。"
+              }
+            ],
+            "japanese": [],
+            "pattern": {
+              "en": "No one flees until life becomes impossible.",
+              "zh": "直到生活變得不可能，沒有人會逃離。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Mahmoud",
+                "en": "We must leave tonight.",
+                "zh": "我們今晚必須離開。"
+              },
+              {
+                "speaker": "Mom",
+                "en": "Pack your bag now.",
+                "zh": "現在把你的背包收拾好。"
+              },
+              {
+                "speaker": "Mahmoud",
+                "en": "Is it safe outside?",
+                "zh": "外面安全嗎？"
+              },
+              {
+                "speaker": "Mom",
+                "en": "We will find safety together.",
+                "zh": "我們會一起找到安全的地方。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Many refugees escape war.",
+                "question_zh": "聽力測驗：根據聽到的句子，這句話在說什麼？",
+                "options": [
+                  "A. 許多難民逃離戰爭。",
+                  "B. 許多人去度假。",
+                  "C. 戰爭已經結束了。"
+                ],
+                "answer": "A",
+                "explain_zh": "句子中 refugees 是難民，escape 是逃離，war 是戰爭。",
+                "review_zh": "複習單字 refugee（難民）與 escape（逃離）。",
+                "retest": {
+                  "listen_en": "They escaped from danger.",
+                  "question_zh": "聽力測驗：根據聽到的句子，這句話在說什麼？",
+                  "options": [
+                    "A. 他們遇到了危險。",
+                    "B. 他們從危險中逃脫。",
+                    "C. 他們製造了危險。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "escaped from danger 意指從危險中逃脫。",
+                  "review_zh": "複習 escape（逃跑/逃脫）的過去式用法。",
+                  "retest": null,
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "They crossed the border.",
+                "question_zh": "聽力測驗：請選出聽到的句子之正確中文意思。",
+                "options": [
+                  "A. 他們建造了橋樑。",
+                  "B. 他們跨越了邊界。",
+                  "C. 他們迷失了方向。"
+                ],
+                "answer": "B",
+                "explain_zh": "border 的意思是邊界，crossed border 是跨越邊界。",
+                "review_zh": "複習 border（邊界）這個單字。",
+                "retest": {
+                  "listen_en": "They need legal help.",
+                  "question_zh": "聽力測驗：請選出聽到的句子之正確中文意思。",
+                  "options": [
+                    "A. 他們需要法律協助。",
+                    "B. 他們需要醫療幫助。",
+                    "C. 他們需要尋找食物。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "legal help 指的是法律協助。",
+                  "review_zh": "複習 legal（合法的/法律的）這個單字。",
+                  "retest": null,
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "在小說《Refugee》中，主角 Mahmoud 從哪個國家出發，徒步穿越歐洲？",
+                "options": [
+                  "A. 德國",
+                  "B. 古巴",
+                  "C. 敘利亞"
+                ],
+                "answer": "C",
+                "explain_zh": "Mahmoud 來自敘利亞（Syria），因內戰而被迫踏上前往歐洲的艱辛旅程。",
+                "review_zh": "複習 2015 年敘利亞難民危機的背景。",
+                "retest": {
+                  "question": "在《Refugee》書中，Isabel 在 1994 年是從哪個國家乘木筏逃離的？",
+                  "options": [
+                    "A. 古巴",
+                    "B. 德國",
+                    "C. 美國"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Isabel 來自古巴（Cuba），乘木筏前往佛羅里達。",
+                  "review_zh": "複習 1994 年古巴難民乘筏逃離的歷史背景。",
+                  "retest": null,
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "影片中提到，當生活變得不可能時，人們才會怎麼樣？",
+                "options": [
+                  "A. 逃離家園",
+                  "B. 開始度假",
+                  "C. 搬到大城市"
+                ],
+                "answer": "A",
+                "explain_zh": "影片開頭提到「No one flees their home until life has become impossible」，即無人會輕易背井離鄉。",
+                "review_zh": "複習影片核心主題：難民被迫逃離家園的無奈。",
+                "retest": {
+                  "question": "根據影片，IRAP 這個組織主要提供什麼樣的幫助？",
+                  "options": [
+                    "A. 免費法律援助",
+                    "B. 免費機票",
+                    "C. 語言教學"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "IRAP（國際難民協助專案）為難民提供免費法律援助（Free Legal Assistance）。",
+                  "review_zh": "複習 IRAP 組織提供的協助性質。",
+                  "retest": null,
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "They had to cross the _____ to find safety in another country. (邊界)",
+                "answer": "border",
+                "explain_zh": "句意為「他們必須跨越邊界才能在另一個國家找到安全」，空格處應填入 border。",
+                "review_zh": "複習 border（邊界）的拼法。",
+                "retest": {
+                  "question": "Thousands of _____ are forced to leave their homes because of war. (難民)",
+                  "answer": "refugees",
+                  "explain_zh": "句意為「成千上萬的難民因戰爭被迫離開家園」，空格處應填入複數名詞 refugees。",
+                  "review_zh": "複習 refugee（難民）的拼法與複數變化。",
+                  "retest": null,
+                  "type": "fill"
+                }
               }
             ]
           }
@@ -8454,6 +8950,419 @@
               }
             ],
             "ja_tip_zh": "寫か的時候，橫線要先寫，然後注意起筆與轉折的流暢度。"
+          },
+          "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-21",
+          "topicIndex": 10,
+          "dayLabel": "第 21 回・中高級英語",
+          "topicName": "健康與心理",
+          "emoji": "⏰",
+          "accent": "indigo",
+          "video": {
+            "videoId": "WuyPuH9ojCE",
+            "url": "https://www.youtube.com/watch?v=WuyPuH9ojCE",
+            "title": "How stress affects your brain - Madhumita Murgia",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "04:17",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片探討慢性壓力如何對大腦結構、神經元連結及基因產生深遠影響。長期壓力會引發皮質醇分泌，導致大腦縮小並削弱學習記憶能力。不過，透過規律運動與冥想等方式，可以有效降低壓力並改善大腦健康。",
+            "key_english_words_heard": [
+              "stress",
+              "hypothalamus",
+              "pituitary",
+              "adrenal",
+              "cortisol",
+              "amygdala",
+              "hippocampus",
+              "epigenetic"
+            ],
+            "sample_lines_heard": [
+              "Are you sleeping restlessly, feeling irritable or moody?",
+              "When your brain detects a stressful situation, your HPA axis is instantly activated.",
+              "The most powerful weapons are exercise and meditation."
+            ],
+            "video_main_subject": "how stress affects the brain and body",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：長期壓力會影響大腦中的哪兩個重要部位？",
+            "funny_point_zh": "影片生動地用實驗說明鼠媽媽的照顧方式如何影響下一代的壓力反應，非常啟發。",
+            "vocab": [
+              {
+                "word": "chronic",
+                "kk": "/ˈkrɑːnɪk/",
+                "zh": "慢性的，長期的",
+                "example": "Chronic stress can negatively impact both physical and mental health.",
+                "example_zh": "長期壓力會對身心健康造成負面影響。"
+              },
+              {
+                "word": "hypothalamus",
+                "kk": "/ˌhaɪpoʊˈθæləməs/",
+                "zh": "下視丘",
+                "example": "The hypothalamus plays a key role in regulating body temperature.",
+                "example_zh": "下視丘在調節體溫方面扮演關鍵角色。"
+              },
+              {
+                "word": "cortisol",
+                "kk": "/ˈkɔːrtɪsɔːl/",
+                "zh": "皮質醇（壓力荷爾蒙）",
+                "example": "High levels of cortisol are released during intense physical exercise.",
+                "example_zh": "在劇烈運動期間會釋放大量的皮質醇。"
+              },
+              {
+                "word": "amygdala",
+                "kk": "/əˈmɪɡdələ/",
+                "zh": "杏仁核（大腦恐懼中心）",
+                "example": "The amygdala processes emotions like fear and aggression.",
+                "example_zh": "杏仁核處理諸如恐懼和攻擊性等情緒。"
+              },
+              {
+                "word": "hippocampus",
+                "kk": "/ˌhɪpəˈkæmpəs/",
+                "zh": "海馬迴",
+                "example": "Damage to the hippocampus can impair the formation of new memories.",
+                "example_zh": "海馬迴受損會損害新記憶的形成。"
+              },
+              {
+                "word": "epigenetic",
+                "kk": "/ˌepɪdʒəˈnetɪk/",
+                "zh": "表觀遺傳學的",
+                "example": "Epigenetic changes show how lifestyle can affect gene expression.",
+                "example_zh": "表觀遺傳學的變化顯示了生活方式如何影響基因表現。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "___ can literally cause ___ to ___",
+                "zh": "……會字面上導致……去……",
+                "explain": "用來強調某種強烈的因果關係，常帶有誇飾或強烈的科學事實感。",
+                "example_en": "Prolonged exposure to noise can literally cause stress levels to rise.",
+                "example_zh": "長時間暴露在噪音中確實會導致壓力水平上升。"
+              },
+              {
+                "pattern": "___ leads to fewer ___ being made in ___",
+                "zh": "……導致較少的……在……中被製造",
+                "explain": "用來描述某種不利因素減少了體內或組織中某種細胞或物質的生成。",
+                "example_en": "Lack of sleep leads to fewer new connections being formed in the brain.",
+                "example_zh": "睡眠不足會導致大腦中形成的新連結減少。"
+              }
+            ],
+            "pattern": {
+              "en": "___ can literally cause ___ to ___",
+              "zh": "……會字面上導致……去……"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Chronic stress can affect brain size, its structure, and how it functions.",
+                "question_zh": "根據影片，長期壓力會對大腦造成什麼影響？",
+                "options": [
+                  "A. 僅影響大腦的運作速度",
+                  "B. 影響大腦的大小、結構以及運作方式",
+                  "C. 對大腦結構沒有任何顯著改變"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中提到，長期壓力會影響大腦的大小、結構以及運作方式，甚至深入到基因層面。",
+                "review_zh": "複習：長期壓力會全方位影響大腦的結構與功能。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Chronic stress can affect brain size, its structure, and how it functions.",
+                  "question_zh": "根據聽力內容，長期壓力會改變大腦的哪些方面？",
+                  "options": [
+                    "A. 只有大腦的大小",
+                    "B. 大小、結構與運作方式",
+                    "C. 只有記憶力與情緒"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "語音中明確指出大小、結構及運作方式均受影響。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What is the primary function of the amygdala mentioned in the video?",
+                "options": [
+                  "A. It acts as the brain's fear center.",
+                  "B. It controls physical balance and coordination.",
+                  "C. It regulates body temperature and sleep cycles."
+                ],
+                "answer": "A",
+                "explain_zh": "影片中提到 amygdala是大腦的恐懼中心（fear center），在壓力下其神經連結會增加。",
+                "review_zh": "複習：杏仁核是我們大腦處理恐懼的核心區域。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "Which brain region is described as the brain's fear center?",
+                  "options": [
+                    "A. The hippocampus",
+                    "B. The amygdala",
+                    "C. The hypothalamus"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "影片明確指出 amygdala是大腦的恐懼中心。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which of the following activities can help reverse the effects of stress and increase the size of the hippocampus?",
+                "options": [
+                  "A. Working overtime and multitasking",
+                  "B. Exercise and meditation",
+                  "C. Drinking coffee and watching TV"
+                ],
+                "answer": "B",
+                "explain_zh": "影片結尾提到，運動和冥想是減輕壓力並增加海馬迴大小的最強大武器。",
+                "review_zh": "複習：規律運動與冥想有助於對抗慢性壓力。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What are considered the most powerful weapons to decrease stress and improve memory according to the video?",
+                  "options": [
+                    "A. Exercise and meditation",
+                    "B. Diet pills and vitamins",
+                    "C. Sleeping pills and resting"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片強調運動與冥想能有效減少壓力並改善海馬迴功能。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "High levels of _____ over long periods of time can wreak havoc on your brain. (皮質醇)",
+                "answer": "cortisol",
+                "explain_zh": "句意為「長時間的高濃度皮質醇會對你的大腦造成嚴重破壞」，填入 cortisol（皮質醇）。",
+                "review_zh": "複習：過高的皮質醇長期累積會損害大腦健康。",
+                "retest": {
+                  "type": "fill",
+                  "question": "When your brain detects a stressful situation, it releases a hormone called _____. (皮質醇)",
+                  "answer": "cortisol",
+                  "explain_zh": "當大腦偵測到壓力時會釋放一種名為 cortisol 的荷爾蒙。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-22",
+          "topicIndex": 3,
+          "dayLabel": "第 22 回・極簡零基礎日語",
+          "topicName": "平假名 さ行（さしすせそ）",
+          "emoji": "🏃",
+          "accent": "amber",
+          "video": {
+            "videoId": "HTf8_x-tMSc",
+            "url": "https://www.youtube.com/watch?v=HTf8_x-tMSc",
+            "title": "How to write Japanese Hiragana SA SHI SU SE SO",
+            "channel": "NihonGoal"
+          },
+          "audit": {
+            "duration_mmss": "04:12",
+            "cefr_level": "A1",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片介紹日語平假名「さ行」的五個字：さ、し、す、せ、そ。影片展示了每個字的筆順與書寫示範，並透過單字練習加深記憶。最後鼓勵觀看者持續練習，並預告下一集的主題。",
+            "key_english_words_heard": [
+              "Hiragana",
+              "sa",
+              "shi",
+              "su",
+              "se",
+              "so",
+              "sushi",
+              "to point",
+              "seat",
+              "cough",
+              "it is"
+            ],
+            "sample_lines_heard": [
+              "Welcome back to Nihongo.",
+              "In this lesson we will learn the Hiragana sa, shi, su, se, so.",
+              "Now, let's begin."
+            ],
+            "video_main_subject": "Learn Hiragana Sa Shi Su Se So",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡是怎麼發「shi」這個音的？",
+            "funny_point_zh": "學會這五個音，你馬上就可以點「壽司（すし）」了！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "すし",
+                "romaji": "su-shi",
+                "zh": "壽司",
+                "emoji": "🍣"
+              },
+              {
+                "kana": "さす",
+                "romaji": "sa-su",
+                "zh": "指著",
+                "emoji": "👉"
+              },
+              {
+                "kana": "せき",
+                "romaji": "se-ki",
+                "zh": "座位",
+                "emoji": "🪑"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "そう",
+                "romaji": "sou",
+                "zh": "是這樣的（表示贊同或回應對方時使用）"
+              }
+            ],
+            "ja_tip": "「さ」和「き」的字形很像，寫「さ」時注意開口與勾勾的方向，不要寫反囉！",
+            "ja_kana": [
+              {
+                "char": "さ",
+                "romaji": "sa",
+                "from_word": "さす（指著）",
+                "mnemonic": "像一個「さ」字，上面交叉像打叉"
+              },
+              {
+                "char": "し",
+                "romaji": "shi",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像一根釣魚的鉤子"
+              },
+              {
+                "char": "す",
+                "romaji": "su",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像打翻的碗加上一個捲尾巴"
+              },
+              {
+                "char": "せ",
+                "romaji": "se",
+                "from_word": "せき（座位）",
+                "mnemonic": "像注音的「せ」或是倒過來的凳子"
+              },
+              {
+                "char": "そ",
+                "romaji": "so",
+                "from_word": "そう（是這樣）",
+                "mnemonic": "像英文的字母 Z 再多加一個彎鉤"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "請選出平假名「し」的正確讀音：",
+                "options": [
+                  "A. sa",
+                  "B. shi",
+                  "C. su"
+                ],
+                "answer": "B",
+                "explain_zh": "「し」的發音是 shi，像英文的 she。",
+                "review_zh": "「し」長得像釣魚鉤，發音是 shi。",
+                "retest": {
+                  "question": "請問平假名「す」的正確讀音是？",
+                  "options": [
+                    "A. se",
+                    "B. so",
+                    "C. su"
+                  ],
+                  "answer": "C",
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「すし」的中文意思是什麼？",
+                "options": [
+                  "A. 壽司",
+                  "B. 座位",
+                  "C. 指著"
+                ],
+                "answer": "A",
+                "explain_zh": "「すし」就是美食壽司的意思。",
+                "review_zh": "「すし」包含了す和し兩個假名，意思是壽司。",
+                "retest": {
+                  "question": "日文「せき」的中文意思是什麼？",
+                  "options": [
+                    "A. 壽司",
+                    "B. 座位",
+                    "C. 是這樣的"
+                  ],
+                  "answer": "B",
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請選出對應「so」的平假名：",
+                "options": [
+                  "A. さ",
+                  "B. せ",
+                  "C. そ"
+                ],
+                "answer": "C",
+                "explain_zh": "「そ」的讀音是 so，形狀像英文字母 Z。",
+                "review_zh": "「そ」讀作 so，跟英文的 so 發音很像。",
+                "retest": {
+                  "question": "請選出對應「sa」的平假名：",
+                  "options": [
+                    "A. さ",
+                    "B. し",
+                    "C. す"
+                  ],
+                  "answer": "A",
+                  "type": "ja_mcq"
+                }
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "さ",
+                "romaji": "sa",
+                "from_word": "さす（指著）",
+                "mnemonic": "像一個「さ」字，上面交叉像打叉"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像一根釣魚的鉤子"
+              },
+              {
+                "kana": "す",
+                "romaji": "su",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像打翻的碗加上一個捲尾巴"
+              },
+              {
+                "kana": "せ",
+                "romaji": "se",
+                "from_word": "せき（座位）",
+                "mnemonic": "像注音的「せ」或是倒過來的凳子"
+              },
+              {
+                "kana": "そ",
+                "romaji": "so",
+                "from_word": "そう（是這樣）",
+                "mnemonic": "像英文的字母 Z 再多加一個彎鉤"
+              }
+            ],
+            "ja_tip_zh": "「さ」和「き」的字形很像，寫「さ」時注意開口與勾勾的方向，不要寫反囉！"
           },
           "mode": "kevin_ja"
         }
