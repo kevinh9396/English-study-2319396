@@ -74,8 +74,8 @@
     const f = await dayFile(d), v = { d, src: "asv", note: "", copyright: "", names: f.names, ch: f.chapters.map(c => ({ b: c.b, c: c.c, en: c.en, zh: c.zh })) };
     if (hasKey()) {
       try {
-        const rs = await Promise.all(f.chapters.map(c => rcvChapter(c.b, c.c, c.en.length)));
-        const miss = rs.reduce((n, r, i) => n + r.out.filter((t, k) => !t && f.chapters[i].en[k]).length, 0);
+        const rs = await Promise.all(f.chapters.map(c => rcvChapter(c.b, c.c, c.en.length + (c.b === 66 && c.c === 12 ? 1 : 0))));
+        const miss = rs.reduce((n, r, i) => n + r.out.filter((t, k) => !t && (f.chapters[i].en[k] || k >= f.chapters[i].en.length)).length, 0); // 啟示錄 12:18 在 ASV 併入 13:1，恢復版自成一節
         rs.forEach((r, i) => { v.ch[i].en = r.out; v.copyright = r.cp || v.copyright; });
         v.src = "rcv"; if (miss) v.note = `有 ${miss} 節恢復版經文沒有取回，請重新整理再試。`;
       } catch (e) { v.note = "恢復版讀取失敗（" + e.message + "），先顯示公版 ASV。"; }
