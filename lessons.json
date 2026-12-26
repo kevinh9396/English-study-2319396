@@ -9365,6 +9365,202 @@
             "ja_tip_zh": "「さ」和「き」的字形很像，寫「さ」時注意開口與勾勾的方向，不要寫反囉！"
           },
           "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-23",
+          "topicIndex": 11,
+          "dayLabel": "第 23 回・中高級英語",
+          "topicName": "耶穌的教導：比喻與登山寶訓",
+          "emoji": "🎉",
+          "accent": "indigo",
+          "video": {
+            "videoId": "XX-aAg4_U2Q",
+            "url": "https://www.youtube.com/watch?v=XX-aAg4_U2Q",
+            "title": "Why Jesus Told Parables (and How You Can Understand Them)",
+            "channel": "BibleProject"
+          },
+          "audit": {
+            "duration_mmss": "05:42",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "本影片探討耶穌在聖經中如何使用比喻來教導天國的奧秘。影片分析了比喻背後的深意，包括天國的意外性、顛覆世俗價值觀的特性，以及需要人做出抉擇的信息。最後總結這些比喻如何透過文學與故事激發人們的想像力，並指引信徒理解耶穌的使命與上帝的國度。",
+            "key_english_words_heard": [
+              "parable",
+              "kingdom of God",
+              "merchant",
+              "pearl",
+              "mustard seed",
+              "vineyard",
+              "prophet"
+            ],
+            "sample_lines_heard": [
+              "Jesus of Nazareth was a master teacher, and some of his most well-known teachings are told in short stories called parables.",
+              "Jesus didn't use parables to teach abstract religious or moral ideals.",
+              "And so in parables like this, he's forcing people to make a decision about his offer of God's kingdom."
+            ],
+            "video_main_subject": "the parables of Jesus",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中提到耶穌使用比喻的目的除了引發想像力，還為了做什麼？",
+            "funny_point_zh": "動畫把耶穌的比喻形容像是個藏滿新舊寶藏的儲藏室，非常生動有趣！",
+            "vocab": [
+              {
+                "word": "parable",
+                "kk": "/ˈpærəbəl/",
+                "zh": "寓言，比喻",
+                "example": "He used a simple parable to explain the concept.",
+                "example_zh": "他用了一個簡單的寓言來解釋這個概念。"
+              },
+              {
+                "word": "provoke",
+                "kk": "/prəˈvoʊk/",
+                "zh": "激發，挑起",
+                "example": "This presentation is designed to provoke deep thought.",
+                "example_zh": "這個簡報旨在激發深入思考。"
+              },
+              {
+                "word": "upside-down",
+                "kk": "/ˌʌp.saɪd ˈdaʊn/",
+                "zh": "顛倒的",
+                "example": "The company adopted an upside-down management structure.",
+                "example_zh": "這家公司採用了顛倒的管理結構。"
+              },
+              {
+                "word": "irrelevant",
+                "kk": "/ɪˈrɛləvənt/",
+                "zh": "不相關的",
+                "example": "Your personal opinions are irrelevant to this discussion.",
+                "example_zh": "你的個人意見與這次討論無關。"
+              },
+              {
+                "word": "coercion",
+                "kk": "/koʊˈɜrʒən/",
+                "zh": "強迫，高壓",
+                "example": "Leaders should inspire teams rather than use coercion.",
+                "example_zh": "領導者應該啟發團隊，而不是使用強迫手段。"
+              },
+              {
+                "word": "conceal",
+                "kk": "/kənˈsil/",
+                "zh": "隱藏，掩飾",
+                "example": "She tried to conceal her disappointment with a smile.",
+                "example_zh": "她試圖用微笑掩飾自己的失望。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "___ is like ___, that ___",
+                "zh": "……就像……，其中……",
+                "explain": "用於商業簡報或演講中進行比喻說明，後面接子句補充說明細節。",
+                "example_en": "The market is like a stormy sea, that requires constant attention.",
+                "example_zh": "市場就像暴風雨中的大海，需要持續的關注。"
+              },
+              {
+                "pattern": "___ kept on ___",
+                "zh": "持續做……",
+                "explain": "用於描述某個動作或狀態不斷持續發生，經常用於敘述過程。",
+                "example_en": "The team kept on working despite the tight deadline.",
+                "example_zh": "儘管期限緊迫，團隊還是持續努力工作。"
+              }
+            ],
+            "pattern": {
+              "en": "___ is like ___, that ___",
+              "zh": "……就像……，其中……"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Jesus didn't use his parables to teach abstract ideals.",
+                "question_zh": "根據影片，耶穌使用比喻的目的不是為了什麼？",
+                "options": [
+                  "A. 教導抽象的宗教或道德理想",
+                  "B. 激發聽眾的想像力",
+                  "C. 宣揚天國的降臨"
+                ],
+                "answer": "A",
+                "explain_zh": "影片中提到 Jesus didn't use his parables to teach abstract religious or moral ideals.",
+                "review_zh": "複習聽力句子：Jesus didn't use his parables to teach abstract ideals.",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Jesus didn't use his parables to teach abstract ideals.",
+                  "question_zh": "根據語音，耶穌沒有用比喻來教導什麼？",
+                  "options": [
+                    "A. 抽象的理想",
+                    "B. 具體的商業計畫",
+                    "C. 歷史事件"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "聽力內容明確指出耶穌不是用比喻來教導 abstract ideals。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which word in the video describes the values of God's kingdom where the least important people are actually the most important?",
+                "options": [
+                  "A. Upside-down",
+                  "B. Irrelevant",
+                  "C. Coercion"
+                ],
+                "answer": "A",
+                "explain_zh": "影片中提到 God's upside-down kingdom，用 upside-down 來形容這種顛倒的價值觀。",
+                "review_zh": "複習單字：upside-down（顛倒的）",
+                "retest": {
+                  "type": "mcq",
+                  "question": "Which term describes the unique values of God's kingdom mentioned in the video?",
+                  "options": [
+                    "A. Upside-down",
+                    "B. Abstract",
+                    "C. Coercive"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片提到 God's upside-down kingdom 說明其價值觀與世俗相反。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "According to the video, why did Jesus use parables instead of being direct?",
+                "options": [
+                  "A. To provoke imagination and reveal truth to open-minded people",
+                  "B. To make the rules easier to memorize",
+                  "C. To avoid Roman persecution completely"
+                ],
+                "answer": "A",
+                "explain_zh": "影片解釋比喻是為了激發想像力並向心胸開闊的人揭示真理。",
+                "review_zh": "複習概念：比喻能激發想像力並向有心聆聽的人揭示真理。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "Why did Jesus use parables according to the speaker?",
+                  "options": [
+                    "A. To provoke imagination and reveal truth to those willing to listen",
+                    "B. To confuse his enemies permanently",
+                    "C. To replace all old scriptures"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片指出比喻能引發想像，並讓願意聆聽的人更深入思考。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The manager tried to _____ his true feelings during the presentation. (這名經理試圖在簡報中掩飾他的真實感受。)",
+                "answer": "conceal",
+                "explain_zh": "conceal 意為「隱藏、掩飾」，符合句意。",
+                "review_zh": "複習單字：conceal（隱藏、掩飾）",
+                "retest": {
+                  "type": "fill",
+                  "question": "It is difficult to _____ your disappointment when things go wrong. (當事情出錯時，很難掩飾你的失望。)",
+                  "answer": "conceal",
+                  "explain_zh": "conceal 表示隱藏情緒或真相。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
