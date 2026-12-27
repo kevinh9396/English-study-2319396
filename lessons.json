@@ -9780,6 +9780,388 @@
             "ja_tip_zh": "「さ」和「ち」字形很像，「さ」右邊沒有連起來，記住口訣就不會搞混囉！"
           },
           "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-25",
+          "topicIndex": 12,
+          "dayLabel": "第 25 回・中高級英語",
+          "topicName": "旅行英語與文化差異",
+          "emoji": "👋",
+          "accent": "indigo",
+          "video": {
+            "videoId": "UhR-Bn4UII0",
+            "url": "https://www.youtube.com/watch?v=UhR-Bn4UII0",
+            "title": "Is tourism harmful? 6 Minute English",
+            "channel": "BBC Learning English"
+          },
+          "audit": {
+            "duration_mmss": "06:31",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "本影片探討了全球熱門旅遊城市（如羅馬與布魯日）因過度旅遊而引發的各種限制與新規。節目主持人與嘉賓透過這些真實案例，介紹了如「respect」、「clamp down」、「misbehave」等實用的英語詞彙。最後並複習了本集所學的重點詞彙，幫助觀眾在提升英語能力的同時，也能思考旅遊時的文化尊重與在地居民的生活品質。",
+            "key_english_words_heard": [
+              "respect",
+              "clamp down",
+              "misbehave",
+              "disnification",
+              "cap"
+            ],
+            "sample_lines_heard": [
+              "This is 6 Minute English from BBC Learning English.com.",
+              "Well, joining me to do this is Sam.",
+              "Something close to our heart, Sam."
+            ],
+            "video_main_subject": "tourism and cultural differences",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：影片中提到 2018 年全球最多旅客造訪的城市第二名是哪一個？",
+            "funny_point_zh": "主持人開玩笑指出，有些遊客在許願池裡涉水卻不穿上衣，讓當地人氣得祭出新法規。",
+            "vocab": [
+              {
+                "word": "respect",
+                "kk": "/rɪˈspekt/",
+                "zh": "尊重，對待……有禮",
+                "example": "We should always respect local cultures when traveling abroad.",
+                "example_zh": "我們出國旅遊時，應始終尊重當地文化。"
+              },
+              {
+                "word": "clamp down",
+                "kk": "/klæmp daʊn/",
+                "zh": "取締，嚴厲打擊",
+                "example": "The government decided to clamp down on illegal street parking.",
+                "example_zh": "政府決定嚴厲取締違規路邊停車。"
+              },
+              {
+                "word": "crack down",
+                "kk": "/kræk daʊn/",
+                "zh": "取締，採取嚴厲措施",
+                "example": "Police will crack down on speeding drivers starting next week.",
+                "example_zh": "警方將從下週開始取締超速駕駛。"
+              },
+              {
+                "word": "misbehave",
+                "kk": "/ˌmɪsbɪˈheɪv/",
+                "zh": "行為不檢，表現不好",
+                "example": "Children who misbehave in class will be asked to stay after school.",
+                "example_zh": "在課堂上表現不乖的小朋友將被要求留校。"
+              },
+              {
+                "word": "disneyfication",
+                "kk": "/ˌdɪz.ni.fɪˈkeɪ.ʃən/",
+                "zh": "迪斯尼化（城市過度商業化、主題樂園化）",
+                "example": "Many historic towns fear the disneyfication of their local culture.",
+                "example_zh": "許多歷史古鎮擔心其本土文化的「迪斯尼化」。"
+              },
+              {
+                "word": "cap",
+                "kk": "/kæp/",
+                "zh": "限制，設定上限",
+                "example": "The city council voted to cap the number of daily visitors.",
+                "example_zh": "市議會投票決定限制每日遊客數量。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "The objective is to ___",
+                "zh": "我們的目標是……",
+                "explain": "用於正式或半正式場合中，說明某項政策或計劃的主要目的。",
+                "example_en": "The objective is to improve the quality of life for residents.",
+                "example_zh": "其目的是改善居民的生活品質。"
+              },
+              {
+                "pattern": "not anymore, ___",
+                "zh": "不再是這樣了，……",
+                "explain": "用來強調過去允許或常見的現象，現在已經透過新規禁止或改變。",
+                "example_en": "Not anymore, these new laws have banned this behavior.",
+                "example_zh": "不再是這樣了，這些新規已經禁止了這種行為。"
+              }
+            ],
+            "pattern": {
+              "en": "The objective is to ___",
+              "zh": "我們的目標是……"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "According to the global destination cities index, what was the most visited city in 2018?",
+                "question_zh": "根據影片，2018 年全球最多旅客造訪的城市是哪一個？",
+                "options": [
+                  "A. 倫敦",
+                  "B. 紐約",
+                  "C. 曼谷"
+                ],
+                "answer": "C",
+                "explain_zh": "影片中主持人提到 2018 年最熱門的城市是泰國曼谷（倫敦是第二名）。",
+                "review_zh": "聽力題複習：注意聽影片中主持人的問答與解答，曼谷是第一名。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Which city was ranked as the second most visited city in 2018?",
+                  "question_zh": "哪一個城市被列為 2018 年第二多旅客造訪的城市？",
+                  "options": [
+                    "A. 倫敦",
+                    "B. 紐約",
+                    "C. 曼谷"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "主持人解答倫敦在 2018 年排名第二。",
+                  "review_zh": "聽力複習：倫敦是第二名，曼谷是第一名。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What does the phrase 'clamp down' mean in the context of city regulations?",
+                "options": [
+                  "A. 鼓勵觀光客多拍照",
+                  "B. 官方正式嘗試停止或限制不良行為",
+                  "C. 擴大宣傳旅遊景點"
+                ],
+                "answer": "B",
+                "explain_zh": "clamp down 意指官方正式採取行動來阻止或限制特定行為（取締、打擊）。",
+                "review_zh": "單字片語複習：clamp down / crack down 指的是官方嚴格取締不良行為。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What does the term 'disneyfication' refer to?",
+                  "options": [
+                    "A. 將城市變得像迪士尼樂園一樣充滿卡通角色",
+                    "B. 將真實、歷史的環境變成人工的、商業化的環境",
+                    "C. 增加城市裡的免費遊樂設施"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "disneyfication 指將某個地方變成類似主題樂園般人工且過度商業化的環境。",
+                  "review_zh": "單字複習：disneyfication 指城市過度商業化與人工化。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Why have some Italian cities introduced new rules and fines for tourists?",
+                "options": [
+                  "A. 為了籌措更多城市建設經費",
+                  "B. 為了制止遊客的脫序與不當行為，改善居民生活",
+                  "C. 為了吸引更多富有的郵輪遊客"
+                ],
+                "answer": "B",
+                "explain_zh": "義大利城市引入新法規與罰款，是為了防止遊客出現不當行為（如涉水、赤裸上身），以改善當地居民與遊客的生活品質。",
+                "review_zh": "內容理解複習：新規主要是為了糾正旅客的不文明行為。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What is one of the main reasons why Bruges wants to cap cruise ship visitors?",
+                  "options": [
+                    "A. 郵輪遊客停留時間短且花費較少金錢",
+                    "B. 郵輪體積太大會破壞港口橋樑",
+                    "C. 當地居民不喜歡大海"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "布魯日等城市希望限制郵輪旅客，因為他們通常不過夜且花費較少。",
+                  "review_zh": "內容理解複習：郵輪客較少過夜花費，因此城市選擇限制人數。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "fill",
+                "question": "The city council decided to _____ the number of daily visitors to protect historic sites. (設定上限/限制)",
+                "answer": "cap",
+                "explain_zh": "句意為「市議會決定限制每日遊客數量以保護歷史古跡。」動詞用 cap。",
+                "review_zh": "填空題複習：cap 作動詞時意指「限制、設定上限」。",
+                "retest": {
+                  "type": "fill",
+                  "question": "The government needs to _____ down on illegal dumping to keep the streets clean. (嚴厲取締)",
+                  "answer": "clamp",
+                  "explain_zh": "句意為「政府需要嚴厲取締非法傾倒垃圾以保持街道清潔。」片語為 clamp down。",
+                  "review_zh": "填空複習：clamp down 意指強力取締。",
+                  "retest": null
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-26",
+          "topicIndex": 4,
+          "dayLabel": "第 26 回・極簡零基礎日語",
+          "topicName": "平假名 た行（たちつてと）",
+          "emoji": "🧭",
+          "accent": "amber",
+          "video": {
+            "videoId": "r9aH5OoyloM",
+            "url": "https://www.youtube.com/watch?v=r9aH5OoyloM",
+            "title": "How to read/write/listen to Hiragana Ta Row in 3 mins - Learn Japanese Hiragana Alphabet AIUEO Song",
+            "channel": "FunNihongo"
+          },
+          "audit": {
+            "duration_mmss": "02:58",
+            "cefr_level": "A1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這是一部專為兒童設計的日語平假名學習影片，重點介紹了「た行」（たちつてと）的發音與筆畫順序。影片透過色彩繽紛的動畫、可愛的插圖以及歌曲，幫助學習者輕鬆記住相關單字。最後還進行了總複習，加深學習印象。",
+            "key_english_words_heard": [
+              "FUN NIHONGO",
+              "Subscribe"
+            ],
+            "sample_lines_heard": [
+              "たこ",
+              "たき",
+              "たいこ"
+            ],
+            "video_main_subject": "Hiragana Ta-row (ta, chi, tsu, te, to)",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽這首歌裡「た、ち、つ、て、と」的發音，看誰唸得最清楚！",
+            "funny_point_zh": "學會「た」行就能指著章魚說「たこ」，跟日本朋友聊天更有趣！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "たこ",
+                "romaji": "ta-ko",
+                "zh": "章魚",
+                "emoji": "🐙"
+              },
+              {
+                "kana": "つき",
+                "romaji": "tsu-ki",
+                "zh": "月亮",
+                "emoji": "🌙"
+              },
+              {
+                "kana": "とり",
+                "romaji": "to-ri",
+                "zh": "鳥",
+                "emoji": "🐦"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "きて",
+                "romaji": "ki-te",
+                "zh": "請來（想請對方靠近時使用）"
+              }
+            ],
+            "ja_tip": "「つ」的形狀像一個彎曲的鉤子，發音時舌頭要輕輕抵住上顎喔！",
+            "ja_kana": [
+              {
+                "char": "た",
+                "romaji": "ta",
+                "from_word": "たこ（章魚）",
+                "mnemonic": "字形像一個「太」字少了一點，或是像章魚的頭與腳。"
+              },
+              {
+                "char": "ち",
+                "romaji": "chi",
+                "from_word": "ちず（地圖）",
+                "mnemonic": "字形像數字「5」上面多了一橫，像一把尖尖的尺。"
+              },
+              {
+                "char": "つ",
+                "romaji": "tsu",
+                "from_word": "つき（月亮）",
+                "mnemonic": "字形像一個彎彎的微笑月亮或魚鉤。"
+              },
+              {
+                "char": "て",
+                "romaji": "te",
+                "from_word": "て（手）",
+                "mnemonic": "字形像一個人伸出手臂的形狀。"
+              },
+              {
+                "char": "と",
+                "romaji": "to",
+                "from_word": "とり（鳥）",
+                "mnemonic": "字形像一根柱子旁邊掛著一個釣鉤。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "請問「たこ」的中文意思是？",
+                "options": [
+                  "A. 章魚",
+                  "B. 月亮",
+                  "C. 鳥"
+                ],
+                "answer": "A",
+                "explain_zh": "「たこ」對應的emoji是🐙，意思是章魚。",
+                "review_zh": "記得「た」行開頭的「たこ」就是章魚喔！",
+                "retest": "請問「つき」的中文意思是？ (選項：A. 月亮 / B. 鳥 / C. 手)"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問「つき」對應的圖案是？",
+                "options": [
+                  "A. 🐙",
+                  "B. 🌙",
+                  "C. 🐦"
+                ],
+                "answer": "B",
+                "explain_zh": "「つき」意思是月亮，對應的符號是🌙。",
+                "review_zh": "「つ」像彎彎的月亮，所以「つき」是月亮。",
+                "retest": "請問「とり」對應的圖案是？ (選項：A. 🌙 / B. 🐙 / C. 🐦)"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問「とり」的讀音是？",
+                "options": [
+                  "A. ta-ko",
+                  "B. tsu-ki",
+                  "C. to-ri"
+                ],
+                "answer": "C",
+                "explain_zh": "「とり」對應鳥（🐦），讀音是 to-ri。",
+                "review_zh": "「と」開頭的「とり」就是鳥的意思。",
+                "retest": "請問「たこ」的讀音是？ (選項：A. ta-ko / B. te-ku / C. to-ro)"
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "た",
+                "romaji": "ta",
+                "from_word": "たこ（章魚）",
+                "mnemonic": "字形像一個「太」字少了一點，或是像章魚的頭與腳。"
+              },
+              {
+                "kana": "ち",
+                "romaji": "chi",
+                "from_word": "ちず（地圖）",
+                "mnemonic": "字形像數字「5」上面多了一橫，像一把尖尖的尺。"
+              },
+              {
+                "kana": "つ",
+                "romaji": "tsu",
+                "from_word": "つき（月亮）",
+                "mnemonic": "字形像一個彎彎的微笑月亮或魚鉤。"
+              },
+              {
+                "kana": "て",
+                "romaji": "te",
+                "from_word": "て（手）",
+                "mnemonic": "字形像一個人伸出手臂的形狀。"
+              },
+              {
+                "kana": "と",
+                "romaji": "to",
+                "from_word": "とり（鳥）",
+                "mnemonic": "字形像一根柱子旁邊掛著一個釣鉤。"
+              }
+            ],
+            "ja_tip_zh": "「つ」的形狀像一個彎曲的鉤子，發音時舌頭要輕輕抵住上顎喔！"
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
