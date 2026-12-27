@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 52,
-  "dateLabel": "2026-12-26",
+  "dateLabel": "2026-12-27",
   "tracks": [
     {
       "id": "a2-junior",
@@ -9561,6 +9561,225 @@
             ]
           },
           "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-24",
+          "topicIndex": 3,
+          "dayLabel": "第 24 回・極簡零基礎日語",
+          "topicName": "平假名 さ行（さしすせそ）",
+          "emoji": "🏃",
+          "accent": "amber",
+          "video": {
+            "videoId": "nOiHIflBjuI",
+            "url": "https://www.youtube.com/watch?v=nOiHIflBjuI",
+            "title": "Ayumilove Japanese Hiragana Flash Card ( SA HII SU SE SO )",
+            "channel": "ayumilove8"
+          },
+          "audit": {
+            "duration_mmss": "01:43",
+            "cefr_level": "A1",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "本影片介紹日語平假名「さ行」五個假名（さ、し、す、せ、そ）。影片透過筆順動畫、發音示範及例字對照來教學。最後並透過測驗複習所學內容。",
+            "key_english_words_heard": [
+              "Japanese",
+              "Lesson",
+              "Hiragana",
+              "Techno",
+              "Trance"
+            ],
+            "sample_lines_heard": [
+              "Ayumilove Japanese Lesson",
+              "Hiragana",
+              "Hidden-Sanctuary for Techno Trance"
+            ],
+            "video_main_subject": "Japanese Hiragana sa-column lesson",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽這五個假名的筆順與發音，特別留意每一音是怎麼發出來的。",
+            "funny_point_zh": "學會這五個音，就能組み合わせ出好多日常小單字！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "さけ",
+                "romaji": "sa-ke",
+                "zh": "酒",
+                "emoji": "🍶"
+              },
+              {
+                "kana": "すし",
+                "romaji": "su-shi",
+                "zh": "壽司",
+                "emoji": "🍣"
+              },
+              {
+                "kana": "うし",
+                "romaji": "u-shi",
+                "zh": "牛",
+                "emoji": "🐮"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "うそ",
+                "romaji": "u-so",
+                "zh": "真的嗎？（朋友間開玩笑時說的「騙人／假話」）"
+              }
+            ],
+            "ja_tip": "「さ」和「ち」字形很像，「さ」右邊沒有連起來，記住口訣就不會搞混囉！",
+            "ja_kana": [
+              {
+                "char": "さ",
+                "romaji": "sa",
+                "from_word": "さけ（酒）",
+                "mnemonic": "像一個「さ」字，頭頂戴帽子。"
+              },
+              {
+                "char": "し",
+                "romaji": "shi",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像一根彎彎的釣魚鉤。"
+              },
+              {
+                "char": "す",
+                "romaji": "su",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像一條打結的緞帶。"
+              },
+              {
+                "char": "せ",
+                "romaji": "se",
+                "from_word": "せかい（世界）",
+                "mnemonic": "像注音的「せ」的形狀。"
+              },
+              {
+                "char": "そ",
+                "romaji": "so",
+                "from_word": "うそ（謊言）",
+                "mnemonic": "像寫一個英文字母的「z」再加個勾。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "請問平假名「さ」的正確讀音是什麼？",
+                "options": [
+                  "A. sa",
+                  "B. shi",
+                  "C. su"
+                ],
+                "answer": "A",
+                "explain_zh": "「さ」的發音是 sa，像中文的「薩」。",
+                "review_zh": "回顧一下：さ行第一個字是「さ（sa）」。",
+                "retest": {
+                  "question": "請問平假名「し」的正確讀音是什麼？",
+                  "options": [
+                    "A. sa",
+                    "B. shi",
+                    "C. se"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "「し」的發音是 shi，像英文的 she。",
+                  "review_zh": "回顧一下：し的發音是 shi。",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問「すし」這個單字的正確意思是？",
+                "options": [
+                  "A. 酒",
+                  "B. 牛",
+                  "C. 壽司"
+                ],
+                "answer": "C",
+                "explain_zh": "「すし」就是壽司的意思。",
+                "review_zh": "回顧一下：すし由「す」和「し」組成，意思是壽司。",
+                "retest": {
+                  "question": "請問「さけ」這個單字的正確意思是？",
+                  "options": [
+                    "A. 酒",
+                    "B. 壽司",
+                    "C. 牛"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「さけ」就是酒的意思。",
+                  "review_zh": "回顧一下：さけ意思是酒。",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問平假名「そ」的正確讀音是什麼？",
+                "options": [
+                  "A. se",
+                  "B. so",
+                  "C. su"
+                ],
+                "answer": "B",
+                "explain_zh": "「そ」的發音是 so。",
+                "review_zh": "回顧一下：さ行的最後一個字是「そ（so）」。",
+                "retest": {
+                  "question": "請問平假名「せ」的正確讀音是什麼？",
+                  "options": [
+                    "A. se",
+                    "B. so",
+                    "C. sa"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「せ」的發音是 se。",
+                  "review_zh": "回顧一下：せ的發音是 se。",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "さ",
+                "romaji": "sa",
+                "from_word": "さけ（酒）",
+                "mnemonic": "像一個「さ」字，頭頂戴帽子。"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像一根彎彎的釣魚鉤。"
+              },
+              {
+                "kana": "す",
+                "romaji": "su",
+                "from_word": "すし（壽司）",
+                "mnemonic": "像一條打結的緞帶。"
+              },
+              {
+                "kana": "せ",
+                "romaji": "se",
+                "from_word": "せかい（世界）",
+                "mnemonic": "像注音的「せ」的形狀。"
+              },
+              {
+                "kana": "そ",
+                "romaji": "so",
+                "from_word": "うそ（謊言）",
+                "mnemonic": "像寫一個英文字母的「z」再加個勾。"
+              }
+            ],
+            "ja_tip_zh": "「さ」和「ち」字形很像，「さ」右邊沒有連起來，記住口訣就不會搞混囉！"
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
