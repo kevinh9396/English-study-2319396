@@ -3,8 +3,8 @@
   "generationMode": "on_quiz_complete",
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
-  "isoWeek": 52,
-  "dateLabel": "2026-12-27",
+  "isoWeek": 53,
+  "dateLabel": "2026-12-28",
   "tracks": [
     {
       "id": "a2-junior",
