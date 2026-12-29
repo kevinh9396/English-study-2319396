@@ -3450,6 +3450,534 @@
               }
             ]
           }
+        },
+        {
+          "id": "a2-junior-gen-14",
+          "topicIndex": 15,
+          "dayLabel": "第 14 回",
+          "topicName": "健康與看醫生",
+          "emoji": "🏃",
+          "accent": "amber",
+          "video": {
+            "videoId": "glt2zWHW8Fo",
+            "url": "https://www.youtube.com/watch?v=glt2zWHW8Fo",
+            "title": "Easy English Listening Practice(A2 Level)丨A Day with the Family Doctor |  When Children Got Sick",
+            "channel": "Anna Daily English"
+          },
+          "audit": {
+            "duration_mmss": "07:58",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "波比早上起床覺得身體不舒服，有頭痛和喉嚨痛的症狀。媽媽帶他去看醫生，經診斷後發現只是普通的病毒感染，只需多休息和喝水。經過幾天的照顧，波比逐漸康復，並準備好重返學校。",
+            "key_english_words_heard": [
+              "fever",
+              "sore throat",
+              "doctor",
+              "thermometer",
+              "medicine",
+              "rest",
+              "hospital",
+              "appointment"
+            ],
+            "sample_lines_heard": [
+              "Good morning, Bobby!",
+              "My head hurts. And my throat feels bad.",
+              "You have a fever."
+            ],
+            "video_main_subject": "A child feeling sick and visiting the doctor with his mom",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：媽媽幫 Bobby 量體溫時，發現他有什麼感覺？",
+            "funny_point_zh": "Bobby 聽到要去醫院嚇壞了，後來聽到只是看醫生才鬆了一口氣！",
+            "vocab": [
+              {
+                "word": "fever",
+                "kk": "/ˈfiːvɚ/",
+                "zh": "發燒",
+                "example": "He has a fever.",
+                "example_zh": "他發燒了。"
+              },
+              {
+                "word": "throat",
+                "kk": "/θroʊt/",
+                "zh": "喉嚨",
+                "example": "My throat hurts.",
+                "example_zh": "我的喉嚨痛。"
+              },
+              {
+                "word": "rest",
+                "kk": "/rɛst/",
+                "zh": "休息",
+                "example": "You need rest.",
+                "example_zh": "你需要休息。"
+              },
+              {
+                "word": "medicine",
+                "kk": "/ˈmɛdɪsən/",
+                "zh": "藥",
+                "example": "Take this medicine.",
+                "example_zh": "吃這包藥。"
+              },
+              {
+                "word": "doctor",
+                "kk": "/ˈdɑːktɚ/",
+                "zh": "醫生",
+                "example": "See the doctor.",
+                "example_zh": "看醫生。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "いしゃ",
+                "romaji": "isha",
+                "zh": "醫生",
+                "emoji": "👨‍⚕️"
+              },
+              {
+                "kana": "くすり",
+                "romaji": "kusuri",
+                "zh": "藥",
+                "emoji": "💊"
+              },
+              {
+                "kana": "ねむい",
+                "romaji": "nemui",
+                "zh": "想睡覺",
+                "emoji": "😴"
+              }
+            ],
+            "pattern": {
+              "en": "I don't feel good.",
+              "zh": "我感覺很不舒服。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Mom",
+                "en": "What is wrong?",
+                "zh": "怎麼了？"
+              },
+              {
+                "speaker": "Bobby",
+                "en": "My head hurts.",
+                "zh": "我頭痛。"
+              },
+              {
+                "speaker": "Mom",
+                "en": "You have fever.",
+                "zh": "你發燒了。"
+              },
+              {
+                "speaker": "Bobby",
+                "en": "I need rest.",
+                "zh": "我需要休息。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "He feels very sick.",
+                "question_zh": "聽力測驗：這位男孩現在身體狀況如何？",
+                "options": [
+                  "A. 他覺得非常生氣",
+                  "B. 他覺得非常不舒服",
+                  "C. 他覺得非常開心"
+                ],
+                "answer": "B",
+                "explain_zh": "聽力內容說他感覺很不舒服 (sick)。",
+                "review_zh": "sick 代表生病或不舒服。",
+                "retest": {
+                  "listen_en": "She looks very sick.",
+                  "question_zh": "聽力測驗：這位女孩目前的狀態是什麼？",
+                  "options": [
+                    "A. 她看起來生病了",
+                    "B. 她看起來很快樂",
+                    "C. 她看起來很疲倦"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "聽力句子意思是她看起來生病了。",
+                  "review_zh": "sick 指生病。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Take this warm water.",
+                "question_zh": "聽力測驗：媽媽請 Bobby 喝什麼？",
+                "options": [
+                  "A. 喝果汁",
+                  "B. 喝牛奶",
+                  "C. 喝溫水"
+                ],
+                "answer": "C",
+                "explain_zh": "聽力提到請他喝溫水 (warm water)。",
+                "review_zh": "water 是水。",
+                "retest": {
+                  "listen_en": "Drink some cold water.",
+                  "question_zh": "聽力測驗：對方建議喝什麼？",
+                  "options": [
+                    "A. 一些冷水",
+                    "B. 一些茶水",
+                    "C. 一些咖啡"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "聽力提到喝冷水 (cold water)。",
+                  "review_zh": "water 代表水。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "當你發燒時，英文單字是？",
+                "options": [
+                  "A. fever",
+                  "B. water",
+                  "C. school"
+                ],
+                "answer": "A",
+                "explain_zh": "fever 是發燒的意思。",
+                "review_zh": "fever 代表發燒。",
+                "retest": {
+                  "question": "當你喉嚨痛，英文單字是？",
+                  "options": [
+                    "A. throat",
+                    "B. apple",
+                    "C. desk"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "throat 是喉嚨。",
+                  "review_zh": "throat 代表喉嚨。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "生病時醫生給你的藥，英文是？",
+                "options": [
+                  "A. book",
+                  "B. medicine",
+                  "C. door"
+                ],
+                "answer": "B",
+                "explain_zh": "medicine 是藥。",
+                "review_zh": "medicine 代表藥。",
+                "retest": {
+                  "question": "幫你治病的專業人士，英文是？",
+                  "options": [
+                    "A. doctor",
+                    "B. cat",
+                    "C. car"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "doctor 是醫生。",
+                  "review_zh": "doctor 代表醫生。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "I need to _____ in bed. (我需要在床上休息。)",
+                "answer": "rest",
+                "explain_zh": "rest 是休息的意思。",
+                "review_zh": "rest 代表休息。",
+                "retest": {
+                  "question": "My _____ hurts today. (我今天頭痛。)",
+                  "answer": "head",
+                  "explain_zh": "head 是頭。",
+                  "review_zh": "head 代表頭。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文的「いしゃ」中文意思是？",
+                "options": [
+                  "A. 醫生",
+                  "B. 藥",
+                  "C. 貓"
+                ],
+                "answer": "A",
+                "explain_zh": "いしゃ (isha) 是醫生。",
+                "review_zh": "いしゃ 代表醫生。",
+                "retest": {
+                  "question": "日文的「くすり」中文意思是？",
+                  "options": [
+                    "A. 藥",
+                    "B. 水",
+                    "C. 書"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "くすり (kusuri) 是藥。",
+                  "review_zh": "くすり 代表藥。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-junior-gen-15",
+          "topicIndex": 15,
+          "dayLabel": "第 15 回",
+          "topicName": "健康與看醫生",
+          "emoji": "🏃",
+          "accent": "emerald",
+          "video": {
+            "videoId": "ikQcCRXgCkU",
+            "url": "https://www.youtube.com/watch?v=ikQcCRXgCkU",
+            "title": "Easy English Listening Practice(A2 Level)丨 When Children Got Sick丨See a Doctor (Re upload version)",
+            "channel": "Anna Daily English"
+          },
+          "audit": {
+            "duration_mmss": "07:58",
+            "cefr_level": "A2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "波比早晨醒來時感到身體不適，出現了頭痛和喉嚨痛的症狀。媽媽為他量了體溫發現他發燒了，於是打電話幫他預約了家庭醫生。醫生檢查後確認是常見的病毒感染，囑咐他多喝水並好好休息。",
+            "key_english_words_heard": [
+              "fever",
+              "sore throat",
+              "temperature",
+              "doctor",
+              "medicine",
+              "rest",
+              "hospital",
+              "school"
+            ],
+            "sample_lines_heard": [
+              "Good morning, Bobby! Time to wake up for school.",
+              "Mom... I don't feel good. My head hurts. And my throat feels bad.",
+              "You have a fever. It's not very high, but you're sick."
+            ],
+            "video_main_subject": "A sick boy visiting the family doctor with his mom",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：醫生說 Bobby 得到什麼病？",
+            "funny_point_zh": "Bobby 聽到看醫生就緊張，但醫生一說「不用打針」馬上就笑了！",
+            "vocab": [
+              {
+                "word": "fever",
+                "kk": "/ˈfivɚ/",
+                "zh": "發燒",
+                "example": "He has a fever.",
+                "example_zh": "他發燒了。"
+              },
+              {
+                "word": "throat",
+                "kk": "/θrot/",
+                "zh": "喉嚨",
+                "example": "My throat hurts.",
+                "example_zh": "我的喉嚨痛。"
+              },
+              {
+                "word": "medicine",
+                "kk": "/ˈmɛdəsən/",
+                "zh": "藥",
+                "example": "Take this medicine.",
+                "example_zh": "吃這包藥。"
+              },
+              {
+                "word": "rest",
+                "kk": "/rɛst/",
+                "zh": "休息",
+                "example": "You need rest.",
+                "example_zh": "你需要休息。"
+              },
+              {
+                "word": "doctor",
+                "kk": "/ˈdɑktɚ/",
+                "zh": "醫生",
+                "example": "See the doctor.",
+                "example_zh": "去看醫生。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "いしゃ",
+                "romaji": "isha",
+                "zh": "醫生",
+                "emoji": "👨‍⚕️"
+              },
+              {
+                "kana": "くすり",
+                "romaji": "kusuri",
+                "zh": "藥",
+                "emoji": "💊"
+              },
+              {
+                "kana": "ねつ",
+                "romaji": "netsu",
+                "zh": "發燒",
+                "emoji": "🌡️"
+              }
+            ],
+            "pattern": {
+              "en": "My throat hurts.",
+              "zh": "我的喉嚨痛。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Bobby",
+                "en": "I feel sick.",
+                "zh": "我覺得身體不舒服。"
+              },
+              {
+                "speaker": "Mom",
+                "en": "You have a fever.",
+                "zh": "你發燒了。"
+              },
+              {
+                "speaker": "Bobby",
+                "en": "Do I need shots?",
+                "zh": "我需要打針嗎？"
+              },
+              {
+                "speaker": "Doctor",
+                "en": "No shots today.",
+                "zh": "今天不用打針。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "He has a fever.",
+                "question_zh": "聽力測驗：這個句子是什麼意思？",
+                "options": [
+                  "A. 他發燒了。",
+                  "B. 他肚子餓了。",
+                  "C. 他想喝水。"
+                ],
+                "answer": "A",
+                "explain_zh": "“He has a fever.” 意思是「他發燒了」。",
+                "review_zh": "記得 “fever” 是發燒的意思。",
+                "retest": {
+                  "listen_en": "She has a fever.",
+                  "question_zh": "聽力測驗：這個句子是什麼意思？",
+                  "options": [
+                    "A. 她發燒了。",
+                    "B. 她頭痛。",
+                    "C. 她在休息。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“She has a fever.” 意思是「她發燒了」。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "My throat hurts.",
+                "question_zh": "聽力測驗：這個句子是什麼意思？",
+                "options": [
+                  "A. 我的手痛。",
+                  "B. 我的喉嚨痛。",
+                  "C. 我的頭痛。"
+                ],
+                "answer": "B",
+                "explain_zh": "“My throat hurts.” 意思是「我的喉嚨痛」。",
+                "review_zh": "記得 “throat” 是喉嚨的意思。",
+                "retest": {
+                  "listen_en": "His throat hurts.",
+                  "question_zh": "聽力測驗：這個句子是什麼意思？",
+                  "options": [
+                    "A. 他的腳痛。",
+                    "B. 他的喉嚨痛。",
+                    "C. 他的肚子痛。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "“His throat hurts.” 意思是「他的喉嚨痛」。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "句意測驗：下列何者是「你需要休息」的英文？",
+                "options": [
+                  "A. You need rest.",
+                  "B. You need water.",
+                  "C. You need food."
+                ],
+                "answer": "A",
+                "explain_zh": "「你需要休息」的英文是 “You need rest.”。",
+                "review_zh": "“rest” 的意思是休息。",
+                "retest": {
+                  "question": "句意測驗：下列何者是「我需要休息」的英文？",
+                  "options": [
+                    "A. I need rest.",
+                    "B. I need sleep.",
+                    "C. I need water."
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「我需要休息」的英文是 “I need rest.”。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "單字測驗：哪一個單字代表「醫生」？",
+                "options": [
+                  "A. nurse",
+                  "B. doctor",
+                  "C. teacher"
+                ],
+                "answer": "B",
+                "explain_zh": "“doctor” 代表「醫生」，“nurse” 是護理師。",
+                "review_zh": "“doctor” 就是醫生。",
+                "retest": {
+                  "question": "單字測驗：哪一個單字代表「藥」？",
+                  "options": [
+                    "A. water",
+                    "B. soup",
+                    "C. medicine"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "“medicine” 代表「藥」。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "拼字測驗：他發燒了。He has a _____. (請填入正確單字)",
+                "answer": "fever",
+                "explain_zh": "「發燒」的英文單字是 “fever”。",
+                "review_zh": "“fever” 拼法是 f-e-v-e-r。",
+                "retest": {
+                  "question": "拼字測驗：我的喉嚨痛。My _____ hurts.",
+                  "answer": "throat",
+                  "explain_zh": "「喉嚨」的英文單字是 “throat”。",
+                  "type": "fill"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文小考：日文的「くすり」(kusuri) 是中文的什麼？",
+                "options": [
+                  "A. 醫生",
+                  "B. 藥",
+                  "C. 發燒"
+                ],
+                "answer": "B",
+                "explain_zh": "「くすり」(kusuri) 中文意思是「藥」。",
+                "review_zh": "「くすり」就是藥。",
+                "retest": {
+                  "question": "日文小考：日文的「ねつ」(netsu) 是中文的什麼？",
+                  "options": [
+                    "A. 發燒",
+                    "B. 醫生",
+                    "C. 喉嚨"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「ねつ」(netsu) 中文意思是「發燒」。",
+                  "type": "ja_mcq"
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -5439,6 +5967,453 @@
                   "answer": "refugees",
                   "explain_zh": "句意為「成千上萬的難民因戰爭被迫離開家園」，空格處應填入複數名詞 refugees。",
                   "review_zh": "複習 refugee（難民）的拼法與複數變化。",
+                  "retest": null,
+                  "type": "fill"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-9",
+          "topicIndex": 6,
+          "dayLabel": "第 9 回",
+          "topicName": "佛羅里達海峽的海上危險（Florida Straits）",
+          "emoji": "🌦️",
+          "accent": "emerald",
+          "video": {
+            "videoId": "oRF4hN1-eyA",
+            "url": "https://www.youtube.com/watch?v=oRF4hN1-eyA",
+            "title": "REFUGEE by Alan Gratz | 5-4-3-2-1 Book Review & Analysis",
+            "channel": "Milana"
+          },
+          "audit": {
+            "duration_mmss": "04:02",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "這部影片是一份關於亞倫·葛拉茲（Alan Gratz）所著青少年小說《難民》（Refugee）的讀書報告。影片詳細分析了書中的主要角色約瑟（Josef）、伊莎貝爾（Isabel）和馬哈茂德（Mahmoud）的經歷，探討了成熟與責任、希望與犧牲等核心主題。報告最後給予了該書9/10的高評價，並推薦給對歷史小說感興趣的讀者。",
+            "key_english_words_heard": [
+              "refugee",
+              "maturity",
+              "responsibility",
+              "parallel storylines",
+              "foreshadowing",
+              "symbolism",
+              "imagery",
+              "sacrifice"
+            ],
+            "sample_lines_heard": [
+              "Refugee by Alan Gratz.",
+              "In the past six months, Josef and his father had traded places.",
+              "The major takeaway from the book Refugee is the power of family and sacrifices."
+            ],
+            "video_main_subject": "Book report and literary analysis of Alan Gratz's novel Refugee",
+            "matches_topic": false
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片中提到主角 Josef 面臨了哪一種危險。",
+            "funny_point_zh": "當心被影片裡密密麻麻的紅色斑馬紋斑馬線晃到頭暈！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjuˈdʒi/",
+                "zh": "難民",
+                "example": "The refugee crossed the border safely.",
+                "example_zh": "難民安全地越過了邊界。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊界",
+                "example": "They reached the border at night.",
+                "example_zh": "他們在夜裡到達了邊界。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃脫",
+                "example": "Isabel tried to escape Cuba.",
+                "example_zh": "伊莎貝爾試圖逃離古巴。"
+              },
+              {
+                "word": "persecution",
+                "kk": "/ˌpɜːrsɪˈkjuːʃən/",
+                "zh": "迫害",
+                "example": "Josef ran from Nazi persecution.",
+                "example_zh": "約瑟夫逃離了納粹迫害。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Hope kept the family alive.",
+                "example_zh": "希望讓這個家庭活了下來。"
+              }
+            ],
+            "japanese": [],
+            "pattern": {
+              "en": "Hope gave them strength to survive.",
+              "zh": "希望給了他們生存的力量。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Teacher",
+                "en": "Why did Josef escape Germany?",
+                "zh": "約瑟夫為什麼要逃離德國？"
+              },
+              {
+                "speaker": "Student",
+                "en": "He ran from Nazi persecution.",
+                "zh": "他為了躲避納粹迫害而逃跑。"
+              },
+              {
+                "speaker": "Teacher",
+                "en": "What did Isabel cross?",
+                "zh": "伊莎貝爾穿越了什麼？"
+              },
+              {
+                "speaker": "Student",
+                "en": "She crossed the dangerous sea.",
+                "zh": "她穿越了危險的大海。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "The refugee crossed the border.",
+                "question_zh": "聽力測驗：根據聽到的句子，這名逃難者做了什麼？",
+                "options": [
+                  "A. 穿越了邊界",
+                  "B. 回到了家鄉",
+                  "C. 買了一張船票"
+                ],
+                "answer": "A",
+                "explain_zh": "聽到的句子 'The refugee crossed the border.' 意思是『難民穿越了邊界』。",
+                "review_zh": "複習：refugee 是難民，cross the border 是穿越邊界。",
+                "retest": {
+                  "listen_en": "The refugee reached the border.",
+                  "question_zh": "再測一次：根據聽到的句子，這名難民怎麼了？",
+                  "options": [
+                    "A. 抵達了邊界",
+                    "B. 遺失了護照",
+                    "C. 離開了船隻"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句子 'The refugee reached the border.' 意指難民抵達了邊界。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Isabel tried to escape Cuba.",
+                "question_zh": "聽力測驗：根據聽到的句子，伊莎貝爾試圖做什麼？",
+                "options": [
+                  "A. 逃離古巴",
+                  "B. 留在邁阿密",
+                  "C. 進入德國"
+                ],
+                "answer": "A",
+                "explain_zh": "聽到的句子 'Isabel tried to escape Cuba.' 意思是『伊莎貝爾試圖逃離古巴』。",
+                "review_zh": "複習：escape 是逃離、逃脫的意思。",
+                "retest": {
+                  "listen_en": "Josef tried to escape Germany.",
+                  "question_zh": "再測一次：根據聽到的句子，約瑟夫試圖做什麼？",
+                  "options": [
+                    "A. 逃離德國",
+                    "B. 返回敘利亞",
+                    "C. 穿越佛羅里達海峽"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句子 'Josef tried to escape Germany.' 意指約瑟夫試圖逃離德國。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "In the novel Refugee, what does Josef try to escape from?",
+                "options": [
+                  "A. Nazi persecution",
+                  "B. A hurricane in Cuba",
+                  "C. A civil war in Syria"
+                ],
+                "answer": "A",
+                "explain_zh": "在小說《Refugee》中，Josef 是 1938 年納粹德國的猶太男孩，他逃離的是納粹迫害 (Nazi persecution)。",
+                "review_zh": "複習：Josef 的故事背景是納粹德國的迫害。",
+                "retest": {
+                  "question": "In the novel Refugee, what does Mahmoud try to escape from?",
+                  "options": [
+                    "A. The war in Syria",
+                    "B. The St. Louis ship",
+                    "C. The Cuban revolution"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Mahmoud 是 2015 年敘利亞的男孩，他逃離的是敘利亞內戰。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Which word means a person who has been forced to leave their country to escape war or persecution?",
+                "options": [
+                  "A. refugee",
+                  "B. captain",
+                  "C. tourist"
+                ],
+                "answer": "A",
+                "explain_zh": "refugee（難民）是指因戰爭或迫害被迫離開國家的人。",
+                "review_zh": "複習：refugee 是本小說的核心關鍵字，意指難民。",
+                "retest": {
+                  "question": "Which word means a line separating two countries or areas?",
+                  "options": [
+                    "A. border",
+                    "B. ocean",
+                    "C. harbor"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "border 的意思是國與國或地區之間的邊界。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Even in dangerous situations, _____ gives people strength to survive. (希望)",
+                "answer": "hope",
+                "explain_zh": "空格處應填入表示「希望」的名詞 hope，呼應影片中強調的主題。",
+                "review_zh": "複習：hope 是支撐難民活下去的重要力量。",
+                "retest": {
+                  "question": "The family had to cross the _____ to find safety. (邊界)",
+                  "answer": "border",
+                  "explain_zh": "空格處應填入表示「邊界」的名詞 border。",
+                  "type": "fill"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b1-next-gen-10",
+          "topicIndex": 7,
+          "dayLabel": "第 10 回",
+          "topicName": "2015 年敘利亞難民走向歐洲的路線",
+          "emoji": "✨",
+          "accent": "indigo",
+          "video": {
+            "videoId": "twNd7UaZe1M",
+            "url": "https://www.youtube.com/watch?v=twNd7UaZe1M",
+            "title": "BBC Learning  'Seeking Refuge' Series   Ali's Story",
+            "channel": "Yan Hu"
+          },
+          "audit": {
+            "duration_mmss": "03:26",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 1,
+            "summary_zh_tw": "這部影片講述了一個年輕男孩阿里從阿富汗逃難至英國的真實故事。阿里在童年時期經歷了戰爭與動盪，隨後與家人分開並獨自踏上避難之旅。抵達英國後，他在語言不通和文化差異的困境中逐漸適應新生活，並透過畫畫表達對家人的思念與期盼。",
+            "key_english_words_heard": [
+              "Afghanistan",
+              "family",
+              "mountains",
+              "England",
+              "school",
+              "football",
+              "pictures"
+            ],
+            "sample_lines_heard": [
+              "I came from Afghanistan, I was quite happy there with my family all together.",
+              "My grandmom decided all of us go to a safer place in Europe.",
+              "Four and a half years passed, and then we had a phone call."
+            ],
+            "video_main_subject": "Ali's journey from Afghanistan to England as a refugee",
+            "matches_topic": false
+          },
+          "course": {
+            "watch_task_zh": "注意聽男孩剛到英國時，他在學校只會說哪一個英文單字？",
+            "funny_point_zh": "畫畫時連蜘蛛人也來參戰，孩子的想像力真是無極限！",
+            "vocab": [
+              {
+                "word": "refugee",
+                "kk": "/ˌrɛfjuˈdʒi/",
+                "zh": "難民",
+                "example": "He is a refugee.",
+                "example_zh": "他是個難民。"
+              },
+              {
+                "word": "border",
+                "kk": "/ˈbɔːrdər/",
+                "zh": "邊境",
+                "example": "Cross the border now.",
+                "example_zh": "現在跨過邊境。"
+              },
+              {
+                "word": "escape",
+                "kk": "/ɪˈskeɪp/",
+                "zh": "逃跑",
+                "example": "They escaped the war.",
+                "example_zh": "他們逃離了戰爭。"
+              },
+              {
+                "word": "persecution",
+                "kk": "/ˌpɜːrsɪˈkjuːʃən/",
+                "zh": "迫害",
+                "example": "Fleeing from persecution.",
+                "example_zh": "逃離迫害。"
+              },
+              {
+                "word": "hope",
+                "kk": "/hoʊp/",
+                "zh": "希望",
+                "example": "Never lose hope.",
+                "example_zh": "永遠不要失去希望。"
+              }
+            ],
+            "japanese": [],
+            "pattern": {
+              "en": "We had to escape the war.",
+              "zh": "我們不得不逃離戰爭。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Ali",
+                "en": "Where is my family?",
+                "zh": "我的家人在哪裡？"
+              },
+              {
+                "speaker": "Friend",
+                "en": "They will come soon.",
+                "zh": "他們很快就會來。"
+              },
+              {
+                "speaker": "Ali",
+                "en": "I miss my dad.",
+                "zh": "我很想念我爸爸。"
+              },
+              {
+                "speaker": "Friend",
+                "en": "Stay strong with us.",
+                "zh": "和我們一起堅強點。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Cross the border now.",
+                "question_zh": "聽力測驗：請根據聽到的句子選出正確的中文意思。",
+                "options": [
+                  "A. 現在跨過邊境。",
+                  "B. 在邊境等待。",
+                  "C. 離開這個國家。"
+                ],
+                "answer": "A",
+                "explain_zh": "句子「Cross the border now.」意指「現在跨過邊境。」，與小說中主角穿越國界的情境相符。",
+                "review_zh": "複習：border 意思是邊境，cross 是跨越。",
+                "retest": {
+                  "listen_en": "Fleeing from persecution.",
+                  "question_zh": "聽力測驗：請根據聽到的句子選出正確的中文意思。",
+                  "options": [
+                    "A. 尋找新家園。",
+                    "B. 逃離迫害。",
+                    "C. 戰勝敵人。"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "句子「Fleeing from persecution.」意指「逃離迫害。」，這也是難民流離失所的主因。",
+                  "review_zh": "複習：persecution 意思是迫害。",
+                  "retest": null,
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Never lose hope.",
+                "question_zh": "聽力測驗：請根據聽到的句子選出正確的中文意思。",
+                "options": [
+                  "A. 永遠不要失去希望。",
+                  "B. 忘記過去的事。",
+                  "C. 尋找新的朋友。"
+                ],
+                "answer": "A",
+                "explain_zh": "句子「Never lose hope.」意指「永遠不要失去希望。」，傳遞出面對困境時的正向力量。",
+                "review_zh": "複習：hope 是希望，never 是從不。",
+                "retest": {
+                  "listen_en": "They escaped the war.",
+                  "question_zh": "聽力測驗：請根據聽到的句子選出正確的中文意思。",
+                  "options": [
+                    "A. 他們開始了戰爭。",
+                    "B. 他們結束了戰爭。",
+                    "C. 他們逃離了戰爭。"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "句子「They escaped the war.」意指「他們逃離了戰爭。」，描述了難民離開戰亂家園的經歷。",
+                  "review_zh": "複習：escape 是逃跑，war 是戰爭。",
+                  "retest": null,
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "In the novel *Refugee*, Mahmoud flees from Syria in what year, matching the 2015 European migrant crisis shown in the video?",
+                "options": [
+                  "A. 1938",
+                  "B. 1994",
+                  "C. 2015"
+                ],
+                "answer": "C",
+                "explain_zh": "在小說《Refugee》中，敘利亞男孩 Mahmoud 的故事背景正是 2015 年的敘利亞難民危機。",
+                "review_zh": "複習：Mahmoud 代表 2015 年的敘利亞難民。",
+                "retest": {
+                  "question": "Which character in the novel *Refugee* escapes from Nazi Germany in 1938?",
+                  "options": [
+                    "A. Josef",
+                    "B. Isabel",
+                    "C. Mahmoud"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "小說中 Josef 來自 1938 年的納粹德國，搭乘聖路易號逃亡。",
+                  "review_zh": "複習：Josef 的故事發生在 1938 年。",
+                  "retest": null,
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What is the main reason why refugees like Ali in the video leave their homeland?",
+                "options": [
+                  "A. For a better holiday",
+                  "B. To escape war and danger",
+                  "C. To study in a new school"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中的孩子因為家鄉爆發戰爭與危險被迫逃離，成為難民。",
+                "review_zh": "複習：難民因為戰爭與迫害而逃離家園。",
+                "retest": {
+                  "question": "How did Ali feel when he first arrived in a new country without knowing the language well?",
+                  "options": [
+                    "A. Excited and loud",
+                    "B. Confused and frustrated",
+                    "C. Angry at everyone"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "剛到新環境又不會說當地語言時，主角感到十分困惑與挫折。",
+                  "review_zh": "複習：語言不通會讓人感到挫折與尷尬。",
+                  "retest": null,
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "People who are forced to leave their country because of war or persecution are called _____ (難民).",
+                "answer": "refugees",
+                "explain_zh": "句意為「因戰爭或迫害而被迫離開國家的人們被稱為難民（refugees）。」",
+                "review_zh": "複習：refugees 是難民的複數形。",
+                "retest": {
+                  "question": "Ali and his family had to _____ (逃跑) from the war in Afghanistan.",
+                  "answer": "escape",
+                  "explain_zh": "句意為「阿里和他的家人必須從阿富汗的戰爭中逃跑（escape）。」",
+                  "review_zh": "複習：escape 是動詞「逃跑、逃離」。",
                   "retest": null,
                   "type": "fill"
                 }
@@ -10560,6 +11535,208 @@
             "ja_tip_zh": "數字「四」和「七」在日文裡有不同的唸法，數數時先記住最常用的「よん」跟「なな」即可！"
           },
           "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-29",
+          "topicIndex": 14,
+          "dayLabel": "第 29 回・中高級英語",
+          "topicName": "說故事的技巧",
+          "emoji": "🍱",
+          "accent": "indigo",
+          "video": {
+            "videoId": "ZmNpeXTj2c4",
+            "url": "https://www.youtube.com/watch?v=ZmNpeXTj2c4",
+            "title": "The Secret to Telling a Great Story — in Less Than 60 Seconds | Jenny Hoyos | TED",
+            "channel": "TED"
+          },
+          "audit": {
+            "duration_mmss": "04:00",
+            "cefr_level": "B2",
+            "speech_speed": "fast",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 4,
+            "summary_zh_tw": "講者分享如何在六十秒內透過提問、衝突與解答來說一個吸引人的故事。她以自己開車時在後座煎漢堡排並與母親互動的影片為例，說明情節張力如何吸引觀眾。演講強調好的故事能引起好奇心並滿足觀眾對解答的期待。",
+            "key_english_words_heard": [
+              "storytelling",
+              "question",
+              "conflict",
+              "journey",
+              "answer"
+            ],
+            "sample_lines_heard": [
+              "Have you ever wondered how much ice cream you can get for a dollar?",
+              "Many great stories start with a question.",
+              "And after you've hooked your audience, you want to take them on a journey building up to your answer."
+            ],
+            "video_main_subject": "how to tell a story in under 60 seconds",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "請注意聽講者提到，要吸引觀眾的第一步應該從什麼開始？",
+            "funny_point_zh": "講者在開車點餐的得來速車道上直接拿平底鍋煎肉排，讓媽媽在一旁超崩潰！",
+            "vocab": [
+              {
+                "word": "framework",
+                "kk": "/ˈfreɪmˌwɜrk/",
+                "zh": "框架、架構",
+                "example": "A clear framework helps us structure our presentation effectively.",
+                "example_zh": "清晰的架構有助於我們有效地組織簡報。"
+              },
+              {
+                "word": "instantly",
+                "kk": "/ˈɪnstəntli/",
+                "zh": "立即、馬上",
+                "example": "The shocking headline instantly grabbed the audience's attention.",
+                "example_zh": "這則聳動的標題立即吸引了觀眾的目光。"
+              },
+              {
+                "word": "progression",
+                "kk": "/prəˈɡrɛʃən/",
+                "zh": "進展、演變",
+                "example": "We can see a clear progression in the quality of her work.",
+                "example_zh": "我們可以看到她作品品質有明顯的進步。"
+              },
+              {
+                "word": "conflict",
+                "kk": "/ˈkɑnˌflɪkt/",
+                "zh": "衝突、矛盾",
+                "example": "Every good story needs some conflict to keep viewers engaged.",
+                "example_zh": "每個好故事都需要一些衝突來維持觀眾的投入。"
+              },
+              {
+                "word": "uncertain",
+                "kk": "/ʌnˈsɜrtən/",
+                "zh": "不確定的、未知的",
+                "example": "The ending remains uncertain until the very last second.",
+                "example_zh": "結局直到最後一秒仍然充滿不確定性。"
+              },
+              {
+                "word": "concisely",
+                "kk": "/kənˈsaɪsli/",
+                "zh": "簡潔地、精煉地",
+                "example": "Please explain your main idea clearly and concisely.",
+                "example_zh": "請清晰且簡潔地解釋你的主要核心概念。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "___ should be told in less than ___",
+                "zh": "……應該在……以內講完",
+                "explain": "用於強調故事或簡報需要精簡、控制在一定時間內講完。",
+                "example_en": "Great stories should be told in less than sixty seconds.",
+                "example_zh": "好故事應該在六十秒內講完。"
+              },
+              {
+                "pattern": "___ is the key to ___",
+                "zh": "……是……的關鍵",
+                "explain": "用於點出達成某個目標的核心要素或秘訣。",
+                "example_en": "Building tension is the key to making a satisfying ending.",
+                "example_zh": "建立張力是營造令人滿意結局的關鍵。"
+              }
+            ],
+            "pattern": {
+              "en": "___ is the key to ___",
+              "zh": "……是……的關鍵"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Many great stories start with a question.",
+                "question_zh": "講者提到許多偉大的故事通常從什麼開始？",
+                "options": [
+                  "A. 一個笑話",
+                  "B. 一個問題",
+                  "C. 一段回憶"
+                ],
+                "answer": "B",
+                "explain_zh": "講者在影片中明確指出，許多偉大的故事都是從一個問題（question）開始的。",
+                "review_zh": "複習提示：講者建議用引人好奇的疑問句作為開場。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Great stories should be told in less than sixty seconds.",
+                  "question_zh": "講者認為好故事應該在幾秒內講完？",
+                  "options": [
+                    "A. 30秒內",
+                    "B. 45秒內",
+                    "C. 60秒內"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "講者在影片中提到，精彩的故事應該在不到六十秒的時間內講完。",
+                  "review_zh": "複習提示：60 秒是短影音與精鍊故事的時間標準。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "為什麼講者要在影片中加入媽媽在一旁碎念的 B-Plot（副線劇情）？",
+                "options": [
+                  "A. 為了增加衝突感，讓觀眾更投入",
+                  "B. 為了展示如何自己煮漢堡",
+                  "C. 為了證明媽媽開車技術很好"
+                ],
+                "answer": "A",
+                "explain_zh": "講者提到，如果沒有衝突（conflict），觀眾就不夠投入，所以利用媽媽的反應作為 B-Plot 來增加張力與趣味。",
+                "review_zh": "複習提示：衝突與副線能有效提升觀眾的參與感與好奇心。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "講者在文章中強調，故事的結局應該具備什麼特質才能吸引人？",
+                  "options": [
+                    "A. 完美預測",
+                    "B. 感到不確定與懸疑",
+                    "C. 超長鋪陳"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "講者指出，答案必須讓人感到不確定（uncertain），才能營造出令人滿意的結局。",
+                  "review_zh": "複習提示：保持懸疑感能讓觀眾捨不得離開。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "根據影片，講者用來形容「立即抓住觀眾注意力」的英文單字是哪一個？",
+                "options": [
+                  "A. instantly",
+                  "B. slowly",
+                  "C. randomly"
+                ],
+                "answer": "A",
+                "explain_zh": "instantly 意思是「立即、馬上」，用來形容要馬上吸引觀眾的目光。",
+                "review_zh": "複習提示：instantly 等同於 immediately，強調動作的即時性。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "講者在影片中提到，故事的架構英文稱為什麼？",
+                  "options": [
+                    "A. framework",
+                    "B. homework",
+                    "C. housework"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "framework 的意思是「框架、架構」，可以用來指說故事的骨幹與模式。",
+                  "review_zh": "複習提示：framework 是表達系統化架構的好單字。",
+                  "retest": null
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Every good story needs some _____ to keep viewers engaged. (每個好故事都需要一些衝突來維持觀眾的投入)",
+                "answer": "conflict",
+                "explain_zh": "句中的空格需要填入代表「衝突」的名詞 conflict。",
+                "review_zh": "複習提示：conflict 是推動故事發展與吸引觀眾的重要元素。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Building tension is the key to making a _____ ending. (建立張力是營造令人滿意結局的關鍵)",
+                  "answer": "satisfying",
+                  "explain_zh": "句中的空格需要填入形容詞 satisfying（令人滿意的）。",
+                  "review_zh": "複習提示：satisfying 用來形容讓人感到圓滿或滿意的結果。",
+                  "retest": null
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
