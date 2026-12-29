@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 53,
-  "dateLabel": "2026-12-28",
+  "dateLabel": "2026-12-29",
   "tracks": [
     {
       "id": "a2-junior",
@@ -10160,6 +10160,404 @@
               }
             ],
             "ja_tip_zh": "「つ」的形狀像一個彎曲的鉤子，發音時舌頭要輕輕抵住上顎喔！"
+          },
+          "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-27",
+          "topicIndex": 14,
+          "dayLabel": "第 27 回・中高級英語",
+          "topicName": "說故事的技巧",
+          "emoji": "🍱",
+          "accent": "indigo",
+          "video": {
+            "videoId": "JOs-q7rXqdk",
+            "url": "https://www.youtube.com/watch?v=JOs-q7rXqdk",
+            "title": "4 ways to tell a great story",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "05:08",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "本影片探討說故事在人类歷史中的重要性，並強調故事如何建立人際連結與共鳴。影片整理出說故事的四個關鍵要素，包括角色、衝突張力、細節及圓滿的結局。最後指出真誠與真實是說故事的核心，能為聽眾帶來深遠的影響與感動。",
+            "key_english_words_heard": [
+              "storytelling",
+              "empathy",
+              "tension",
+              "detail",
+              "connection",
+              "truth"
+            ],
+            "sample_lines_heard": [
+              "One excellent way to connect to an audience is to tell a story.",
+              "First, base the story around a character your audience can empathize with.",
+              "When you combine a truthful story with a desire to benefit others, you can give your listeners an extraordinary gift."
+            ],
+            "video_main_subject": "Public speaking storytelling techniques",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "請注意聽：講者在影片中提到，分享故事時需要記住的四大關鍵是什麼？",
+            "funny_point_zh": "影片透過可愛的紅點點和幾何圖形，生動演示了人類如何透過「故事」建立情感共鳴與連結！",
+            "vocab": [
+              {
+                "word": "empathize",
+                "kk": "/ˈɛmpəˌθaɪz/",
+                "zh": "感同身受，共情",
+                "example": "Great leaders always empathize with their team members.",
+                "example_zh": "偉大的領導者總是能對團隊成員感同身受。"
+              },
+              {
+                "word": "tension",
+                "kk": "/ˈtɛnʃən/",
+                "zh": "張力，緊張感",
+                "example": "A good story must build tension to keep listeners engaged.",
+                "example_zh": "一個好的故事必須建立緊張感，才能吸引聽眾。"
+              },
+              {
+                "word": "vulnerability",
+                "kk": "/ˌvʌlnərəˈbɪləti/",
+                "zh": "脆弱，坦誠",
+                "example": "Showing vulnerability helps build deeper trust with others.",
+                "example_zh": "表現出脆弱有助於建立與他人的深厚信任。"
+              },
+              {
+                "word": "exaggerate",
+                "kk": "/ɪɡˈzædʒəˌreɪt/",
+                "zh": "誇大，誇張",
+                "example": "Avoid speaking for the sake of hearing yourself or exaggerating.",
+                "example_zh": "避免為了聽自己說話或誇大其辭而發言。"
+              },
+              {
+                "word": "communal",
+                "kk": "/ˈkɑːmjʊnl/",
+                "zh": "公共的，社區的",
+                "example": "Storytelling became a powerful communal activity long ago.",
+                "example_zh": "很久以前，說故事就成為一項強大的社群活動。"
+              },
+              {
+                "word": "actionable",
+                "kk": "/ˈækʃənəbl/",
+                "zh": "可付諸行動的",
+                "example": "Make sure your presentation provides actionable advice.",
+                "example_zh": "確保你的簡報能提供可付諸行動的建議。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "What is most important to me must be ___, made verbal and shared.",
+                "zh": "對我最重要的事，必須說出口、化為言語並分享。",
+                "explain": "用於強調某項核心價值或想法需要被明確表達與傳遞。",
+                "example_en": "What is most important to our team must be discussed openly.",
+                "example_zh": "對我們團隊最重要的是必須公開討論。"
+              },
+              {
+                "pattern": "It's not just that we all love hearing stories, stories probably helped shape how our minds ___.",
+                "zh": "不只是我們都喜歡聽故事，故事可能還形塑了我們大腦處理資訊的方式。",
+                "explain": "用於探討某種現象背後的深層演化或心理原因。",
+                "example_en": "It's not just that we enjoy learning, reading actually helps shape how we think.",
+                "example_zh": "不只是我們享受學習，閱讀實際上也有助於形塑我們的思考方式。"
+              }
+            ],
+            "pattern": {
+              "en": "The key is to link together the important moments ___.",
+              "zh": "關鍵在於將重要的時刻串聯在一起..."
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Stories helped make us who we are.",
+                "question_zh": "根據影片，故事對人類有什麼影響？",
+                "options": [
+                  "A. 故事幫助塑造了我們的身份與本質",
+                  "B. 故事僅僅是用來打發時間的工具",
+                  "C. 故事讓人們學會如何製作工具"
+                ],
+                "answer": "A",
+                "explain_zh": "影片中提到「Stories helped make us who we are」，意思是故事幫助塑造了我們成為什麼樣的人。",
+                "review_zh": "複習：故事不僅是娛樂，更形塑了人類的歷史與自我認同。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Stories helped make us who we are.",
+                  "question_zh": "這句話在表達什麼核心概念？",
+                  "options": [
+                    "A. 故事定義了人類的本質",
+                    "B. 故事是虛構的幻覺",
+                    "C. 故事阻礙了人類發展"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句意強調故事對人類自我認同的形塑作用。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "What is the second key mentioned in the video when sharing a story from the stage?",
+                "options": [
+                  "A. Base the story around a character your audience can empathize with",
+                  "B. Build tension through curiosity, relationship, or actual danger",
+                  "C. End with a funny joke"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中介紹的四個關鍵依序為：1. 角色 2. 張力 (Build tension) 3. 細節 4. 結論。",
+                "review_zh": "複習：說故事的第二個關鍵是透過好奇心或危險來建立緊張感（tension）。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "Which of the following is the second key for stage storytelling according to the video?",
+                  "options": [
+                    "A. Build tension",
+                    "B. Offer too much detail",
+                    "C. Exaggerate the truth"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "第二個關鍵是建立張力 (Build tension)。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "Why should speakers avoid exaggerating or bending the truth in their stories?",
+                "options": [
+                  "A. Because it takes too much time to prepare",
+                  "B. Because even small exaggerations can quickly destroy your reputation",
+                  "C. Because the audience will fall asleep"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中強調，即使是微小的誇大也會迅速摧毀你的聲譽，因此不值得冒險。",
+                "review_zh": "複習：保持故事真實非常重要，誇大會破壞信任與聲譽。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "What happens if a speaker bends the truth in a story?",
+                  "options": [
+                    "A. It quickly destroys their reputation",
+                    "B. The audience will laugh more",
+                    "C. It makes the story more exciting"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片指出誇大或扭曲事實會迅速摧毀聲譽。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Your first job as a speaker is to build a trusting human _____ with your audience. (名詞：連結/關係)",
+                "answer": "bond",
+                "explain_zh": "句意為「身為講者，你的首要任務是與聽眾建立信任的人際連結（bond）。」",
+                "review_zh": "複習：講者與聽眾之間需要建立起信任的連結（bond）。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Fire created a new _____ for bonding. (名詞：磁鐵/吸引力)",
+                  "answer": "magnet",
+                  "explain_zh": "影片中提到火為人類凝聚創造了一個新的「磁鐵（magnet）」。"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-28",
+          "topicIndex": 5,
+          "dayLabel": "第 28 回・極簡零基礎日語",
+          "topicName": "數字 1 到 10",
+          "emoji": "🐶",
+          "accent": "amber",
+          "video": {
+            "videoId": "JGsrFaePwFg",
+            "url": "https://www.youtube.com/watch?v=JGsrFaePwFg",
+            "title": "Learn Japanese for Kids with Bocchi & Pocchi | Numbers 1-10",
+            "channel": "Bocchi & Pocchi / Japanese Learning Adventures"
+          },
+          "audit": {
+            "duration_mmss": "04:21",
+            "cefr_level": "A1",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這是一部專為兒童設計的日語數字學習影片，透過可愛的襪子角色 Bocchi 和 Pocchi 帶領觀眾學習從 1 到 10 的日語發音。影片結合了數字覆誦、數數游戲以及小朋友的實際互動與發音示範，生動有趣。最後以溫馨的道別作結，並預告下一集會學習更多數字。",
+            "key_english_words_heard": [
+              "Learn Japanese",
+              "Numbers",
+              "Hello",
+              "Let's learn Japanese",
+              "Can you say it?",
+              "Great",
+              "Let's add more numbers",
+              "Let's learn 6 to 10",
+              "Let's count our friend socks",
+              "Now let's play a game",
+              "Say the number on the screen",
+              "See you soon",
+              "Mata ne"
+            ],
+            "sample_lines_heard": [
+              "Konnichiwa!",
+              "Let's learn Japanese with Bocchi & Pocchi!",
+              "Say the number on the screen!"
+            ],
+            "video_main_subject": "Learn Japanese Numbers 1 to 10",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡一到十的日文怎麼唸。",
+            "funny_point_zh": "學會一到十，在日本買東西或數數就沒問題了！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "いち",
+                "romaji": "i-chi",
+                "zh": "一",
+                "emoji": "1️⃣"
+              },
+              {
+                "kana": "に",
+                "romaji": "ni",
+                "zh": "二",
+                "emoji": "2️⃣"
+              },
+              {
+                "kana": "さん",
+                "romaji": "sa-n",
+                "zh": "三",
+                "emoji": "3️⃣"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "いちです",
+                "romaji": "i-chi de-su",
+                "zh": "是一喔（數數時手指著某個東西說）"
+              }
+            ],
+            "ja_tip": "數字「四」和「七」在日文裡有不同的唸法，數數時先記住最常用的「よん」跟「なな」即可！",
+            "ja_kana": [
+              {
+                "char": "い",
+                "romaji": "i",
+                "from_word": "いち（一）",
+                "mnemonic": "像兩根直立的蠟燭。"
+              },
+              {
+                "char": "に",
+                "romaji": "ni",
+                "from_word": "に（二）",
+                "mnemonic": "像一隻側躺的耳朵。"
+              },
+              {
+                "char": "さ",
+                "romaji": "sa",
+                "from_word": "さん（三）",
+                "mnemonic": "像阿拉伯數字 3 的草寫。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "「いち」是什麼意思？",
+                "options": [
+                  "A. 一",
+                  "B. 二",
+                  "C. 三"
+                ],
+                "answer": "A",
+                "explain_zh": "「いち」對應的數字是一。",
+                "review_zh": "複習一下：「いち」就是數字一。",
+                "retest": {
+                  "question": "「に」是什麼意思？",
+                  "options": [
+                    "A. 一",
+                    "B. 二",
+                    "C. 三"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "「に」對應的數字是二。",
+                  "review_zh": "複習一下：「に」就是數字二。",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "數字「二」的日文怎麼唸？",
+                "options": [
+                  "A. いち",
+                  "B. に",
+                  "C. さん"
+                ],
+                "answer": "B",
+                "explain_zh": "數字二的日文是「に」。",
+                "review_zh": "複習一下：二的日文是「に」。",
+                "retest": {
+                  "question": "數字「三」的日文怎麼唸？",
+                  "options": [
+                    "A. いち",
+                    "B. に",
+                    "C. さん"
+                  ],
+                  "answer": "C",
+                  "explain_zh": "數字三的日文是「さん」。",
+                  "review_zh": "複習一下：三的日文是「さん」。",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "「さん」是什麼意思？",
+                "options": [
+                  "A. 一",
+                  "B. 二",
+                  "C. 三"
+                ],
+                "answer": "C",
+                "explain_zh": "「さん」對應的數字是三。",
+                "review_zh": "複習一下：「さん」就是數字三。",
+                "retest": {
+                  "question": "「いち」是什麼意思？",
+                  "options": [
+                    "A. 一",
+                    "B. 二",
+                    "C. 三"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "「いち」對應的數字是一。",
+                  "review_zh": "複習一下：「いち」就是數字一。",
+                  "retest": null,
+                  "type": "ja_mcq"
+                }
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "い",
+                "romaji": "i",
+                "from_word": "いち（一）",
+                "mnemonic": "像兩根直立的蠟燭。"
+              },
+              {
+                "kana": "に",
+                "romaji": "ni",
+                "from_word": "に（二）",
+                "mnemonic": "像一隻側躺的耳朵。"
+              },
+              {
+                "kana": "さ",
+                "romaji": "sa",
+                "from_word": "さん（三）",
+                "mnemonic": "像阿拉伯數字 3 的草寫。"
+              }
+            ],
+            "ja_tip_zh": "數字「四」和「七」在日文裡有不同的唸法，數數時先記住最常用的「よん」跟「なな」即可！"
           },
           "mode": "kevin_ja"
         }
