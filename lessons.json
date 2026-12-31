@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 53,
-  "dateLabel": "2026-12-30",
+  "dateLabel": "2026-12-31",
   "tracks": [
     {
       "id": "a2-junior",
@@ -11732,6 +11732,381 @@
                   "explain_zh": "句中的空格需要填入形容詞 satisfying（令人滿意的）。",
                   "review_zh": "複習提示：satisfying 用來形容讓人感到圓滿或滿意的結果。",
                   "retest": null
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-30",
+          "topicIndex": 6,
+          "dayLabel": "第 30 回・極簡零基礎日語",
+          "topicName": "平假名 な行（なにぬねの）",
+          "emoji": "🌦️",
+          "accent": "amber",
+          "video": {
+            "videoId": "rsL86uUTJpw",
+            "url": "https://www.youtube.com/watch?v=rsL86uUTJpw",
+            "title": "How to read/write/listen to Hiragana Na Row in 3 mins - Learn Japanese Hiragana Alphabet AIUEO Song",
+            "channel": "FunNihongo"
+          },
+          "audit": {
+            "duration_mmss": "02:57",
+            "cefr_level": "A1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這部影片是關於日語平假名「な行」（なにぬねの）的教學歌曲。影片中透過可愛的動畫、生動的詞彙與筆順練習，帶領觀眾輕鬆學習這五個假名的讀音與寫法。最後還有綜合複習與測驗環節，非常適合初學者邊聽邊學。",
+            "key_english_words_heard": [
+              "FUN NIHONGO",
+              "Subscribe"
+            ],
+            "sample_lines_heard": [
+              "なにぬねの",
+              "なべ、なす、ながぐつ",
+              "にじ、にわ、にんじん"
+            ],
+            "video_main_subject": "Japanese Hiragana Na-gyo",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡的なにぬねの發音，想想看哪個單字你最想學會！",
+            "funny_point_zh": "學會な行後，你就可以說肚子餓（な...等日常單字）了！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "なす",
+                "romaji": "na-su",
+                "zh": "茄子",
+                "emoji": "🍆"
+              },
+              {
+                "kana": "にじ",
+                "romaji": "ni-ji",
+                "zh": "彩虹",
+                "emoji": "🌈"
+              },
+              {
+                "kana": "ねこ",
+                "romaji": "ne-ko",
+                "zh": "貓咪",
+                "emoji": "🐱"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "なに",
+                "romaji": "na-ni",
+                "zh": "什麼？（當別人叫你或你想問「什麼」時可以使用）"
+              }
+            ],
+            "ja_tip": "な（na）和ま（ma）的字形很像，記得な右邊有一個小圈圈勾起來喔！",
+            "ja_kana": [
+              {
+                "char": "な",
+                "romaji": "na",
+                "from_word": "なす（茄子）",
+                "mnemonic": "像一個「ナ」加上勾勾，就像「拿」東西的手勢。"
+              },
+              {
+                "char": "に",
+                "romaji": "ni",
+                "from_word": "にじ（彩虹）",
+                "mnemonic": "左邊一豎，右邊兩橫，就像「二」的變形。"
+              },
+              {
+                "char": "ぬ",
+                "romaji": "nu",
+                "from_word": "ぬの（布）",
+                "mnemonic": "像打了一個蝴蝶結或圈圈，後面拖著尾巴。"
+              },
+              {
+                "char": "ね",
+                "romaji": "ne",
+                "from_word": "ねこ（貓咪）",
+                "mnemonic": "像一隻貓咪彎著身體捲成一團的背影。"
+              },
+              {
+                "char": "の",
+                "romaji": "no",
+                "from_word": "のり（膠水）",
+                "mnemonic": "就是一個順時針畫圓的蚊香圈。"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "請問日文「なす」的中文意思是？",
+                "options": [
+                  "A. 貓咪",
+                  "B. 茄子",
+                  "C. 彩虹"
+                ],
+                "answer": "B",
+                "explain_zh": "「なす」是茄子的意思，開頭的假名是「な」。",
+                "review_zh": "複習一下：なす就是茄子哦！",
+                "retest": "請問日文「ねこ」的中文意思是？"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問貓咪的日文「ねこ」開頭的第一個假名是？",
+                "options": [
+                  "A. に",
+                  "B. の",
+                  "C. ね"
+                ],
+                "answer": "C",
+                "explain_zh": "貓咪的日文是「ねこ」，開頭是「ね」。",
+                "review_zh": "複習一下：ねこ代表貓咪，開頭是ね！",
+                "retest": "請問彩虹的日文「にじ」開頭的第一個假名是？"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問這個假名「の」的正確讀音是？",
+                "options": [
+                  "A. na",
+                  "B. nu",
+                  "C. no"
+                ],
+                "answer": "C",
+                "explain_zh": "「の」的讀音是 no，像蚊香一樣繞一圈。",
+                "review_zh": "複習一下：の唸作 no！",
+                "retest": "請問這個假名「な」的正確讀音是？"
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "な",
+                "romaji": "na",
+                "from_word": "なす（茄子）",
+                "mnemonic": "像一個「ナ」加上勾勾，就像「拿」東西的手勢。"
+              },
+              {
+                "kana": "に",
+                "romaji": "ni",
+                "from_word": "にじ（彩虹）",
+                "mnemonic": "左邊一豎，右邊兩橫，就像「二」的變形。"
+              },
+              {
+                "kana": "ぬ",
+                "romaji": "nu",
+                "from_word": "ぬの（布）",
+                "mnemonic": "像打了一個蝴蝶結或圈圈，後面拖著尾巴。"
+              },
+              {
+                "kana": "ね",
+                "romaji": "ne",
+                "from_word": "ねこ（貓咪）",
+                "mnemonic": "像一隻貓咪彎著身體捲成一團的背影。"
+              },
+              {
+                "kana": "の",
+                "romaji": "no",
+                "from_word": "のり（膠水）",
+                "mnemonic": "就是一個順時針畫圓的蚊香圈。"
+              }
+            ],
+            "ja_tip_zh": "な（na）和ま（ma）的字形很像，記得な右邊有一個小圈圈勾起來喔！"
+          },
+          "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-31",
+          "topicIndex": 0,
+          "dayLabel": "第 31 回・中高級英語",
+          "topicName": "商業簡報與清晰表達",
+          "emoji": "👋",
+          "accent": "indigo",
+          "video": {
+            "videoId": "1uTRlM6MbMo",
+            "url": "https://www.youtube.com/watch?v=1uTRlM6MbMo",
+            "title": "How to present your ideas effectively",
+            "channel": "TED-Ed"
+          },
+          "audit": {
+            "duration_mmss": "06:33",
+            "cefr_level": "B2",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這部影片探討了TED演講中的三種揭示性談話方式，分別是「奇妙漫步」、「動態示範」與「夢境」。影片解釋了如何透過視覺輔助、故事性及清晰的結構來吸引觀眾、分享點子。最後，它鼓勵講者結合不同類型的演講風格，以達到最好的溝通與啟發效果。",
+            "key_english_words_heard": [
+              "revelation",
+              "wonder walk",
+              "dynamic demo",
+              "dreamscape",
+              "imagination"
+            ],
+            "sample_lines_heard": [
+              "Speak clearly, if you speak at all; Carve every word before you let it fall.",
+              "The inspiring act of revealing something.",
+              "A wonder walk is a talk based on revealing a series of images or wonder moments."
+            ],
+            "video_main_subject": "Public speaking and presentation types in TED talks",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "請注意聽講者提到哪一種演講（talk）旨在透過一系列影像或故事，帶領觀眾進行一場奇妙的旅程？",
+            "funny_point_zh": "影片中提到演講不只是把人帶過作品，而是像帶人去遠足，還幽默地用圓點和幾何圖形把抽象概念具象化，非常生動！",
+            "vocab": [
+              {
+                "word": "revelation",
+                "kk": "/ˌrɛvəˈleɪʃən/",
+                "zh": "啟示、揭露",
+                "example": "Her speech about failure was a true revelation.",
+                "example_zh": "她關於失敗的演講真是一個真正的啟示。"
+              },
+              {
+                "word": "compelling",
+                "kk": "/kəmˈpɛlɪŋ/",
+                "zh": "引人入勝的、強有力的",
+                "example": "The speaker used compelling evidence to support his idea.",
+                "example_zh": "演講者使用引人入勝的證據來支持他的想法。"
+              },
+              {
+                "word": "astonishment",
+                "kk": "/əˈstɑːnɪʃmənt/",
+                "zh": "驚愕、讓人驚奇的事物",
+                "example": "The underwater video filled the audience with astonishment.",
+                "example_zh": "這支水下影片讓觀眾充滿了驚奇。"
+              },
+              {
+                "word": "demonstrate",
+                "kk": "/ˈdɛmənˌstreɪt/",
+                "zh": "示範、展示",
+                "example": "He will demonstrate how the new technology works.",
+                "example_zh": "他將示範這項新技術是如何運作的。"
+              },
+              {
+                "word": "imagine",
+                "kk": "/ɪˈmædʒɪn/",
+                "zh": "想像",
+                "example": "Can you imagine living without clean drinking water?",
+                "example_zh": "你能想像沒有乾淨飲用水的生活嗎？"
+              },
+              {
+                "word": "convey",
+                "kk": "/kənˈveɪ/",
+                "zh": "傳達、表達",
+                "example": "Powerful speeches convey a dream with inspiring language.",
+                "example_zh": "強有力的演講用鼓舞人心的語言傳達夢想。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "___ is all about ___",
+                "zh": "……完全就是…… / ……的核心在於……",
+                "explain": "用來強調某個概念或主題的核心本質與主要目的。",
+                "example_en": "Effective public speaking is all about telling a great story.",
+                "example_zh": "有效的公開演講全在於講一個好故事。"
+              },
+              {
+                "pattern": "___ lets ___ in on ___",
+                "zh": "讓……了解 / 讓……參與……",
+                "explain": "用來表達邀請他人進入某個過程或分享內幕與進度。",
+                "example_en": "Letting your listeners in on your process builds deep trust.",
+                "example_zh": "讓聽眾了解你的創作過程能建立深厚的信任。"
+              }
+            ],
+            "pattern": {
+              "en": "___ lets ___ in on ___",
+              "zh": "讓……了解 / 讓……參與……"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "A wonder walk is a talk based on revealing a series of images.",
+                "question_zh": "根據剛剛聽到的英文句子，所謂的「奇妙漫步（wonder walk）」是什麼樣的演講？",
+                "options": [
+                  "A. 關於大自然健行的教學",
+                  "B. 透過展示一系列影像來進行的演講",
+                  "C. 專門探討藝術歷史的講座"
+                ],
+                "answer": "B",
+                "explain_zh": "聽力句子中提到「A wonder walk is a talk based on revealing a series of images.」，意即奇妙漫步是基於揭示一系列影像的演講。",
+                "review_zh": "複習：Wonder walk 意指透過一系列影像或畫面來引導聽眾的演講形式。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "An effective wonder walk takes audience members on a journey.",
+                  "question_zh": "根據這句聽力內容，奇妙漫步會帶領聽眾進行什麼樣的體驗？",
+                  "options": [
+                    "A. 一場充滿好奇心的旅程",
+                    "B. 一場艱難的登山挑戰",
+                    "C. 一場歷史回顧測驗"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "句意指出有效的 wonder walk 會帶領觀眾踏上一段旅程，激發好奇心。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "影片中提到，下列哪一項是演講中最直接且能將想法作為禮物送給觀眾的方式？",
+                "options": [
+                  "A. 嚴格的邏輯推論",
+                  "B. 簡單直接地將想法展示給他們看",
+                  "C. 長篇大論的科學數據"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中指出「the most direct way of gifting an idea to an audience is simply to show them.」。",
+                "review_zh": "複習：將想法傳遞給觀眾最直接的方式就是直接呈現與展示給他們看。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "根據影片，哪一種演講類型旨在透過驚奇的影像來創造驚嘆與 delight？",
+                  "options": [
+                    "A. 啟示型演講（Revelation）",
+                    "B. 辯論型演講（Debate）",
+                    "C. 銷售型演講（Sales pitch）"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "影片中介紹 revelation（啟示）類型的演講，其目標就是創造驚奇與光明。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "在談到「動態示範（The Dynamic Demo）」時，影片強調最重要的是什麼？",
+                "options": [
+                  "A. 準備厚重的講義",
+                  "B. 擁有令人印象深刻且能親自展示的東西",
+                  "C. 講述冗長的個人故事"
+                ],
+                "answer": "B",
+                "explain_zh": "動態示範（dynamic demo）最核心的就是要有真正令人印象深刻且能實際操作或展示的東西（something impressive to demonstrate）。",
+                "review_zh": "複習：進行 dynamic demo 時，視覺與實際操作的震撼力是吸引觀眾的關鍵。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "影片提到，夢境型演講（The Dreamscape）的核心能力是什麼？",
+                  "options": [
+                    "A. 記憶大量歷史數據",
+                    "B. 想像並創造尚未存在的未來世界",
+                    "C. 迅速完成商業合約"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "夢境型演講強調人類有想像、發明並引導尚未存在之世界的獨特能力。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Effective public speaking is all _____ telling a great story that connects with people. (這句英文的中文意思是：有效的公開演講全在於講一個能與人們連結的好故事。)",
+                "answer": "about",
+                "explain_zh": "句型「___ is all about ___」意為「……完全就是……」，因此空格處應填入介系詞 about。",
+                "review_zh": "複習：使用「is all about」可以精準表達某個活動的核心重點或本質。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Letting your listeners in _____ your process builds deep trust. (這句英文的中文意思是：讓聽眾了解你的創作過程能建立深厚的信任。)",
+                  "answer": "on",
+                  "explain_zh": "片語「let someone in on something」意為「讓某人知道內幕或參與其中」，介系詞固定搭配 on。",
+                  "review_zh": "複習：let someone in on... 是分享過程與建立信任的好用片語。"
                 }
               }
             ]
