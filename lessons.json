@@ -12112,6 +12112,187 @@
             ]
           },
           "mode": "kevin_en"
+        },
+        {
+          "id": "kevin-en-ja-gen-32",
+          "topicIndex": 7,
+          "dayLabel": "第 32 回・極簡零基礎日語",
+          "topicName": "平假名 は行（はひふへほ）",
+          "emoji": "✨",
+          "accent": "amber",
+          "video": {
+            "videoId": "z_47dk9eFFs",
+            "url": "https://www.youtube.com/watch?v=z_47dk9eFFs",
+            "title": "How to read/write/listen to Hiragana Ha Row in 3 mins - Learn Japanese Hiragana Alphabet AIUEO Song",
+            "channel": "FunNihongo"
+          },
+          "audit": {
+            "duration_mmss": "02:57",
+            "cefr_level": "A1",
+            "speech_speed": "normal",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "本影片透過可愛的動畫與歌唱，教導日語平假名「は行」（は、ひ、ふ、へ、ほ）的正確筆順與相關詞彙。影片中結合了圖像記憶和發音練習，讓初學者能輕鬆快樂地學習日語平假名。最後並複習了所有相關單字與筆畫教學。",
+            "key_english_words_heard": [
+              "FUN",
+              "NIHONGO",
+              "Subscribe"
+            ],
+            "sample_lines_heard": [
+              "はこ はり はさみ",
+              "ひる きも ひまわり",
+              "ふね ふえ ふうせん"
+            ],
+            "video_main_subject": "Learning Japanese Hiragana Ha-row characters",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽影片裡 は行 的發音，看看嘴型有什麼特別的地方。",
+            "funny_point_zh": "學會 は行 後，就可以指著盒子和書本念出它們的日文囉！",
+            "vocab": [],
+            "japanese": [
+              {
+                "kana": "はこ",
+                "romaji": "ha-ko",
+                "zh": "箱子",
+                "emoji": "📦"
+              },
+              {
+                "kana": "ほし",
+                "romaji": "ho-shi",
+                "zh": "星星",
+                "emoji": "⭐"
+              },
+              {
+                "kana": "ふね",
+                "romaji": "fu-ne",
+                "zh": "船",
+                "emoji": "🚢"
+              }
+            ],
+            "ja_phrases": [
+              {
+                "kana": "はい",
+                "romaji": "hai",
+                "zh": "好的（回答別人或答應時使用）"
+              }
+            ],
+            "ja_tip": "「ふ」的發音比較特別，嘴唇不要閉緊，輕輕吹氣發出來喔！",
+            "ja_kana": [
+              {
+                "char": "は",
+                "romaji": "ha",
+                "from_word": "はこ（箱子）",
+                "mnemonic": "像是一個「人」字站在旁邊"
+              },
+              {
+                "char": "ひ",
+                "romaji": "hi",
+                "from_word": "ひる（白天）",
+                "mnemonic": "像是一個微笑的表情或勾子"
+              },
+              {
+                "char": "ふ",
+                "romaji": "fu",
+                "from_word": "ふね（船）",
+                "mnemonic": "像是一個帽子下面掛著東西"
+              },
+              {
+                "char": "へ",
+                "romaji": "he",
+                "from_word": "へび（蛇）",
+                "mnemonic": "像是一個尖尖的山屋頂"
+              },
+              {
+                "char": "ほ",
+                "romaji": "ho",
+                "from_word": "ほし（星星）",
+                "mnemonic": "像「ほ」開頭的字，上面有戴帽子的感覺"
+              }
+            ],
+            "grammar_notes": [],
+            "pattern": {
+              "en": "",
+              "zh": ""
+            },
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "ja_mcq",
+                "question": "請問「はこ」是什麼意思？",
+                "options": [
+                  "A. 書本",
+                  "B. 箱子",
+                  "C. 星星"
+                ],
+                "answer": "B",
+                "explain_zh": "「はこ」對應的中文是箱子。開頭是「は」。",
+                "review_zh": "箱子的日文是はこ。",
+                "retest": "請問「ほし」是什麼意思？ (A. 箱子 / B. 星星 / C. 船)"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問星星的日文「ほし」的第一個假名是什麼？",
+                "options": [
+                  "A. ほ",
+                  "B. は",
+                  "C. ふ"
+                ],
+                "answer": "A",
+                "explain_zh": "「ほし」的第一個音是「ほ」。",
+                "review_zh": "星星是ほし，開頭是ほ。",
+                "retest": "請問船的日文「ふね」的第一個假名是什麼？ (A. ひ / B. ふ / C. へ)"
+              },
+              {
+                "type": "ja_mcq",
+                "question": "請問「ふね」的中文意思是什麼？",
+                "options": [
+                  "A. 花",
+                  "B. 蛇",
+                  "C. 船"
+                ],
+                "answer": "C",
+                "explain_zh": "「ふね」對應的中文是船。",
+                "review_zh": "船的日文是ふね。",
+                "retest": "請問「はさみ」的中文意思是什麼？ (A. 剪刀 / B. 針 / C. 束口袋)"
+              }
+            ],
+            "kana_spotlight": [
+              {
+                "kana": "は",
+                "romaji": "ha",
+                "from_word": "はこ（箱子）",
+                "mnemonic": "像是一個「人」字站在旁邊"
+              },
+              {
+                "kana": "ひ",
+                "romaji": "hi",
+                "from_word": "ひる（白天）",
+                "mnemonic": "像是一個微笑的表情或勾子"
+              },
+              {
+                "kana": "ふ",
+                "romaji": "fu",
+                "from_word": "ふね（船）",
+                "mnemonic": "像是一個帽子下面掛著東西"
+              },
+              {
+                "kana": "へ",
+                "romaji": "he",
+                "from_word": "へび（蛇）",
+                "mnemonic": "像是一個尖尖的山屋頂"
+              },
+              {
+                "kana": "ほ",
+                "romaji": "ho",
+                "from_word": "ほし（星星）",
+                "mnemonic": "像「ほ」開頭的字，上面有戴帽子的感覺"
+              }
+            ],
+            "ja_tip_zh": "「ふ」的發音比較特別，嘴唇不要閉緊，輕輕吹氣發出來喔！"
+          },
+          "mode": "kevin_ja"
         }
       ]
     }
