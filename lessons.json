@@ -4,7 +4,7 @@
   "dateRestricted": false,
   "monthlyReviewRule": "last_day_of_month",
   "isoWeek": 53,
-  "dateLabel": "2027-01-01",
+  "dateLabel": "2027-01-02",
   "tracks": [
     {
       "id": "a2-junior",
@@ -3974,6 +3974,267 @@
                   "answer": "A",
                   "explain_zh": "「ねつ」(netsu) 中文意思是「發燒」。",
                   "type": "ja_mcq"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a2-junior-gen-16",
+          "topicIndex": 18,
+          "dayLabel": "第 16 回",
+          "topicName": "電玩與科技",
+          "emoji": "🌦️",
+          "accent": "indigo",
+          "video": {
+            "videoId": "a81YsQ237uc",
+            "url": "https://www.youtube.com/watch?v=a81YsQ237uc",
+            "title": "Technology in Daily Life 🎧 Slow and Easy English For Beginners",
+            "channel": "Slow English Conversation"
+          },
+          "audit": {
+            "duration_mmss": "09:05",
+            "cefr_level": "A2",
+            "speech_speed": "slow",
+            "is_animated": true,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 2,
+            "summary_zh_tw": "這部影片是一場關於日常生活中科技應用的英語播客節目。主持人湯姆分享了他從早到晚如何使用智慧型手機、咖啡機、筆記型電腦等各種科技產品來協助工作與生活。最後，他提醒觀眾在享受便利的同時，也要適時放下螢幕並平衡真實生活。",
+            "key_english_words_heard": [
+              "technology",
+              "smartphone",
+              "gadgets",
+              "coffee maker",
+              "laptop",
+              "internet",
+              "smartwatch",
+              "microwave"
+            ],
+            "sample_lines_heard": [
+              "Hello everyone and welcome to our podcast!",
+              "Today we have a very interesting topic.",
+              "We're talking about technology in our daily lives."
+            ],
+            "video_main_subject": "technology in daily life",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Tom 用什麼來當作他的鬧鐘？",
+            "funny_point_zh": "當 Tom 提到手機鬧鐘時，桌上的鬧鐘指針卻像是在裝睡！",
+            "vocab": [
+              {
+                "word": "gadget",
+                "kk": "/ˈɡædʒɪt/",
+                "zh": "小玩意、電子設備",
+                "example": "Gadgets make life easy.",
+                "example_zh": "小設備讓生活變簡單。"
+              },
+              {
+                "word": "screen",
+                "kk": "/skrin/",
+                "zh": "螢幕",
+                "example": "Screens are very bright.",
+                "example_zh": "螢幕非常明亮。"
+              },
+              {
+                "word": "device",
+                "kk": "/dɪˈvaɪs/",
+                "zh": "裝置、設備",
+                "example": "Devices are very fast.",
+                "example_zh": "設備非常快。"
+              },
+              {
+                "word": "app",
+                "kk": "/æp/",
+                "zh": "應用程式",
+                "example": "Apps are very useful.",
+                "example_zh": "應用程式非常有用。"
+              },
+              {
+                "word": "cloud",
+                "kk": "/klaʊd/",
+                "zh": "雲端",
+                "example": "Cloud keeps files safe.",
+                "example_zh": "雲端讓檔案安全。"
+              }
+            ],
+            "japanese": [
+              {
+                "kana": "いぬ",
+                "romaji": "inu",
+                "zh": "狗",
+                "emoji": "🐶"
+              },
+              {
+                "kana": "ねこ",
+                "romaji": "neko",
+                "zh": "貓",
+                "emoji": "🐱"
+              },
+              {
+                "kana": "ほん",
+                "romaji": "hon",
+                "zh": "書",
+                "emoji": "📖"
+              }
+            ],
+            "pattern": {
+              "en": "Technology makes life easy.",
+              "zh": "科技讓生活變簡單。"
+            },
+            "dialogue": [
+              {
+                "speaker": "Tom",
+                "en": "I love gadgets.",
+                "zh": "我喜歡小玩意。"
+              },
+              {
+                "speaker": "Amy",
+                "en": "They save time.",
+                "zh": "牠們節省時間。"
+              },
+              {
+                "speaker": "Tom",
+                "en": "My phone is smart.",
+                "zh": "我的手機很聰明。"
+              },
+              {
+                "speaker": "Amy",
+                "en": "Everything is easy.",
+                "zh": "每件事都很簡單。"
+              }
+            ],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "Gadgets make life easy.",
+                "question_zh": "聽力測驗：根據聽到的英文，選出正確的中文意思。",
+                "options": [
+                  "A. 小設備讓生活變簡單。",
+                  "B. 科技讓生活變困難。",
+                  "C. 螢幕非常明亮。"
+                ],
+                "answer": "A",
+                "explain_zh": "“Gadgets make life easy.” 的意思是「小設備讓生活變簡單。」",
+                "review_zh": "複習：Gadget 是小玩意、電子設備的意思。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Gadgets make life easy.",
+                  "question_zh": "聽力測驗複試：這句話的中文是什麼？",
+                  "options": [
+                    "A. 小設備讓生活變簡單。",
+                    "B. 雲端讓檔案安全。",
+                    "C. 應用程式非常有用。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Gadgets make life easy. 指的是小設備讓生活變簡單。"
+                }
+              },
+              {
+                "type": "listening",
+                "listen_en": "Screens are very bright.",
+                "question_zh": "聽力測驗：選出這句英文的正確意思。",
+                "options": [
+                  "A. 裝置非常快。",
+                  "B. 螢幕非常明亮。",
+                  "C. 雲端讓檔案安全。"
+                ],
+                "answer": "B",
+                "explain_zh": "“Screens are very bright.” 的意思是「螢幕非常明亮。」",
+                "review_zh": "複習：Screen 的意思是螢幕。",
+                "retest": {
+                  "type": "listening",
+                  "listen_en": "Screens are very bright.",
+                  "question_zh": "聽力測驗複試：這句英文代表什麼意思？",
+                  "options": [
+                    "A. 螢幕非常明亮。",
+                    "B. 小設備讓生活變簡單。",
+                    "C. 應用程式非常有用。"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "Screens are very bright. 意思是螢幕非常明亮。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「裝置、設備」的英文單字。",
+                "options": [
+                  "A. device",
+                  "B. app",
+                  "C. cloud"
+                ],
+                "answer": "A",
+                "explain_zh": "device 的意思是裝置、設備。",
+                "review_zh": "複習：device 是裝置的意思。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "下列哪個單字是「裝置、設備」的意思？",
+                  "options": [
+                    "A. app",
+                    "B. device",
+                    "C. screen"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "device 即為裝置、設備。"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "選出「應用程式」的英文單字。",
+                "options": [
+                  "A. gadget",
+                  "B. cloud",
+                  "C. app"
+                ],
+                "answer": "C",
+                "explain_zh": "app 的意思是應用程式。",
+                "review_zh": "複習：app 是應用程式。",
+                "retest": {
+                  "type": "mcq",
+                  "question": "下列哪個單字代表「應用程式」？",
+                  "options": [
+                    "A. app",
+                    "B. screen",
+                    "C. device"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "app 就是應用程式。"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Cloud keeps files safe. (雲端讓檔案安全)",
+                "answer": "Cloud",
+                "explain_zh": "空格處應填入雲端的英文單字 Cloud。",
+                "review_zh": "複習：Cloud 是雲端的意思。",
+                "retest": {
+                  "type": "fill",
+                  "question": "Cloud keeps files safe. (雲端讓檔案安全)",
+                  "answer": "Cloud",
+                  "explain_zh": "正確單字為 Cloud。"
+                }
+              },
+              {
+                "type": "ja_mcq",
+                "question": "日文「いぬ」的中文意思是什麼？",
+                "options": [
+                  "A. 貓",
+                  "B. 狗",
+                  "C. 書"
+                ],
+                "answer": "B",
+                "explain_zh": "「いぬ」(inu) 的意思是狗。",
+                "review_zh": "複習：いぬ是狗。",
+                "retest": {
+                  "type": "ja_mcq",
+                  "question": "日文的「いぬ」是什麼意思？",
+                  "options": [
+                    "A. 狗",
+                    "B. 貓",
+                    "C. 書"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "いぬ代表狗。"
                 }
               }
             ]
