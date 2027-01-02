@@ -12554,6 +12554,201 @@
             "ja_tip_zh": "「ふ」的發音比較特別，嘴唇不要閉緊，輕輕吹氣發出來喔！"
           },
           "mode": "kevin_ja"
+        },
+        {
+          "id": "kevin-en-ja-gen-33",
+          "topicIndex": 1,
+          "dayLabel": "第 33 回・中高級英語",
+          "topicName": "日常口說與閒聊",
+          "emoji": "🏫",
+          "accent": "indigo",
+          "video": {
+            "videoId": "eK5Tsornvng",
+            "url": "https://www.youtube.com/watch?v=eK5Tsornvng",
+            "title": "Talking about mistakes 👎❌🤦 Real Easy English",
+            "channel": "BBC Learning English"
+          },
+          "audit": {
+            "duration_mmss": "05:46",
+            "cefr_level": "B1",
+            "speech_speed": "normal",
+            "is_animated": false,
+            "suitable_for_13yo": true,
+            "funny_score_1to5": 3,
+            "summary_zh_tw": "這部影片是BBC Learning English的Podcast節目，由Neil和Beth主持。兩人在節目中探討了「犯錯」這個主題，分享了彼此生活中的烏龍經驗以及對後悔與學習的反思。最後，他們一起複習了與犯錯相關的實用英文詞彙，幫助觀眾在輕鬆的對話中提升英語能力。",
+            "key_english_words_heard": [
+              "mistake",
+              "by mistake",
+              "regret",
+              "learn from your mistakes",
+              "podcast"
+            ],
+            "sample_lines_heard": [
+              "Hello and welcome to Real Easy English.",
+              "How are you today, Beth?",
+              "Let's recap the vocabulary we've learned in this podcast."
+            ],
+            "video_main_subject": "English podcast discussion about making mistakes and learning from them",
+            "matches_topic": true
+          },
+          "course": {
+            "watch_task_zh": "注意聽：Beth 在火車上犯了什麼錯誤，她又是怎麼拿回行李的？",
+            "funny_point_zh": "主持人分享小時候學鋼琴立刻放棄，長大後才後悔，這段真實又幽默的成長經驗讓人會心一笑！",
+            "vocab": [
+              {
+                "word": "mistake",
+                "kk": "/mɪˈsteɪk/",
+                "zh": "錯誤、過失",
+                "example": "Everyone makes mistakes when learning a new language.",
+                "example_zh": "每個人在學習新語言時都會犯錯。"
+              },
+              {
+                "word": "by mistake",
+                "kk": "/baɪ mɪˈsteɪk/",
+                "zh": "不小心、誤以為、錯誤地",
+                "example": "I took the wrong umbrella by mistake this morning.",
+                "example_zh": "我今天早上不小心拿錯了傘。"
+              },
+              {
+                "word": "regret",
+                "kk": "/rɪˈɡret/",
+                "zh": "後悔、遺憾",
+                "example": "She will never regret taking time to travel alone.",
+                "example_zh": "她絕不會後悔花時間獨自旅行。"
+              },
+              {
+                "word": "learn from",
+                "kk": "/lɜːrn frʌm/",
+                "zh": "從……中學習、汲取教訓",
+                "example": "Good leaders always learn from their past failures.",
+                "example_zh": "優秀的領導者總是能從過去的失敗中學習。"
+              },
+              {
+                "word": "resign",
+                "kk": "/rɪˈzaɪn/",
+                "zh": "辭職",
+                "example": "He decided to resign from his job last month.",
+                "example_zh": "他上個月決定辭去工作。"
+              },
+              {
+                "word": "change your mind",
+                "kk": "/tʃeɪndʒ jɔːr maɪnd/",
+                "zh": "改變心意",
+                "example": "If you change your mind, let me know today.",
+                "example_zh": "如果你改變心意，今天告訴我。"
+              }
+            ],
+            "grammar_notes": [
+              {
+                "pattern": "have you ever ___?",
+                "zh": "你曾經……過嗎？",
+                "explain": "用於詢問對方過去是否曾有過某種經驗，常搭配現在完成時（Present Perfect）。",
+                "example_en": "Have you ever left your phone in a taxi?",
+                "example_zh": "你曾經把手機遺忘在計程車上嗎？"
+              },
+              {
+                "pattern": "i regret ___",
+                "zh": "我後悔……",
+                "explain": "表達對過去某個行為或決策感到後悔，動詞需用動名詞（V-ing）型態。",
+                "example_en": "I regret not studying harder for the final exam.",
+                "example_zh": "我後悔期末考沒有再認真一點讀書。"
+              }
+            ],
+            "pattern": {
+              "en": "i ___ by mistake",
+              "zh": "我不小心……了"
+            },
+            "japanese": [],
+            "dialogue": [],
+            "quiz": [
+              {
+                "type": "listening",
+                "listen_en": "I left my suitcase on a train by mistake.",
+                "question_zh": "女主持人貝絲在火車上發生了什麼失誤？",
+                "options": [
+                  "A. 她不小心坐錯了車廂方向",
+                  "B. 她把行李箱遺忘在火車上了",
+                  "C. 她把車票掉在月台沒有檢票"
+                ],
+                "answer": "B",
+                "explain_zh": "影片中 Beth 提到她搭火車時因為聽到球迷唱歌分心，下車後才發現行李箱還留在火車上。",
+                "review_zh": "複習片語 leave... by mistake（不小心遺忘……）。",
+                "retest": {
+                  "listen_en": "I took the wrong file by mistake yesterday.",
+                  "question_zh": "說話者昨天不小心做了什麼？",
+                  "options": [
+                    "A. 拿錯了檔案",
+                    "B. 寄錯了信件",
+                    "C. 打錯了電話"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "說話者表示昨天不小心（by mistake）拿了錯誤的檔案（wrong file）。",
+                  "type": "listening"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "下列哪個片語的意思是「不小心、非故意」？",
+                "options": [
+                  "A. on purpose",
+                  "B. by mistake",
+                  "C. in advance"
+                ],
+                "answer": "B",
+                "explain_zh": "“by mistake” 表示無意中、因疏忽而做錯某事，與故意（on purpose）相反。",
+                "review_zh": "複習副詞片語 by mistake（不小心地）。",
+                "retest": {
+                  "question": "片語「學習教訓」在英文中應該怎麼說？",
+                  "options": [
+                    "A. learn from mistakes",
+                    "B. make a plan",
+                    "C. change your mind"
+                  ],
+                  "answer": "A",
+                  "explain_zh": "“learn from mistakes” 指從錯誤中記取教訓，是影片中提到的核心觀念。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "mcq",
+                "question": "當你想表達「我改變心意了」，正確的英文句型是：",
+                "options": [
+                  "A. I changed my mind",
+                  "B. I made a mistake",
+                  "C. I have a regret"
+                ],
+                "answer": "A",
+                "explain_zh": "“change your mind” 是固定片語，意為「改變主意或心意」，過去式為 changed my mind。",
+                "review_zh": "複習實用口語表達 change your mind（改變心意）。",
+                "retest": {
+                  "question": "表達「我後悔辭掉那份工作」時，動詞應使用哪種形式？",
+                  "options": [
+                    "A. I regret to resign",
+                    "B. I regret resigning",
+                    "C. I regreted resign"
+                  ],
+                  "answer": "B",
+                  "explain_zh": "“regret” 後面接動名詞（V-ing）表示對過去做過的事感到後悔，故選 resigning。",
+                  "type": "mcq"
+                }
+              },
+              {
+                "type": "fill",
+                "question": "Please remember to _____ from your past mistakes so you won't repeat them. (請記得從過去的錯誤中學習，這樣才不會重蹈覆轍)",
+                "answer": "learn",
+                "explain_zh": "句型 “learn from mistakes” 意為「從錯誤中學習」，填入原形動詞 learn。",
+                "review_zh": "複習片語 learn from mistakes（從錯誤中學習）。",
+                "retest": {
+                  "question": "It is totally normal to make a _____ when you try something new. (當你嘗試新事物時，犯錯是完全正常的)",
+                  "answer": "mistake",
+                  "explain_zh": "“make a mistake” 為固定搭配，意為「犯錯」。",
+                  "review_zh": "複習動詞片語 make a mistake（犯錯）。",
+                  "type": "fill"
+                }
+              }
+            ]
+          },
+          "mode": "kevin_en"
         }
       ]
     }
